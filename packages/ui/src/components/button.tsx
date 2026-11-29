@@ -1,13 +1,9 @@
 import { Spinner } from "@/components/spinner";
-import {
-  ButtonVariants,
-  button,
-  buttonIconRecipe,
-} from "@/theme/styles/button.css";
+import { Text } from "@/components/text";
+import { ButtonVariants, button, buttonIcon } from "@/theme/styles/button.css";
 import { extractVariantsFromProps } from "@/utils/extract-variants";
 import { mergeClasses } from "@/utils/merge-classes";
 import { Slot } from "@radix-ui/react-slot";
-import { Text } from "./text";
 
 export type ButtonProps = React.ComponentProps<"button"> &
   ButtonVariants &
@@ -35,10 +31,6 @@ export const Button = ({
     ...button.variants(),
   );
 
-  const icon = buttonIconRecipe({
-    size: variants.size,
-  });
-
   const isLoading = Boolean(variants.loading);
 
   const isDisabled = disabled || isLoading;
@@ -51,14 +43,18 @@ export const Button = ({
       aria-disabled={isDisabled}
     >
       {isLoading && !rightIcon && <Spinner size={variants.size} />}
-      {!isLoading && leftIcon && <Slot className={icon}>{leftIcon}</Slot>}
+      {!isLoading && leftIcon && (
+        <Slot className={buttonIcon({ size: variants.size })}>{leftIcon}</Slot>
+      )}
 
       <Text asChild color="inherit" size={variants.size}>
         <span>{children}</span>
       </Text>
 
       {isLoading && rightIcon && <Spinner size={variants.size} />}
-      {!isLoading && rightIcon && <Slot className={icon}>{rightIcon}</Slot>}
+      {!isLoading && rightIcon && (
+        <Slot className={buttonIcon({ size: variants.size })}>{rightIcon}</Slot>
+      )}
     </button>
   );
 };

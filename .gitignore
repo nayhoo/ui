@@ -7,3 +7,6 @@ coverage
 **/__tests__/**/__screenshots__/**/*
 .vitest
 .vitest-attachments
+
+*storybook.log
+storybook-static

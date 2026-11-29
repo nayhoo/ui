@@ -59,7 +59,7 @@ export const button = homemadeRecipe({
       },
     },
     /**
-     * @default "2"
+     * @default 2
      */
     size: {
       "1": {
@@ -91,7 +91,7 @@ export const button = homemadeRecipe({
       },
     },
     /**
-     * @default "neutral"
+     * @default neutral
      */
     sentiment: {
       brand: {},
@@ -101,7 +101,7 @@ export const button = homemadeRecipe({
       negative: {},
     },
     /**
-     * @default "bordered"
+     * @default bordered
      */
     variant: {
       solid: {},
@@ -458,7 +458,7 @@ export const button = homemadeRecipe({
 
 export type ButtonVariants = HomemadeRecipeVariants<typeof button>;
 
-export const buttonIconRecipe = homemadeRecipe({
+export const buttonIcon = homemadeRecipe({
   base: {
     marginLeft: theme.space[1],
     marginRight: theme.space[1],
