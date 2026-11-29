@@ -1,14 +1,30 @@
 import type { Preview } from "@storybook/react-vite";
+import { useEffect } from "react";
+import { useDarkMode } from "storybook-dark-mode";
 import { ThemeProvider } from "../dist/providers/theme-provider";
 // @ts-expect-error -- TODO
 import "../dist/theme/index.css";
 
+function ThemeWrapper({ children }: { children: React.ReactNode }) {
+  const darkMode = useDarkMode();
+
+  useEffect(() => {
+    try {
+      localStorage.setItem("nayhoo-theme", darkMode ? "dark" : "light");
+    } catch (e) {
+      // Unsupported
+    }
+  }, [darkMode]);
+
+  return <ThemeProvider>{children}</ThemeProvider>;
+}
+
 const preview: Preview = {
   decorators: [
     (Story) => (
-      <ThemeProvider>
+      <ThemeWrapper>
         <Story />
-      </ThemeProvider>
+      </ThemeWrapper>
     ),
   ],
   parameters: {
@@ -25,6 +41,7 @@ const preview: Preview = {
       test: "todo",
     },
     darkMode: {
+      current: "system",
       classTarget: "html",
       stylePreview: true,
     },
