@@ -24,6 +24,10 @@ const preview: Preview = {
       // 'off' - skip a11y checks entirely
       test: "todo",
     },
+    darkMode: {
+      classTarget: "html",
+      stylePreview: true,
+    },
   },
 };
 

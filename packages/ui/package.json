@@ -43,21 +43,22 @@
     "homemade-recipes": "^0.3.2"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.7.0",
+    "@chromatic-com/storybook": "latest",
+    "@storybook/addon-a11y": "10.6.8",
+    "@storybook/addon-docs": "10.6.8",
+    "@storybook/addon-vitest": "10.6.8",
+    "@storybook/react-vite": "10.6.8",
     "@swc/core": "^1.11.29",
     "@types/react": "19.0.2",
     "@vanilla-extract/css": "^1.17.2",
     "@vanilla-extract/esbuild-plugin": "^2.3.16",
     "@vanilla-extract/vite-plugin": "^5.2.6",
+    "@vitejs/plugin-react": "^4.7.0",
     "react": "19.1.1",
     "react-dom": "19.1.1",
     "storybook": "10.6.8",
-    "vite": "8.3.0",
-    "@storybook/react-vite": "10.6.8",
-    "@chromatic-com/storybook": "latest",
-    "@storybook/addon-vitest": "10.6.8",
-    "@storybook/addon-a11y": "10.6.8",
-    "@storybook/addon-docs": "10.6.8"
+    "storybook-dark-mode": "^5.0.0",
+    "vite": "8.3.0"
   },
   "exports": {
     "./*": {
