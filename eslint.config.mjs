@@ -21,7 +21,6 @@ export default [
       "**/.next/**",
       "**/next-env.d.ts", // Ignore Next.js generated files
       "eslint.config.*", // Ignore ESLint config files
-      "apps/react-cosmos/cosmos.imports.ts",
     ],
   },
   // Apply your external config using FlatCompat
