@@ -4,7 +4,6 @@
   "version": "0.3.19",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
     "cosmos": "cosmos --expose-imports",
     "cosmos-export": "cosmos-export --expose-imports"
   },
