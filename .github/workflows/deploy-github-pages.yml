@@ -37,7 +37,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build Storybook
-        run: pnpm --filter ui build-storybook
+        run: pnpm --filter @nayhoo/ui build-storybook
 
       # Upload pages artifact
       - name: Upload Pages artifact
