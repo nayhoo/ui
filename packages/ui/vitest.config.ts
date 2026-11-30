@@ -1,14 +1,11 @@
 import { vanillaExtractPlugin } from "@vanilla-extract/vite-plugin";
 import { playwright } from "@vitest/browser-playwright";
-import path from "path";
+import tsconfigPaths from "vite-tsconfig-paths";
 import { defineConfig } from "vitest/config";
 
 export default defineConfig({
-  plugins: [vanillaExtractPlugin()],
+  plugins: [vanillaExtractPlugin(), tsconfigPaths()],
   test: {
-    alias: {
-      "@": path.resolve(__dirname, "src"),
-    },
     browser: {
       enabled: true,
       headless: true,
@@ -19,13 +16,7 @@ export default defineConfig({
       include: ["src/**/*.{ts,tsx}"],
       exclude: [
         "src/components/aspect-ratio", // straight port from radix ui
-        "src/components/flex", // deprecated
-        "src/components/grid", // deprecated
         "src/components/separator", // straight port from radix ui (almost)
-        "src/**/index.ts",
-        "src/theme/*",
-        "src/types/*",
-        "src/utils/create-theme.ts",
       ],
       thresholds: {
         lines: 85,

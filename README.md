@@ -23,9 +23,8 @@
   - [ui](#ui)
   - [utils](#utils)
 - [Apps](#apps)
-  - [next](#next)
-  - [react-cosmos](#react-cosmos)
-  - [vite](#vite)
+  - [nextjs-app](#nextjs-app)
+  - [react-vite](#react-vite)
 
 ## Setup
 
@@ -46,7 +45,7 @@ This repo contains two types of workspaces:
 - `packages`: meant to be published to npm and installed,
 - `apps`: meant to be executed.
 
-A good example to illustrate the difference is `vite`: you wouldn't publish an app like this to npm, you would run it, more specifically you would build the JS bundle and then deploy that somewhere.
+A good example to illustrate the difference is `nextjs-app`: you wouldn't publish an app like this to npm, you would run it, more specifically you would build the JS bundle and then deploy that somewhere.
 
 For packages, you don't want to bundle all the monorepo dependencies, and instead publish them individually. That's why packages have a separate build `tsconfig.json` that resolves monorepo dependencies to `node_modules`.
 
@@ -78,17 +77,13 @@ A collection of utility functions.
 
 ## Apps
 
-### [next](apps/next)
+### [nextjs-app](apps/nextjs-app)
 
-Next.js 15 example using @nayhoo/ui.
+Next.js App application example using @nayhoo/ui.
 
-### [react-cosmos](apps/react-cosmos)
+### [react-vite](apps/react-vite)
 
-@nayhoo/ui fixtures to develop and QA components.
-
-### [vite](apps/vite)
-
-Vite example using @nayhoo/ui.
+React Vite application example using @nayhoo/ui.
 
 ## Credits
 

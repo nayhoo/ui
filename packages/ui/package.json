@@ -43,10 +43,8 @@
     "homemade-recipes": "^0.3.2"
   },
   "devDependencies": {
-    "@chromatic-com/storybook": "latest",
     "@storybook/addon-a11y": "10.6.8",
     "@storybook/addon-docs": "10.6.8",
-    "@storybook/addon-vitest": "10.6.8",
     "@storybook/react-vite": "10.6.8",
     "@swc/core": "^1.11.29",
     "@types/react": "19.0.2",
@@ -58,7 +56,8 @@
     "react-dom": "19.1.1",
     "storybook": "10.6.8",
     "storybook-dark-mode": "^5.0.0",
-    "vite": "8.3.0"
+    "vite": "8.3.0",
+    "vite-tsconfig-paths": "^6.1.1"
   },
   "exports": {
     "./*": {
