@@ -1,0 +1,139 @@
+import { Box } from "@/components/box";
+import { Button } from "@/components/button";
+import type { Meta, StoryObj } from "@storybook/react-vite";
+
+const meta = {
+  title: "Components/Button",
+  component: Button,
+  tags: ["autodocs"],
+  parameters: {
+    layout: "centered",
+  },
+  args: {
+    children: "Button",
+  },
+} satisfies Meta<typeof Button>;
+
+export default meta;
+type Story = StoryObj<typeof meta>;
+
+export const Sandbox: Story = {};
+
+const sentiments = [
+  "neutral",
+  "brand",
+  "positive",
+  "caution",
+  "negative",
+] as const;
+
+const variants = ["solid", "bordered", "ghost"] as const;
+
+export const Kinds = () => (
+  <Box columns="5" display="grid" gap="2">
+    {variants.map((variant) =>
+      sentiments.map((sentiment) => (
+        <Button
+          key={`${variant}-${sentiment}`}
+          sentiment={sentiment}
+          style={{ textTransform: "capitalize" }}
+          variant={variant}
+        >
+          {sentiment} {variant}
+        </Button>
+      )),
+    )}
+  </Box>
+);
+
+export const Disabled = () => (
+  <Box columns="5" display="grid" gap="2">
+    {variants.map((variant) =>
+      sentiments.map((sentiment) => (
+        <Button
+          disabled
+          key={`${variant}-${sentiment}`}
+          sentiment={sentiment}
+          variant={variant}
+        >
+          Button
+        </Button>
+      )),
+    )}
+  </Box>
+);
+
+export const Loading = () => (
+  <Box columns="5" display="grid" gap="2">
+    {variants.map((variant) =>
+      sentiments.map((sentiment) => (
+        <Button
+          loading
+          key={`${variant}-${sentiment}`}
+          sentiment={sentiment}
+          variant={variant}
+        >
+          Button
+        </Button>
+      )),
+    )}
+  </Box>
+);
+
+const RightArrowIcon = () => (
+  <svg
+    width="15"
+    height="15"
+    viewBox="0 0 15 15"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M8.14645 3.14645C8.34171 2.95118 8.65829 2.95118 8.85355 3.14645L12.8536 7.14645C13.0488 7.34171 13.0488 7.65829 12.8536 7.85355L8.85355 11.8536C8.65829 12.0488 8.34171 12.0488 8.14645 11.8536C7.95118 11.6583 7.95118 11.3417 8.14645 11.1464L11.2929 8H2.5C2.22386 8 2 7.77614 2 7.5C2 7.22386 2.22386 7 2.5 7H11.2929L8.14645 3.85355C7.95118 3.65829 7.95118 3.34171 8.14645 3.14645Z"
+      fill="currentColor"
+      fillRule="evenodd"
+      clipRule="evenodd"
+    ></path>
+  </svg>
+);
+
+export const Icon = () => (
+  <Box display="flex" gap="2">
+    <Button leftIcon={<RightArrowIcon />}>Left Icon</Button>
+    <Button rightIcon={<RightArrowIcon />}>Right Icon</Button>
+    <Button loading rightIcon={<RightArrowIcon />}>
+      Right Icon (Loading)
+    </Button>
+  </Box>
+);
+
+export const Round = () => (
+  <Box display="flex" gap="2">
+    {variants.map((variant) => (
+      <Button key={variant} round variant={variant}>
+        Button
+      </Button>
+    ))}
+  </Box>
+);
+
+const sizes = ["1", "2", "3"] as const;
+
+export const Size = () => (
+  <Box align="center" display="flex" gap="2">
+    {sizes.map((size) => (
+      <Button key={size} size={size}>
+        Size {size}
+      </Button>
+    ))}
+  </Box>
+);
+
+export const FullWidth: Story = {
+  parameters: {
+    layout: "padded",
+  },
+  args: {
+    fullWidth: true,
+  },
+};

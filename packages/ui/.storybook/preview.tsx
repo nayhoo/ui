@@ -1,9 +1,16 @@
+import {
+  DocsContainer,
+  DocsContainerProps,
+} from "@storybook/addon-docs/blocks";
 import type { Preview } from "@storybook/react-vite";
 import { useEffect } from "react";
 import { useDarkMode } from "storybook-dark-mode";
-import { ThemeProvider } from "../dist/providers/theme-provider";
+import { themes } from "storybook/theming";
+import { ThemeProvider } from "../src/providers/theme-provider";
 // @ts-expect-error -- TODO
 import "../dist/theme/index.css";
+// @ts-expect-error -- TODO
+import DocumentationTemplate from "./DocumentationTemplate.mdx";
 
 function ThemeWrapper({ children }: { children: React.ReactNode }) {
   const darkMode = useDarkMode();
@@ -18,6 +25,14 @@ function ThemeWrapper({ children }: { children: React.ReactNode }) {
 
   return <ThemeProvider>{children}</ThemeProvider>;
 }
+
+const DocsWrapper = (props: DocsContainerProps) => {
+  const darkMode = useDarkMode();
+
+  return (
+    <DocsContainer {...props} theme={darkMode ? themes.dark : themes.light} />
+  );
+};
 
 const preview: Preview = {
   decorators: [
@@ -44,6 +59,10 @@ const preview: Preview = {
       current: "system",
       classTarget: "html",
       stylePreview: true,
+    },
+    docs: {
+      page: DocumentationTemplate,
+      container: DocsWrapper,
     },
   },
 };

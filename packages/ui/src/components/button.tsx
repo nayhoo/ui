@@ -18,6 +18,15 @@ export type ButtonProps = React.ComponentProps<"button"> &
       }
   );
 
+/**
+ * Primary UI component for user interaction
+ *
+ * ```tsx
+ * import { Button } from "@nayhoo/ui/button"
+ * ```
+ *
+ * @see TODO
+ */
 export const Button = ({
   children,
   className,

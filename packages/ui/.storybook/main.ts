@@ -13,5 +13,8 @@ const config: StorybookConfig = {
   typescript: {
     reactDocgen: "react-docgen-typescript",
   },
+  docs: {
+    defaultName: "Overview",
+  },
 };
 export default config;
