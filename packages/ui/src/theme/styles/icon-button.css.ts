@@ -36,11 +36,13 @@ export const iconButton = homemadeRecipe({
   },
 
   variants: {
+    /** @default false */
     loading: {
       true: {
         cursor: "progress",
       },
     },
+    /** @default 2 */
     size: {
       "1": {
         height: theme.space[5],
@@ -55,6 +57,7 @@ export const iconButton = homemadeRecipe({
         width: theme.space[7],
       },
     },
+    /** @default bordered */
     variant: {
       bordered: {
         backgroundColor: theme.color.background.ghost.default,
@@ -89,6 +92,7 @@ export const iconButton = homemadeRecipe({
         },
       },
     },
+    /** @default false */
     round: {
       true: {
         borderRadius: theme.radii.full,
@@ -97,8 +101,10 @@ export const iconButton = homemadeRecipe({
   },
 
   defaultVariants: {
+    loading: false,
     size: "2",
     variant: "bordered",
+    round: false,
   },
 });
 
