@@ -21,6 +21,8 @@ export default [
       "**/.next/**",
       "**/next-env.d.ts", // Ignore Next.js generated files
       "eslint.config.*", // Ignore ESLint config files
+      "**/coverage/**",
+      "**/storybook-static/**",
     ],
   },
   // Apply your external config using FlatCompat

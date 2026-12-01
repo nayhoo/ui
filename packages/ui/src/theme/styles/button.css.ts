@@ -20,6 +20,8 @@ export const button = homemadeRecipe({
     userSelect: "none",
     WebkitTapHighlightColor: "rgba(0,0,0,0)",
     textDecoration: "none",
+    whiteSpace: "nowrap",
+    overflow: "hidden",
 
     selectors: {
       "&:hover": {

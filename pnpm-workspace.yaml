@@ -4,7 +4,6 @@ packages:
 allowBuilds:
   '@swc/core': true
   esbuild: true
-  sharp: true
 minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   - homemade-recipes
