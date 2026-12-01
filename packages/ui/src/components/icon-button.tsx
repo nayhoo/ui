@@ -6,6 +6,15 @@ import { mergeClasses } from "@/utils/merge-classes";
 export type IconButtonProps = React.ComponentProps<"button"> &
   IconButtonVariants;
 
+/**
+ * UI component for user interaction that communicate an action primarily through a visual symbol rather than words
+ *
+ * ```tsx
+ * import { IconButton } from "@nayhoo/ui/icon-button"
+ * ```
+ *
+ * @see TODO
+ */
 export const IconButton = ({
   children,
   className,
