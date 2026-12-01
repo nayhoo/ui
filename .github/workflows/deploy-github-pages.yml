@@ -36,6 +36,9 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
+      - name: Build UI
+        run: pnpm --filter './packages/ui' build
+
       - name: Build Storybook
         run: pnpm --filter './packages/ui' build-storybook
 
