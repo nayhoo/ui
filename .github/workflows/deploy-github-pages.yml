@@ -5,6 +5,8 @@ on:
     paths:
       - "packages/ui/**"
 
+  workflow_dispatch:
+
 permissions:
   contents: read
   pages: write
@@ -13,7 +15,7 @@ concurrency:
   group: "pages"
   cancel-in-progress: false
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -48,6 +50,16 @@ jobs:
         with:
           path: "./packages/ui/storybook-static"
 
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       # Deploy to Github Pages
       - id: deploy
         name: Deploy to GitHub Pages
