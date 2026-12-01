@@ -39,7 +39,7 @@ export const Sandbox: Story = {};
 const variants = ["bordered", "ghost"] as const;
 
 export const Variants = () => (
-  <Box columns="2" display="grid" gap="2">
+  <Box display="flex" gap="2">
     {variants.map((variant) => (
       <IconButton key={variant} variant={variant}>
         <RightArrowIcon />
@@ -49,7 +49,7 @@ export const Variants = () => (
 );
 
 export const Disabled = () => (
-  <Box columns="2" display="grid" gap="2">
+  <Box display="flex" gap="2">
     {variants.map((variant) => (
       <IconButton disabled key={variant} variant={variant}>
         <RightArrowIcon />
@@ -59,7 +59,7 @@ export const Disabled = () => (
 );
 
 export const Loading = () => (
-  <Box columns="2" display="grid" gap="2">
+  <Box display="flex" gap="2">
     {variants.map((variant) => (
       <IconButton loading key={variant} variant={variant}>
         <RightArrowIcon />
