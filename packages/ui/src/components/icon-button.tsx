@@ -13,7 +13,7 @@ export type IconButtonProps = React.ComponentProps<"button"> &
  * import { IconButton } from "@nayhoo/ui/icon-button"
  * ```
  *
- * @see TODO
+ * @see https://nayhoo.github.io/ui/?path=/docs/components-iconbutton
  */
 export const IconButton = ({
   children,

@@ -7,8 +7,7 @@ import { useEffect } from "react";
 import { useDarkMode } from "storybook-dark-mode";
 import { themes } from "storybook/theming";
 import { ThemeProvider } from "../src/providers/theme-provider";
-// @ts-expect-error -- TODO
-import "../dist/theme/index.css";
+import "../src/theme";
 // @ts-expect-error -- TODO
 import DocumentationTemplate from "./DocumentationTemplate.mdx";
 

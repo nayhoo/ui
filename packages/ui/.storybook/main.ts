@@ -8,11 +8,11 @@ const config: StorybookConfig = {
     "storybook-dark-mode",
   ],
   framework: "@storybook/react-vite",
-  typescript: {
-    reactDocgen: "react-docgen-typescript",
-  },
   docs: {
     defaultName: "Overview",
+  },
+  typescript: {
+    reactDocgen: "react-docgen-typescript",
   },
 };
 export default config;

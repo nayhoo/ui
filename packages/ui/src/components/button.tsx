@@ -25,7 +25,7 @@ export type ButtonProps = React.ComponentProps<"button"> &
  * import { Button } from "@nayhoo/ui/button"
  * ```
  *
- * @see TODO
+ * @see https://nayhoo.github.io/ui/?path=/docs/components-button
  */
 export const Button = ({
   children,

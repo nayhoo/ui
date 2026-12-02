@@ -15,6 +15,7 @@ export const text = homemadeRecipe({
   },
 
   variants: {
+    /** @default default */
     color: {
       default: {
         color: theme.color.text.default,
@@ -38,6 +39,7 @@ export const text = homemadeRecipe({
         color: theme.color.text.onSolid,
       },
     },
+    /** @default 2 */
     size: {
       "1": {
         fontSize: theme.fontSize[1],
@@ -85,6 +87,7 @@ export const text = homemadeRecipe({
         lineHeight: theme.lineHeight[9],
       },
     },
+    /** @default regular */
     weight: {
       regular: {
         fontWeight: theme.fontWeight.regular,

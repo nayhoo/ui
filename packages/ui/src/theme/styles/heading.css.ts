@@ -15,6 +15,7 @@ export const heading = homemadeRecipe({
   },
 
   variants: {
+    /** @default h1 */
     as: {
       h1: {
         fontSize: theme.fontSize[8],
@@ -47,6 +48,7 @@ export const heading = homemadeRecipe({
         lineHeight: theme.lineHeight[3],
       },
     },
+    /** @default medium */
     weight: {
       regular: {
         fontWeight: theme.fontWeight.regular,

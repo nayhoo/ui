@@ -51,8 +51,8 @@ export const Disabled = () => (
     {variants.map((variant) =>
       sentiments.map((sentiment) => (
         <Button
-          disabled
           key={`${variant}-${sentiment}`}
+          disabled
           sentiment={sentiment}
           variant={variant}
         >
@@ -68,8 +68,8 @@ export const Loading = () => (
     {variants.map((variant) =>
       sentiments.map((sentiment) => (
         <Button
-          loading
           key={`${variant}-${sentiment}`}
+          loading
           sentiment={sentiment}
           variant={variant}
         >
@@ -119,7 +119,7 @@ export const Round = () => (
 
 const sizes = ["1", "2", "3"] as const;
 
-export const Size = () => (
+export const Sizes = () => (
   <Box align="center" display="flex" gap="2">
     {sizes.map((size) => (
       <Button key={size} size={size}>

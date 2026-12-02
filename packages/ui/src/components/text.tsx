@@ -8,6 +8,15 @@ const defaultElement = "p";
 
 export type TextProps = ComponentProps<typeof defaultElement, TextVariants>;
 
+/**
+ * Primary component for displaying text
+ *
+ * ```tsx
+ * import { Text } from "@nayhoo/ui/text"
+ * ```
+ *
+ * @see https://nayhoo.github.io/ui/?path=/docs/components-text
+ */
 export const Text = ({ asChild, children, className, ...props }: TextProps) => {
   const [variants, rest] = extractVariantsFromProps(props, ...text.variants());
   const Comp = asChild ? Slot : defaultElement;
