@@ -5,10 +5,6 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 const meta = {
   title: "Components/Heading",
   component: Heading,
-  tags: ["autodocs"],
-  parameters: {
-    layout: "centered",
-  },
   args: {
     children: "Heading",
   },

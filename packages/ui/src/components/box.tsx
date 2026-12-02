@@ -8,6 +8,15 @@ const defaultElement = "div";
 
 export type BoxProps = ComponentProps<typeof defaultElement, BoxVariants>;
 
+/**
+ * Foundation layout component
+ *
+ * ```tsx
+ * import { Box } from "@nayhoo/ui/box"
+ * ```
+ *
+ * @see https://nayhoo.github.io/ui/?path=/docs/components-box
+ */
 export const Box = ({ asChild, children, className, ...props }: BoxProps) => {
   const [variants, rest] = extractVariantsFromProps(props, ...box.variants());
   const Comp = asChild ? Slot : defaultElement;

@@ -22,10 +22,6 @@ const RightArrowIcon = () => (
 const meta = {
   title: "Components/IconButton",
   component: IconButton,
-  tags: ["autodocs"],
-  parameters: {
-    layout: "centered",
-  },
   args: {
     children: <RightArrowIcon />,
     "aria-label": "Next",

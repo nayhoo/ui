@@ -5,10 +5,6 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 const meta = {
   title: "Components/Button",
   component: Button,
-  tags: ["autodocs"],
-  parameters: {
-    layout: "centered",
-  },
   args: {
     children: "Button",
   },
@@ -30,7 +26,7 @@ const sentiments = [
 const variants = ["solid", "bordered", "ghost"] as const;
 
 export const Kinds = () => (
-  <Box columns={{ initial: "3", xs: "5" }} display="grid" gap="2">
+  <Box columns="5" display="grid" gap="2">
     {variants.map((variant) =>
       sentiments.map((sentiment) => (
         <Button
@@ -47,7 +43,7 @@ export const Kinds = () => (
 );
 
 export const Disabled = () => (
-  <Box columns={{ initial: "3", xs: "5" }} display="grid" gap="2">
+  <Box columns="5" display="grid" gap="2">
     {variants.map((variant) =>
       sentiments.map((sentiment) => (
         <Button
@@ -64,7 +60,7 @@ export const Disabled = () => (
 );
 
 export const Loading = () => (
-  <Box columns={{ initial: "3", xs: "5" }} display="grid" gap="2">
+  <Box columns="5" display="grid" gap="2">
     {variants.map((variant) =>
       sentiments.map((sentiment) => (
         <Button

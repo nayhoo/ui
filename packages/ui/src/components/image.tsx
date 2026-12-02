@@ -6,6 +6,15 @@ export type ImageProps = Omit<React.ComponentProps<"img">, "alt" | "src"> & {
   src: string;
 };
 
+/**
+ * Semantic image element
+ *
+ * ```tsx
+ * import { Image } from "@nayhoo/ui/image"
+ * ```
+ *
+ * @see https://nayhoo.github.io/ui/?path=/docs/components-image
+ */
 export const Image = ({
   alt,
   className,

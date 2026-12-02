@@ -13,6 +13,7 @@ export const spinner = homemadeRecipe({
   },
 
   variants: {
+    /** @default 2 */
     size: {
       "1": {
         height: theme.fontSize[1],

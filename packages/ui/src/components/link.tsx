@@ -12,10 +12,10 @@ export type LinkProps = React.ComponentProps<"a"> &
   (
     | ({
         styleAs: "Button";
-      } & ButtonVariants)
+      } & Exclude<ButtonVariants, "loading">)
     | ({
         styleAs: "IconButton";
-      } & IconButtonVariants)
+      } & Exclude<IconButtonVariants, "loading">)
     | ({
         styleAs?: undefined;
       } & LinkVariants)
@@ -48,6 +48,15 @@ const getStyleAs = (props: LinkProps) => {
   return [link(variants), rest] as const;
 };
 
+/**
+ * Semantic anchor element for navigation
+ *
+ * ```tsx
+ * import { Link } from "@nayhoo/ui/link"
+ * ```
+ *
+ * @see https://nayhoo.github.io/ui/?path=/docs/components-link
+ */
 export const Link = ({ children, className, ...props }: LinkProps) => {
   const [cn, rest] = getStyleAs(props);
 

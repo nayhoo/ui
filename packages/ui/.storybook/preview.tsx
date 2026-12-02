@@ -54,6 +54,7 @@ const preview: Preview = {
       // 'off' - skip a11y checks entirely
       test: "todo",
     },
+    backgrounds: { disable: true },
     darkMode: {
       current: "system",
       classTarget: "html",
@@ -63,7 +64,9 @@ const preview: Preview = {
       page: DocumentationTemplate,
       container: DocsWrapper,
     },
+    layout: "centered",
   },
+  tags: ["autodocs"],
 };
 
 export default preview;

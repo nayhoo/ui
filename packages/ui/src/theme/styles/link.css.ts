@@ -28,6 +28,7 @@ export const link = homemadeRecipe({
   },
 
   variants: {
+    /** @default inherit */
     size: {
       inherit: {
         fontSize: "inherit",
