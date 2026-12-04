@@ -20,7 +20,7 @@ export const iconButton = homemadeRecipe({
 
     selectors: {
       "&:hover": {
-        cursor: "pointer",
+        // cursor: "pointer", // TODO: as a theme token
       },
       "&:disabled": {
         opacity: 0.4,

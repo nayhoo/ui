@@ -25,7 +25,7 @@ export const button = homemadeRecipe({
 
     selectors: {
       "&:hover": {
-        cursor: "pointer",
+        // cursor: "pointer", // TODO: as a theme token
       },
       "&:disabled, &[data-disabled]": {
         opacity: 0.4,

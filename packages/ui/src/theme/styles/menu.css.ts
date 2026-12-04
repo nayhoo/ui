@@ -10,6 +10,7 @@ export const menuContent = homemadeRecipe({
   },
 
   variants: {
+    /** @default false */
     onOverlay: {
       true: {
         // +1 nice

@@ -86,7 +86,7 @@ export const avatar = homemadeRecipe({
             transition: "opacity 100ms linear",
           },
           "&:hover": {
-            cursor: "pointer",
+            // cursor: "pointer", // TODO: as a theme token
           },
           "&:hover::after": {
             opacity: "1",
