@@ -26,6 +26,15 @@ const SwitchThumb = ({ className, ...props }: SwitchThumbProps) => {
 
 export type SwitchProps = SwitchPrimitive.SwitchProps & SwitchVariants;
 
+/**
+ * An alternative control to `Checkbox` that allows the user to toggle between checked and not checked
+ *
+ * ```tsx
+ * import { Switch } from "@nayhoo/ui/switch"
+ * ```
+ *
+ * @see https://nayhoo.github.io/ui/?path=/docs/components-switch
+ */
 export const Switch = ({ className, ...props }: SwitchProps) => {
   const [variants, rest] = extractVariantsFromProps(
     props,

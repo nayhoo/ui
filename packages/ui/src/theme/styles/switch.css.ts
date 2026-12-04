@@ -25,6 +25,7 @@ export const _switch = homemadeRecipe({
   },
 
   variants: {
+    /** @default 1 */
     size: {
       "1": {
         height: theme.space[4],
@@ -59,6 +60,7 @@ export const switchThumb = homemadeRecipe({
   },
 
   variants: {
+    /** @default 1 */
     size: {
       "1": {
         width: theme.space[3],
