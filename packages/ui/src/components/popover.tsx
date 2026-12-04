@@ -1,11 +1,18 @@
-import { menuContent, MenuContentVariants } from "@/theme/styles/menu.css";
+import { MenuContentVariants } from "@/theme/styles/menu.css";
 import { overlay } from "@/theme/styles/overlay.css";
+import { popoverContent } from "@/theme/styles/popover.css";
 import { mergeClasses } from "@/utils/merge-classes";
 import * as PopoverPrimitive from "@radix-ui/react-popover";
 
 export type PopoverProps = PopoverPrimitive.PopoverProps;
 
 /**
+ * Displays rich content in a portal triggered by a button
+ *
+ * ```tsx
+ * import { Popover } from "@nayhoo/ui/popover"
+ * ```
+ *
  * @example
  * <Popover>
  *  <PopoverTrigger asChild>
@@ -13,9 +20,11 @@ export type PopoverProps = PopoverPrimitive.PopoverProps;
  *  </PopoverTrigger>
  *
  *  <PopoverContent>
- *   <Text>I want to be with Ninten</Text>
+ *   <Text>Popover content</Text>
  *  </PopoverContent>
  * </Popover>
+ *
+ * @see https://nayhoo.github.io/ui/?path=/docs/components-popover
  */
 export const Popover = PopoverPrimitive.Root;
 
@@ -36,7 +45,11 @@ export const PopoverContent = ({
     <PopoverPrimitive.Content
       sideOffset={4}
       {...props}
-      className={mergeClasses(menuContent({ onOverlay }), overlay, className)}
+      className={mergeClasses(
+        popoverContent({ onOverlay }),
+        overlay,
+        className,
+      )}
     >
       {children}
     </PopoverPrimitive.Content>
