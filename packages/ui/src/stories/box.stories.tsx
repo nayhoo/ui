@@ -1,6 +1,9 @@
+import { Avatar } from "@/components/avatar";
+import { Badge } from "@/components/badge";
 import { Box } from "@/components/box";
 import { Text } from "@/components/text";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import nintenPNG from "./static/ninten.png";
 
 const parentStyle = {
   outline: "1px solid #0000ff",
@@ -27,19 +30,25 @@ const childStyle = {
   outline: "1px solid #ff0000",
 };
 
+const Children = () => (
+  <>
+    <Box style={childStyle}>
+      <Avatar alt="ninten" fallback="DH" src={nintenPNG} />
+    </Box>
+    <Box style={childStyle}>
+      <Text>Douglas Halloway</Text>
+    </Box>
+    <Box display="flex" style={childStyle}>
+      <Badge>VIP</Badge>
+    </Box>
+  </>
+);
+
 /** For layout first design, want control over whitespace.  */
 export const Grid = () => {
   return (
-    <Box columns="3" display="grid" gap="2" style={parentStyle}>
-      <Box style={childStyle}>
-        <Text>Wrecker</Text>
-      </Box>
-      <Box style={childStyle}>
-        <Text>Yumyucker</Text>
-      </Box>
-      <Box style={childStyle}>
-        <Text>The Fawn</Text>
-      </Box>
+    <Box align="center" columns="3" display="grid" gap="2" style={parentStyle}>
+      <Children />
     </Box>
   );
 };
@@ -47,16 +56,8 @@ export const Grid = () => {
 /** For content first design, aligning items in a row or column, simple layouts. */
 export const Flex = () => {
   return (
-    <Box display="flex" gap="2" style={parentStyle}>
-      <Box style={childStyle}>
-        <Text>Wrecker</Text>
-      </Box>
-      <Box style={childStyle}>
-        <Text>Yumyucker</Text>
-      </Box>
-      <Box style={childStyle}>
-        <Text>The Fawn</Text>
-      </Box>
+    <Box align="center" display="flex" gap="2" style={parentStyle}>
+      <Children />
     </Box>
   );
 };

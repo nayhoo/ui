@@ -11,6 +11,15 @@ export type ContainerProps = ComponentProps<
   ContainerVariants
 >;
 
+/**
+ * Page layout component
+ *
+ * ```tsx
+ * import { Container } from "@nayhoo/ui/container"
+ * ```
+ *
+ * @see https://nayhoo.github.io/ui/?path=/docs/components-container
+ */
 export const Container = ({
   asChild,
   children,

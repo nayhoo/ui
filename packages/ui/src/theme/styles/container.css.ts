@@ -13,6 +13,7 @@ export const container = homemadeRecipe({
   },
 
   variants: {
+    /** @default 4 */
     size: {
       "1": {
         maxWidth: "430px",
