@@ -24,6 +24,9 @@ export type NavProps = {
   fullWidth?: boolean;
 } & ComponentProps<"nav">;
 
+/**
+ * @deprecated doesn't seem like a base component - either to be removed or moved
+ */
 export const Nav = ({
   children,
   className,

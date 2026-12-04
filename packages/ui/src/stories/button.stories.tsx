@@ -25,7 +25,7 @@ const sentiments = [
 
 const variants = ["solid", "bordered", "ghost"] as const;
 
-export const Kinds = () => (
+export const Flavours = () => (
   <Box columns="5" display="grid" gap="2">
     {variants.map((variant) =>
       sentiments.map((sentiment) => (
@@ -76,6 +76,37 @@ export const Loading = () => (
   </Box>
 );
 
+const sizes = ["1", "2", "3"] as const;
+
+export const Sizes = () => (
+  <Box align="center" display="flex" gap="2">
+    {sizes.map((size) => (
+      <Button key={size} size={size}>
+        Size {size}
+      </Button>
+    ))}
+  </Box>
+);
+
+export const Round = () => (
+  <Box display="flex" gap="2">
+    {variants.map((variant) => (
+      <Button key={variant} round variant={variant}>
+        Button
+      </Button>
+    ))}
+  </Box>
+);
+
+export const FullWidth: Story = {
+  parameters: {
+    layout: "padded",
+  },
+  args: {
+    fullWidth: true,
+  },
+};
+
 const RightArrowIcon = () => (
   <svg
     width="15"
@@ -102,34 +133,3 @@ export const Icon = () => (
     </Button>
   </Box>
 );
-
-export const Round = () => (
-  <Box display="flex" gap="2">
-    {variants.map((variant) => (
-      <Button key={variant} round variant={variant}>
-        Button
-      </Button>
-    ))}
-  </Box>
-);
-
-const sizes = ["1", "2", "3"] as const;
-
-export const Sizes = () => (
-  <Box align="center" display="flex" gap="2">
-    {sizes.map((size) => (
-      <Button key={size} size={size}>
-        Size {size}
-      </Button>
-    ))}
-  </Box>
-);
-
-export const FullWidth: Story = {
-  parameters: {
-    layout: "padded",
-  },
-  args: {
-    fullWidth: true,
-  },
-};

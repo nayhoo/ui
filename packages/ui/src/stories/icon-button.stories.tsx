@@ -65,22 +65,22 @@ export const Loading = () => (
   </Box>
 );
 
-export const Round = () => (
-  <Box display="flex" gap="2">
-    {variants.map((variant) => (
-      <IconButton key={variant} aria-label="Next" round variant={variant}>
-        <RightArrowIcon />
-      </IconButton>
-    ))}
-  </Box>
-);
-
 const sizes = ["1", "2", "3"] as const;
 
 export const Sizes = () => (
   <Box align="center" display="flex" gap="2">
     {sizes.map((size) => (
       <IconButton key={size} aria-label="Next" size={size}>
+        <RightArrowIcon />
+      </IconButton>
+    ))}
+  </Box>
+);
+
+export const Round = () => (
+  <Box display="flex" gap="2">
+    {variants.map((variant) => (
+      <IconButton key={variant} aria-label="Next" round variant={variant}>
         <RightArrowIcon />
       </IconButton>
     ))}

@@ -16,6 +16,15 @@ export type AvatarProps = AvatarPrimitive.AvatarProps &
     src?: string;
   };
 
+/**
+ * Profile picture, user initials or fallback icon
+ *
+ * ```tsx
+ * import { Avatar } from "@nayhoo/ui/avatar"
+ * ```
+ *
+ * @see https://nayhoo.github.io/ui/?path=/docs/components-avatar
+ */
 export const Avatar = ({
   alt,
   className,

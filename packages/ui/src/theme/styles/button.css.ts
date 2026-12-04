@@ -44,17 +44,6 @@ export const button = homemadeRecipe({
     /**
      * @default false
      */
-    fullWidth: {
-      true: {
-        width: "100%",
-      },
-      false: {
-        width: "unset",
-      },
-    },
-    /**
-     * @default false
-     */
     loading: {
       true: {
         cursor: "progress",
@@ -116,6 +105,17 @@ export const button = homemadeRecipe({
     round: {
       true: {
         borderRadius: theme.radii.full,
+      },
+    },
+    /**
+     * @default false
+     */
+    fullWidth: {
+      true: {
+        width: "100%",
+      },
+      false: {
+        width: "unset",
       },
     },
   },

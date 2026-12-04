@@ -42,6 +42,7 @@ export const avatar = homemadeRecipe({
   },
 
   variants: {
+    /** @default 2 */
     size: {
       "1": {
         height: theme.space[5],
@@ -56,16 +57,19 @@ export const avatar = homemadeRecipe({
         width: theme.space[7],
       },
     },
+    /** @default false */
     round: {
       true: {
         borderRadius: theme.radii.full,
       },
     },
+    /** @default false */
     inactive: {
       true: {
         opacity: ".4",
       },
     },
+    /** @default false */
     interactive: {
       true: {
         selectors: {
@@ -97,6 +101,9 @@ export const avatar = homemadeRecipe({
   },
   defaultVariants: {
     size: "2",
+    round: false,
+    inactive: false,
+    interactive: false,
   },
 });
 

@@ -21,6 +21,7 @@ const meta = {
   argTypes: {
     ratio: {
       control: "number",
+      type: "number",
     },
   },
 } satisfies Meta<typeof AspectRatio>;

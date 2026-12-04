@@ -16,6 +16,7 @@ export default defineConfig({
       include: ["src/**/*.{ts,tsx}"],
       exclude: [
         "src/components/aspect-ratio", // straight port from radix ui
+        "src/components/nav", // deprecated
         "src/components/separator", // straight port from radix ui (almost)
       ],
       thresholds: {
