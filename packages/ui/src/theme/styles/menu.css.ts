@@ -43,7 +43,7 @@ export const menuItem = style({
   WebkitTapHighlightColor: "rgba(0,0,0,0)",
   textDecoration: "none",
   backgroundColor: theme.color.background.ghost.default,
-  color: theme.color.text.brand.default,
+  color: theme.color.text.default,
   borderColor: theme.color.border.ghost,
   paddingLeft: "25px !important",
   justifyContent: "space-between",
@@ -55,7 +55,6 @@ export const menuItem = style({
     },
     "&[data-highlighted]": {
       backgroundColor: theme.color.background.ghost.hovered,
-      color: theme.color.text.brand.hovered,
     },
     "&:active:not([data-disabled])": {
       backgroundColor: theme.color.background.ghost.pressed,
@@ -63,7 +62,6 @@ export const menuItem = style({
     },
     "&:focus-visible": {
       backgroundColor: theme.color.background.ghost.hovered,
-      color: theme.color.text.brand.hovered,
     },
     [`${menuContent.classNames.base}[data-size='1'] &`]: {
       fontSize: theme.fontSize[1],

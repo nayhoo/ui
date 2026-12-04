@@ -15,14 +15,14 @@ export type PopoverProps = PopoverPrimitive.PopoverProps;
  *
  * @example
  * <Popover>
- *  <PopoverTrigger asChild>
- *   <Button>Open popover</Button>
- *  </PopoverTrigger>
- *
- *  <PopoverContent>
- *   <Text>Popover content</Text>
- *  </PopoverContent>
- * </Popover>
+    <PopoverTrigger asChild>
+      <Button>Open popover</Button>
+    </PopoverTrigger>
+
+    <PopoverContent>
+      <Text>Popover content</Text>
+    </PopoverContent>
+  </Popover>
  *
  * @see https://nayhoo.github.io/ui/?path=/docs/components-popover
  */

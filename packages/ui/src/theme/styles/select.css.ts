@@ -9,11 +9,11 @@ export const selectTrigger = homemadeRecipe({
     borderWidth: theme.border.width.default,
     borderStyle: theme.border.style.default,
     borderRadius: theme.radii[2],
+    color: theme.color.text.default,
     display: "inline-flex",
     flexShrink: 0,
     fontFamily: theme.fontFamily.text,
     fontVariantNumeric: "tabular-nums",
-    fontWeight: theme.fontWeight.medium,
     justifyContent: "center",
     position: "relative",
     transitionProperty: "background-color, color, border-color",
@@ -24,7 +24,7 @@ export const selectTrigger = homemadeRecipe({
 
     selectors: {
       "&:hover": {
-        cursor: "pointer",
+        // cursor: "pointer",
       },
       "&:disabled": {
         opacity: 0.4,
@@ -43,6 +43,7 @@ export const selectTrigger = homemadeRecipe({
   },
 
   variants: {
+    /** @default 2 */
     size: {
       "1": {
         fontSize: theme.fontSize[1],
@@ -63,36 +64,31 @@ export const selectTrigger = homemadeRecipe({
         gap: theme.space[2],
       },
     },
+    /** @default bordered */
     variant: {
       bordered: {
         backgroundColor: theme.color.background.ghost.default,
-        color: theme.color.text.neutral.default,
         borderColor: theme.color.border.neutral,
 
         selectors: {
           "&:hover:not(:disabled)": {
             backgroundColor: theme.color.background.neutral.hovered,
-            color: theme.color.text.neutral.hovered,
           },
           "&:active:not(:disabled)": {
             backgroundColor: theme.color.background.neutral.pressed,
-            color: theme.color.text.default,
           },
         },
       },
       ghost: {
         backgroundColor: theme.color.background.ghost.default,
-        color: theme.color.text.neutral.default,
         borderColor: theme.color.border.ghost,
 
         selectors: {
           "&:hover:not(:disabled)": {
             backgroundColor: theme.color.background.ghost.hovered,
-            color: theme.color.text.neutral.hovered,
           },
           "&:active:not(:disabled)": {
             backgroundColor: theme.color.background.ghost.pressed,
-            color: theme.color.text.default,
           },
         },
       },
