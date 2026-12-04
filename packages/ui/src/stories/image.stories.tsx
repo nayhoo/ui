@@ -1,12 +1,13 @@
 import { Image } from "@/components/image";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import swampJPG from "./static/DSC00030.JPG";
 
 const meta = {
   title: "Components/Image",
   component: Image,
   args: {
-    alt: "Fire",
-    src: "https://timkinsman.com/_next/static/media/fire.6b56eeac.jpeg",
+    alt: "The swamp",
+    src: swampJPG,
   },
 } satisfies Meta<typeof Image>;
 
