@@ -19,6 +19,7 @@ export const badge = homemadeRecipe({
   },
 
   variants: {
+    /** @default brand */
     sentiment: {
       brand: {
         backgroundColor: theme.color.background.brand.default,
@@ -36,6 +37,7 @@ export const badge = homemadeRecipe({
         backgroundColor: theme.color.background.positive.default,
       },
     },
+    /** @default 1 */
     size: {
       "1": {
         height: theme.space[4],
