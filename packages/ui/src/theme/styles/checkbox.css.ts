@@ -12,6 +12,7 @@ export const checkboxIndicator = homemadeRecipe({
   },
 
   variants: {
+    /** @default 1 */
     size: {
       "1": {
         width: theme.space[3],
@@ -68,6 +69,7 @@ export const checkbox = homemadeRecipe({
   },
 
   variants: {
+    /** @default 1 */
     size: {
       "1": {
         width: theme.space[4],

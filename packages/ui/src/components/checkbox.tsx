@@ -10,6 +10,15 @@ import { CheckIcon } from "@radix-ui/react-icons";
 
 export type CheckboxProps = CheckboxPrimitive.CheckboxProps & CheckboxVariants;
 
+/**
+ * A control that allows the user to toggle between checked and not checked
+ *
+ * ```tsx
+ * import { Checkbox } from "@nayhoo/ui/checkbox"
+ * ```
+ *
+ * @see https://nayhoo.github.io/ui/?path=/docs/components-checkbox
+ */
 export const Checkbox = ({ className, ...props }: CheckboxProps) => {
   const [variants, rest] = extractVariantsFromProps(
     props,
