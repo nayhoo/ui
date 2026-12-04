@@ -32,11 +32,7 @@ const weights = ["regular", "medium", "bold"] as const;
 export const Weights = () => (
   <Box display="flex" gap="2">
     {weights.map((weight) => (
-      <Heading
-        key={weight}
-        style={{ textTransform: "capitalize" }}
-        weight={weight}
-      >
+      <Heading key={weight} weight={weight}>
         {weight}
       </Heading>
     ))}

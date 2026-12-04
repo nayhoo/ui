@@ -32,7 +32,6 @@ export const Flavours = () => (
         <Button
           key={`${variant}-${sentiment}`}
           sentiment={sentiment}
-          style={{ textTransform: "capitalize" }}
           variant={variant}
         >
           {sentiment} {variant}

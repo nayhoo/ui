@@ -22,6 +22,7 @@ export const theme = createThemeContract({
         raised: null,
         /** dialogs, dropdown menus, toasts etc. */
         overlay: null,
+        inverse: null,
       },
       brand: {
         default: null,
@@ -73,6 +74,7 @@ export const theme = createThemeContract({
       visited: null,
       /** used on top of "solid" variant elements */
       onSolid: null,
+      inverse: null,
       brand: {
         default: null,
         hovered: null,

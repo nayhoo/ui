@@ -1,5 +1,6 @@
 import { Box } from "@/components/box";
 import { Text } from "@/components/text";
+import { theme } from "@/theme";
 import {
   tooltipContent,
   TooltipContentVariants,
@@ -12,6 +13,15 @@ export type TooltipProps = TooltipPrimitive.TooltipProps &
   TooltipPrimitive.TooltipContentProps &
   TooltipContentVariants;
 
+/**
+ * A popup that displays supplementary information related to an element when the element receives keyboard focus or the mouse hovers over it
+ *
+ * ```tsx
+ * import { Tooltip } from "@nayhoo/ui/tooltip"
+ * ```
+ *
+ * @see https://nayhoo.github.io/ui/?path=/docs/components-tooltip
+ */
 export function Tooltip({
   children,
   className,
@@ -42,19 +52,13 @@ export function Tooltip({
         <TooltipPrimitive.Trigger asChild>{children}</TooltipPrimitive.Trigger>
         <TooltipPrimitive.Portal>
           <TooltipPrimitive.Content
-            side="top"
             align="center"
+            side="top"
             sideOffset={4}
             {...rest}
             className={mergeClasses(tooltipContent(variants), className)}
           >
-            <Text
-              color="onSolid"
-              size="1"
-              style={{
-                lineHeight: variants.multiline ? "20px" : undefined,
-              }}
-            >
+            <Text color="inherit" size="1">
               {content}
             </Text>
             <Box>
@@ -62,7 +66,7 @@ export function Tooltip({
                 width={11}
                 height={5}
                 style={{
-                  fill: "rgb(0, 0, 0)",
+                  fill: theme.color.background.surface.inverse,
                 }}
               />
             </Box>

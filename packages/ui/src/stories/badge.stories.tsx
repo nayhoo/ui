@@ -27,11 +27,7 @@ const sentiments = [
 export const Sentiments = () => (
   <Box columns="5" display="grid" gap="2">
     {sentiments.map((sentiment) => (
-      <Badge
-        key={sentiment}
-        sentiment={sentiment}
-        style={{ textTransform: "capitalize" }}
-      >
+      <Badge key={sentiment} sentiment={sentiment}>
         {sentiment}
       </Badge>
     ))}

@@ -28,7 +28,7 @@ const colors = [
 export const Colors = () => (
   <Box display="flex" gap="2">
     {colors.map((color) => (
-      <Text key={color} color={color} style={{ textTransform: "capitalize" }}>
+      <Text key={color} color={color}>
         {color}
       </Text>
     ))}
@@ -61,11 +61,7 @@ const weights = ["regular", "medium", "bold"] as const;
 export const Weights = () => (
   <Box display="flex" gap="2">
     {weights.map((weight) => (
-      <Text
-        key={weight}
-        style={{ textTransform: "capitalize" }}
-        weight={weight}
-      >
+      <Text key={weight} weight={weight}>
         {weight}
       </Text>
     ))}

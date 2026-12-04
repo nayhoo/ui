@@ -31,11 +31,7 @@ const cursors = ["text", "default"] as const;
 export const Cursors = () => (
   <Box align="center" display="flex" gap="2">
     {cursors.map((cursor) => (
-      <TextField
-        key={cursor}
-        cursor={cursor}
-        placeholder={`Cursor ${cursor}`}
-      />
+      <TextField key={cursor} cursor={cursor} placeholder={cursor} />
     ))}
   </Box>
 );
@@ -45,11 +41,7 @@ const variants = ["bordered", "ghost"] as const;
 export const Variants = () => (
   <Box align="center" display="flex" gap="2">
     {variants.map((variant) => (
-      <TextField
-        key={variant}
-        variant={variant}
-        placeholder={`Variant ${variant}`}
-      />
+      <TextField key={variant} variant={variant} placeholder={variant} />
     ))}
   </Box>
 );

@@ -99,6 +99,7 @@ createGlobalTheme(":root", theme, {
         default: palette.neutral050,
         raised: palette.neutral100,
         overlay: palette.neutral100,
+        inverse: palette.neutral950,
       },
       brand: {
         default: palette.brand500,
@@ -149,6 +150,7 @@ createGlobalTheme(":root", theme, {
       disabled: palette.black40a,
       visited: "#6b21a8", // purple800
       onSolid: palette.white,
+      inverse: palette.white,
       brand: {
         default: palette.brand600,
         hovered: palette.brand700,
@@ -270,6 +272,7 @@ createGlobalTheme(
           default: palette.neutral950,
           raised: palette.neutral900,
           overlay: palette.neutral900,
+          inverse: palette.neutral050,
         },
         brand: {
           default: palette.brand500,
@@ -320,6 +323,7 @@ createGlobalTheme(
         disabled: palette.white40a,
         visited: "#e9d5ff", // purple200
         onSolid: palette.white,
+        inverse: palette.black,
         brand: {
           default: palette.brand400,
           hovered: palette.brand300,
