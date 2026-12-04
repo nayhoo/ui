@@ -7,5 +7,5 @@ export const card = style({
   borderStyle: theme.border.style.default,
   borderColor: theme.color.border.default,
   borderRadius: theme.radii[2],
-  padding: `${theme.space[4]} ${theme.space[4]} ${theme.space[5]} ${theme.space[4]}`,
+  padding: theme.space[4],
 });
