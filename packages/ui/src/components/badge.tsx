@@ -22,8 +22,6 @@ export type BadgeProps = ComponentProps<
  * ```
  *
  * @see https://nayhoo.github.io/ui/?path=/docs/components-badge
- *
- *
  */
 export const Badge = ({
   asChild,

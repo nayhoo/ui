@@ -4,6 +4,15 @@ import * as SeparatorPrimitive from "@radix-ui/react-separator";
 
 export type SeparatorProps = SeparatorPrimitive.SeparatorProps;
 
+/**
+ * Visually or semantically separates content
+ *
+ * ```tsx
+ * import { Separator } from "@nayhoo/ui/separator"
+ * ```
+ *
+ * @see https://nayhoo.github.io/ui/?path=/docs/components-separator
+ */
 export const Separator = ({
   children,
   className,
