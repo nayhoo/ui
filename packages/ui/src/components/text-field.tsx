@@ -12,6 +12,15 @@ export type TextFieldProps = Omit<
 > &
   TextFieldVariants;
 
+/**
+ * A control that allows the user to input text
+ *
+ * ```tsx
+ * import { TextField } from "@nayhoo/ui/text-field"
+ * ```
+ *
+ * @see https://nayhoo.github.io/ui/?path=/docs/components-textfield
+ */
 export const TextField = ({
   asChild,
   children,

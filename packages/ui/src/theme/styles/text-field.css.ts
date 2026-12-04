@@ -39,6 +39,7 @@ export const textField = homemadeRecipe({
   },
 
   variants: {
+    /** @default 2 */
     size: {
       "1": {
         fontSize: theme.fontSize[1],
@@ -80,6 +81,7 @@ export const textField = homemadeRecipe({
         },
       },
     },
+    /** @default text */
     cursor: {
       default: {
         cursor: "default",
@@ -93,6 +95,7 @@ export const textField = homemadeRecipe({
         cursor: "text",
       },
     },
+    /** @default bordered */
     variant: {
       bordered: {
         backgroundColor: theme.color.background.ghost.default,
@@ -121,6 +124,7 @@ export const textField = homemadeRecipe({
         },
       },
     },
+    /** @default false */
     error: {
       true: {
         borderColor: theme.color.border.negative,
@@ -129,7 +133,9 @@ export const textField = homemadeRecipe({
   },
   defaultVariants: {
     size: "2",
+    cursor: "text",
     variant: "bordered",
+    error: false,
   },
 });
 
