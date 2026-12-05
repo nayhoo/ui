@@ -1,5 +1,18 @@
 # @nayhoo/ui
 
+## 0.29.0
+
+### Minor Changes
+
+- ab74069: Added `inverse` background and text color tokens; Improved dark mode for tooltips
+
+### Patch Changes
+
+- 0777926: Removed brand colour from menu items
+- 6e2c28f: Removed cursor pointer on buttons
+- 1a6a9cc: Updated `Card` padding
+- 593e258: Added more padding to popover content
+
 ## 0.28.0
 
 ### Minor Changes
