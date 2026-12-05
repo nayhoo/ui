@@ -11,7 +11,7 @@ export type SpinnerProps = React.ComponentProps<"div"> & SpinnerVariants;
  * import { Spinner } from "@nayhoo/ui/spinner"
  * ```
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-spinner
+ * @see https://ui.nayhoo.com/?path=/docs/components-spinner
  */
 export const Spinner = ({ children, className, ...props }: SpinnerProps) => {
   const [variants, rest] = extractVariantsFromProps(

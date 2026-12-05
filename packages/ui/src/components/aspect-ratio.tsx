@@ -9,6 +9,6 @@ export type AspectRatioProps = AspectRatioPrimitive.AspectRatioProps;
  * import { AspectRatio } from "@nayhoo/ui/aspect-ratio"
  * ```
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-aspect-ratio
+ * @see https://ui.nayhoo.com/?path=/docs/components-aspect-ratio
  */
 export const AspectRatio = AspectRatioPrimitive.Root;

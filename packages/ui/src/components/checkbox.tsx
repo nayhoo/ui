@@ -16,7 +16,7 @@ export type CheckboxProps = CheckboxPrimitive.CheckboxProps & CheckboxVariants;
  * import { Checkbox } from "@nayhoo/ui/checkbox"
  * ```
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-checkbox
+ * @see https://ui.nayhoo.com/?path=/docs/components-checkbox
  */
 export const Checkbox = ({ className, ...props }: CheckboxProps) => {
   const [variants, rest] = extractVariantsFromProps(

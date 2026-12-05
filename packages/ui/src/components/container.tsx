@@ -18,7 +18,7 @@ export type ContainerProps = ComponentProps<
  * import { Container } from "@nayhoo/ui/container"
  * ```
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-container
+ * @see https://ui.nayhoo.com/?path=/docs/components-container
  */
 export const Container = ({
   asChild,

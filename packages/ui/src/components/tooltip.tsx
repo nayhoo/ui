@@ -20,7 +20,7 @@ export type TooltipProps = TooltipPrimitive.TooltipProps &
  * import { Tooltip } from "@nayhoo/ui/tooltip"
  * ```
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-tooltip
+ * @see https://ui.nayhoo.com/?path=/docs/components-tooltip
  */
 export function Tooltip({
   children,

@@ -23,7 +23,7 @@ export type AvatarProps = AvatarPrimitive.AvatarProps &
  * import { Avatar } from "@nayhoo/ui/avatar"
  * ```
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-avatar
+ * @see https://ui.nayhoo.com/?path=/docs/components-avatar
  */
 export const Avatar = ({
   alt,

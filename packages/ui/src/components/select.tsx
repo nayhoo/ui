@@ -54,7 +54,7 @@ export type SelectProps = SelectPrimitive.SelectProps;
     </SelectContent>
   </Select>
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-select
+ * @see https://ui.nayhoo.com/?path=/docs/components-select
  */
 export const Select = SelectPrimitive.Root;
 

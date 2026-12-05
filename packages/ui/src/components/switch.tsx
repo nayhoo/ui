@@ -33,7 +33,7 @@ export type SwitchProps = SwitchPrimitive.SwitchProps & SwitchVariants;
  * import { Switch } from "@nayhoo/ui/switch"
  * ```
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-switch
+ * @see https://ui.nayhoo.com/?path=/docs/components-switch
  */
 export const Switch = ({ className, ...props }: SwitchProps) => {
   const [variants, rest] = extractVariantsFromProps(

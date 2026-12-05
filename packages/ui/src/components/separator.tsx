@@ -11,7 +11,7 @@ export type SeparatorProps = SeparatorPrimitive.SeparatorProps;
  * import { Separator } from "@nayhoo/ui/separator"
  * ```
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-separator
+ * @see https://ui.nayhoo.com/?path=/docs/components-separator
  */
 export const Separator = ({
   children,

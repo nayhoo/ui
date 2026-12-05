@@ -27,7 +27,7 @@ const extractElement = (as: HeadingVariants["as"]): React.ElementType => {
  * import { Heading } from "@nayhoo/ui/heading"
  * ```
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-heading
+ * @see https://ui.nayhoo.com/?path=/docs/components-heading
  */
 export const Heading = ({
   asChild,

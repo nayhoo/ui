@@ -54,7 +54,7 @@ export type DropdownMenuProps = DropdownMenuPrimitive.DropdownMenuProps;
     </DropdownMenuContent>
   </DropdownMenu>
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-dropdownmenu
+ * @see https://ui.nayhoo.com/?path=/docs/components-dropdownmenu
  */
 export const DropdownMenu = DropdownMenuPrimitive.Root;
 

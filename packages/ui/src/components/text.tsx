@@ -15,7 +15,7 @@ export type TextProps = ComponentProps<typeof defaultElement, TextVariants>;
  * import { Text } from "@nayhoo/ui/text"
  * ```
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-text
+ * @see https://ui.nayhoo.com/?path=/docs/components-text
  */
 export const Text = ({ asChild, children, className, ...props }: TextProps) => {
   const [variants, rest] = extractVariantsFromProps(props, ...text.variants());

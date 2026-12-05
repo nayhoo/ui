@@ -19,7 +19,7 @@ export type TextFieldProps = Omit<
  * import { TextField } from "@nayhoo/ui/text-field"
  * ```
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-textfield
+ * @see https://ui.nayhoo.com/?path=/docs/components-textfield
  */
 export const TextField = ({
   asChild,

@@ -14,7 +14,7 @@ export type CardProps = ComponentProps<typeof defaultElement>;
  * import { Card } from "@nayhoo/ui/card"
  * ```
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-card
+ * @see https://ui.nayhoo.com/?path=/docs/components-card
  */
 export const Card = ({ asChild, children, className, ...props }: CardProps) => {
   const Comp = asChild ? Slot : defaultElement;

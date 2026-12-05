@@ -55,7 +55,7 @@ const getStyleAs = (props: LinkProps) => {
  * import { Link } from "@nayhoo/ui/link"
  * ```
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-link
+ * @see https://ui.nayhoo.com/?path=/docs/components-link
  */
 export const Link = ({ children, className, ...props }: LinkProps) => {
   const [cn, rest] = getStyleAs(props);

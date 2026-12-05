@@ -15,7 +15,7 @@ export type BoxProps = ComponentProps<typeof defaultElement, BoxVariants>;
  * import { Box } from "@nayhoo/ui/box"
  * ```
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-box
+ * @see https://ui.nayhoo.com/?path=/docs/components-box
  */
 export const Box = ({ asChild, children, className, ...props }: BoxProps) => {
   const [variants, rest] = extractVariantsFromProps(props, ...box.variants());

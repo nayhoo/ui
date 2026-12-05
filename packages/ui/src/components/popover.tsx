@@ -24,7 +24,7 @@ export type PopoverProps = PopoverPrimitive.PopoverProps;
     </PopoverContent>
   </Popover>
  *
- * @see https://nayhoo.github.io/ui/?path=/docs/components-popover
+ * @see https://ui.nayhoo.com/?path=/docs/components-popover
  */
 export const Popover = PopoverPrimitive.Root;
 
