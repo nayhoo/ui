@@ -284,7 +284,7 @@ const CatalogCard = ({ componentName }: { componentName: string }) => {
 
       <Box>
         <Link
-          href={`/?path=/docs/components-${componentName.replaceAll("-", "")}`}
+          href={`?path=/docs/components-${componentName.replaceAll("-", "")}`}
         >
           {formatName(componentName)}
         </Link>
