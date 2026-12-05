@@ -49,16 +49,9 @@ export const checkbox = homemadeRecipe({
     WebkitTapHighlightColor: "rgba(0,0,0,0)",
 
     selectors: {
-      "&:hover": {
-        // cursor: "pointer", // TODO: as a theme token
-      },
       "&:disabled, &[data-disabled]": {
         opacity: 0.4,
         cursor: "not-allowed",
-      },
-      "&:hover:not(:disabled)": {
-        backgroundColor: theme.color.background.ghost.hovered,
-        color: theme.color.text.neutral.hovered,
       },
       "&:focus-visible": {
         outlineColor: theme.color.border.focused,
