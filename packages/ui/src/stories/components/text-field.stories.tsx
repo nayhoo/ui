@@ -26,16 +26,6 @@ export const Sizes = () => (
   </Box>
 );
 
-const cursors = ["text", "default"] as const;
-
-export const Cursors = () => (
-  <Box align="center" display="flex" gap="2" wrap="wrap">
-    {cursors.map((cursor) => (
-      <TextField key={cursor} cursor={cursor} placeholder={cursor} />
-    ))}
-  </Box>
-);
-
 const variants = ["bordered", "ghost"] as const;
 
 export const Variants = () => (
@@ -50,5 +40,12 @@ export const Error: Story = {
   args: {
     error: true,
     placeholder: "Error",
+  },
+};
+
+export const Disabled: Story = {
+  args: {
+    disabled: true,
+    placeholder: "Disabled",
   },
 };

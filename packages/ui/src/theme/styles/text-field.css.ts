@@ -14,15 +14,10 @@ export const textField = homemadeRecipe({
     width: "100%",
 
     selectors: {
-      "&:-webkit-autofill": {},
-      "&:-webkit-autofill::first-line": {
-        // fontFamily: "$untitled",
-      },
       "&:disabled": {
         opacity: 0.4,
         cursor: "not-allowed",
       },
-      "&:read-only": {},
       "&[data-invalid]": {
         borderColor: theme.color.border.negative,
       },
@@ -81,47 +76,15 @@ export const textField = homemadeRecipe({
         },
       },
     },
-    /** @default text */
-    cursor: {
-      default: {
-        cursor: "default",
-        selectors: {
-          "&:focus": {
-            cursor: "text",
-          },
-        },
-      },
-      text: {
-        cursor: "text",
-      },
-    },
     /** @default bordered */
     variant: {
       bordered: {
         backgroundColor: theme.color.background.ghost.default,
         borderColor: theme.color.border.neutral,
-
-        selectors: {
-          "&:hover:not(:disabled)": {
-            backgroundColor: theme.color.background.neutral.hovered,
-          },
-          "&:active:not(:disabled)": {
-            backgroundColor: theme.color.background.neutral.pressed,
-          },
-        },
       },
       ghost: {
         backgroundColor: theme.color.background.ghost.default,
         borderColor: theme.color.border.ghost,
-
-        selectors: {
-          "&:hover:not(:disabled)": {
-            backgroundColor: theme.color.background.ghost.hovered,
-          },
-          "&:active:not(:disabled)": {
-            backgroundColor: theme.color.background.ghost.pressed,
-          },
-        },
       },
     },
     /** @default false */
@@ -133,7 +96,6 @@ export const textField = homemadeRecipe({
   },
   defaultVariants: {
     size: "2",
-    cursor: "text",
     variant: "bordered",
     error: false,
   },
