@@ -8,6 +8,7 @@ export const _switch = homemadeRecipe({
     backgroundColor: theme.color.background.neutral.default,
     border: "none",
     borderRadius: theme.radii.full,
+    flexShrink: 0,
     position: "relative",
     WebkitTapHighlightColor: "rgba(0, 0, 0, 0)",
 

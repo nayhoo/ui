@@ -3,6 +3,7 @@ import { keyframes, style } from "@vanilla-extract/css";
 
 export const accordion = style({
   borderRadius: theme.radii[2],
+  width: "300px",
 });
 
 export const accordionItem = style({
@@ -22,6 +23,9 @@ export const accordionItem = style({
     "&:focus-within": {
       position: "relative",
       zIndex: 1,
+      outlineColor: theme.color.border.focused,
+      outlineStyle: theme.border.style.focused,
+      outlineWidth: theme.border.width.focused,
     },
   },
 });
@@ -82,11 +86,13 @@ export const accordionHeader = style({
 });
 
 export const accordionTrigger = style({
+  all: "unset",
+
   alignItems: "center",
   backgroundColor: theme.color.background.ghost.default,
-  borderWidth: theme.border.width.default,
-  borderStyle: theme.border.style.default,
   borderColor: theme.color.border.ghost,
+  borderStyle: theme.border.style.default,
+  borderWidth: theme.border.width.default,
   color: theme.color.text.default,
   display: "flex",
   flex: 1,
@@ -103,6 +109,7 @@ export const accordionTrigger = style({
   selectors: {
     "&:hover": {
       backgroundColor: theme.color.background.ghost.hovered,
+      cursor: "default",
     },
   },
 });

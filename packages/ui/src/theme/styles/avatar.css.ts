@@ -4,10 +4,9 @@ import { style } from "@vanilla-extract/css";
 import { HomemadeRecipeVariants } from "homemade-recipes";
 
 export const avatarImage = style({
-  display: "flex",
+  borderRadius: "inherit",
   height: "100%",
   objectFit: "cover",
-  verticalAlign: "middle",
   width: "100%",
 });
 
@@ -16,8 +15,7 @@ export const avatar = homemadeRecipe({
     alignItems: "center",
     backgroundColor: theme.color.background.surface.raised,
     borderRadius: theme.radii[2],
-    color: theme.color.text.default,
-    display: "flex",
+    display: "inline-flex",
     flexShrink: 0,
     justifyContent: "center",
     overflow: "hidden",
@@ -66,7 +64,7 @@ export const avatar = homemadeRecipe({
     /** @default false */
     inactive: {
       true: {
-        opacity: ".4",
+        opacity: "0.4",
       },
     },
     /** @default false */
@@ -89,10 +87,6 @@ export const avatar = homemadeRecipe({
             // cursor: "pointer", // TODO: as a theme token
           },
           "&:hover::after": {
-            opacity: "1",
-          },
-          '&[data-state="open"]::after': {
-            backgroundColor: "rgba(0, 0, 0, 0.12)",
             opacity: "1",
           },
         },

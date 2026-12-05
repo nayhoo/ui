@@ -31,13 +31,14 @@ export const checkboxIndicator = homemadeRecipe({
 
 export const checkbox = homemadeRecipe({
   base: {
+    flexShrink: 0,
     alignItems: "center",
     appearance: "none",
-    borderWidth: theme.border.width.default,
-    borderStyle: theme.border.style.default,
     backgroundColor: theme.color.background.ghost.default,
-    color: theme.color.text.default,
     borderColor: theme.color.border.neutral,
+    borderStyle: theme.border.style.default,
+    borderWidth: theme.border.width.default,
+    color: theme.color.text.default,
     display: "inline-flex",
     justifyContent: "center",
     lineHeight: "1",

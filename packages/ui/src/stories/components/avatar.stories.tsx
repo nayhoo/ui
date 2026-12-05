@@ -1,8 +1,15 @@
 import { Avatar } from "@/components/avatar";
 import { Box } from "@/components/box";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from "@/components/dropdown-menu";
 import { AvatarProps } from "@radix-ui/react-avatar";
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import nintenPNG from "./static/ninten.png";
+import nintenPNG from "../static/ninten.png";
 
 const meta = {
   title: "Components/Avatar",
@@ -48,8 +55,18 @@ export const Inactive: Story = {
   },
 };
 
-export const Interactive: Story = {
-  args: {
-    interactive: true,
-  },
+export const Interactive = (args: AvatarProps) => {
+  return (
+    <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+        <Avatar interactive {...args} />
+      </DropdownMenuTrigger>
+
+      <DropdownMenuContent size="1">
+        <DropdownMenuItem>Profile</DropdownMenuItem>
+        <DropdownMenuSeparator />
+        <DropdownMenuItem>Logout</DropdownMenuItem>
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
 };

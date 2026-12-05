@@ -61,8 +61,8 @@ import { Text } from "@/components/text";
 import { TextField } from "@/components/text-field";
 import { Tooltip } from "@/components/tooltip";
 import React, { useState } from "react";
-import swampJPG from "../static/DSC00030.JPG";
-import nintenPNG from "../static/ninten.png";
+import swampJPG from "../../static/DSC00030.JPG";
+import nintenPNG from "../../static/ninten.png";
 
 // TODO: this could be cleaned up
 
