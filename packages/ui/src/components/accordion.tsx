@@ -14,6 +14,15 @@ export type AccordionProps =
   | AccordionPrimitive.AccordionSingleProps
   | AccordionPrimitive.AccordionMultipleProps;
 
+/**
+ * A vertically stacked set of interactive headings representing a section of expandable content
+ *
+ * ```tsx
+ * import { Accordion } from "@nayhoo/ui/accordion"
+ * ```
+ *
+ * @see https://ui.nayhoo.com/?path=/docs/components-accordion
+ */
 export const Accordion = ({ className, ...props }: AccordionProps) => (
   <AccordionPrimitive.Root
     {...props}

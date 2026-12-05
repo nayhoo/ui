@@ -6,6 +6,15 @@ export type SkeletonProps = React.ComponentProps<"div"> & {
   loaded?: boolean;
 };
 
+/**
+ * An animated loading state alternative to a `Spinner` that has shape
+ *
+ * ```tsx
+ * import { Skeleton } from "@nayhoo/ui/skeleton"
+ * ```
+ *
+ * @see https://ui.nayhoo.com/?path=/docs/components-skeleton
+ */
 export const Skeleton = ({
   children,
   className,

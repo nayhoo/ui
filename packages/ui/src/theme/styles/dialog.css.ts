@@ -18,15 +18,12 @@ export const dialogContent = homemadeRecipe({
       transform: "translate(-50%, -50%)",
       willChange: "transform",
       zIndex: theme.zIndex[5],
+      width: "100%",
     },
   ],
 
   variants: {
-    fullWidth: {
-      true: {
-        width: "100%",
-      },
-    },
+    /** @default 1 */
     size: {
       "1": {
         maxWidth: "430px",
@@ -43,7 +40,7 @@ export const dialogContent = homemadeRecipe({
     },
   },
   defaultVariants: {
-    size: "4",
+    size: "1",
   },
 });
 

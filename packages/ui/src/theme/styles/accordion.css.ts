@@ -102,7 +102,6 @@ export const accordionTrigger = style({
 
   selectors: {
     "&:hover": {
-      cursor: "pointer",
       backgroundColor: theme.color.background.ghost.hovered,
     },
   },

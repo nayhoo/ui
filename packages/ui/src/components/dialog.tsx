@@ -18,6 +18,12 @@ import { Text } from "./text";
 export type DialogProps = DialogPrimitive.DialogProps;
 
 /**
+ * Displays content in an popup dialog
+ *
+ * ```tsx
+ * import { Dialog } from "@nayhoo/ui/dialog"
+ * ```
+ *
  * @example
  *  <Dialog>
  *    <DialogTrigger asChild>
@@ -44,6 +50,8 @@ export type DialogProps = DialogPrimitive.DialogProps;
  *      </DialogFooter>
  *    </DialogContent>
  *  </Dialog>
+ *
+ * @see https://ui.nayhoo.com/?path=/docs/components-dialog
  */
 export const Dialog = DialogPrimitive.Root;
 

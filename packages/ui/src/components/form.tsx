@@ -4,6 +4,15 @@ import { Text } from "./text";
 
 export type FormProps = FormPrimitive.FormProps;
 
+/**
+ * Captures data from an user with form controls
+ *
+ * ```tsx
+ * import { Form } from "@nayhoo/ui/form"
+ * ```
+ *
+ * @see https://ui.nayhoo.com/?path=/docs/components-form
+ */
 export const Form = (props: FormProps) => (
   <Box asChild display="grid" gap="2">
     <FormPrimitive.Root {...props} />

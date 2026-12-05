@@ -1,3 +1,9 @@
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/accordion";
 import { AspectRatio } from "@/components/aspect-ratio";
 import { Avatar } from "@/components/avatar";
 import { Badge } from "@/components/badge";
@@ -7,6 +13,17 @@ import { Card } from "@/components/card";
 import { Checkbox } from "@/components/checkbox";
 import { Container } from "@/components/container";
 import {
+  Dialog,
+  DialogBody,
+  DialogClose,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from "@/components/dialog";
+import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
@@ -14,6 +31,13 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/dropdown-menu";
+import {
+  Form,
+  FormControl,
+  FormField,
+  FormLabel,
+  FormMessage,
+} from "@/components/form";
 import { Heading } from "@/components/heading";
 import { IconButton } from "@/components/icon-button";
 import { Image } from "@/components/image";
@@ -30,6 +54,7 @@ import {
   SelectValue,
 } from "@/components/select";
 import { Separator } from "@/components/separator";
+import { Skeleton } from "@/components/skeleton";
 import { Spinner } from "@/components/spinner";
 import { Switch } from "@/components/switch";
 import { Text } from "@/components/text";
@@ -42,6 +67,17 @@ import nintenPNG from "../static/ninten.png";
 // TODO: this could be cleaned up
 
 const componentMap = new Map<string, React.ReactNode>([
+  [
+    "accordion",
+    <Accordion key="accordion" collapsible type="single">
+      <AccordionItem value="item-1">
+        <AccordionTrigger>What is an accordion?</AccordionTrigger>
+        <AccordionContent>
+          An accordion is a vertically stacked set of ...
+        </AccordionContent>
+      </AccordionItem>
+    </Accordion>,
+  ],
   [
     "aspect-ratio",
     <Box key="aspect-ratio" style={{ maxWidth: "100px", width: "100%" }}>
@@ -78,6 +114,33 @@ const componentMap = new Map<string, React.ReactNode>([
       key="container"
       style={{ border: "1px solid blue", height: 50 }}
     />,
+  ],
+  [
+    "dialog",
+    <Dialog key="dialog">
+      <DialogTrigger asChild>
+        <Button>Open dialog</Button>
+      </DialogTrigger>
+      <DialogContent size="1">
+        <DialogHeader>
+          <DialogTitle>Title</DialogTitle>
+        </DialogHeader>
+
+        <DialogBody>
+          <DialogDescription>Description</DialogDescription>
+        </DialogBody>
+
+        <DialogFooter>
+          <DialogClose asChild>
+            <Button>Cancel</Button>
+          </DialogClose>
+
+          <Button sentiment="brand" variant="solid">
+            Submit
+          </Button>
+        </DialogFooter>
+      </DialogContent>
+    </Dialog>,
   ],
   [
     "dropdown-menu",
@@ -126,6 +189,20 @@ const componentMap = new Map<string, React.ReactNode>([
         <DropdownMenuItem>Colm Tuite</DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>,
+  ],
+  [
+    "form",
+    <Form key="form">
+      <FormField name="password">
+        <Box align="baseline" display="flex" justify="between" gap="2">
+          <FormLabel>Password</FormLabel>
+          <FormMessage match="valueMissing">This field is required</FormMessage>
+        </Box>
+        <FormControl asChild>
+          <TextField required type="password" />
+        </FormControl>
+      </FormField>
+    </Form>,
   ],
   ["heading", <Heading key="heading">Heading</Heading>],
   [
@@ -204,6 +281,7 @@ const componentMap = new Map<string, React.ReactNode>([
     </Select>,
   ],
   ["separator", <Separator key="separator" />],
+  ["skeleton", <Skeleton key="skeleton" style={{ height: 50, width: 50 }} />],
   ["spinner", <Spinner key="spinner" />],
   ["switch", <Switch key="switch" />],
   ["text-field", <TextField key="text-field" placeholder="Text field" />],
