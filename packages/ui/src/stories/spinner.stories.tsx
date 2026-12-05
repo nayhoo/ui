@@ -15,7 +15,7 @@ export const Sandbox: Story = {};
 const sizes = ["1", "2", "3"] as const;
 
 export const Sizes = () => (
-  <Box align="center" display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {sizes.map((size) => (
       <Spinner key={size} size={size} />
     ))}

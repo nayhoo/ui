@@ -26,7 +26,7 @@ const sentiments = [
 const variants = ["solid", "bordered", "ghost"] as const;
 
 export const Flavours = () => (
-  <Box columns="5" display="grid" gap="2">
+  <Box columns={{ initial: "2", xs: "3", sm: "5" }} display="grid" gap="2">
     {variants.map((variant) =>
       sentiments.map((sentiment) => (
         <Button
@@ -42,7 +42,7 @@ export const Flavours = () => (
 );
 
 export const Disabled = () => (
-  <Box columns="5" display="grid" gap="2">
+  <Box columns={{ initial: "3", xs: "4", sm: "5" }} display="grid" gap="2">
     {variants.map((variant) =>
       sentiments.map((sentiment) => (
         <Button
@@ -59,7 +59,7 @@ export const Disabled = () => (
 );
 
 export const Loading = () => (
-  <Box columns="5" display="grid" gap="2">
+  <Box columns={{ initial: "3", xs: "4", sm: "5" }} display="grid" gap="2">
     {variants.map((variant) =>
       sentiments.map((sentiment) => (
         <Button
@@ -78,7 +78,7 @@ export const Loading = () => (
 const sizes = ["1", "2", "3"] as const;
 
 export const Sizes = () => (
-  <Box align="center" display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {sizes.map((size) => (
       <Button key={size} size={size}>
         Size {size}
@@ -88,7 +88,7 @@ export const Sizes = () => (
 );
 
 export const Round = () => (
-  <Box display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {variants.map((variant) => (
       <Button key={variant} round variant={variant}>
         Button
@@ -124,7 +124,7 @@ const RightArrowIcon = () => (
 );
 
 export const Icon = () => (
-  <Box display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     <Button leftIcon={<RightArrowIcon />}>Left Icon</Button>
     <Button rightIcon={<RightArrowIcon />}>Right Icon</Button>
     <Button loading rightIcon={<RightArrowIcon />}>

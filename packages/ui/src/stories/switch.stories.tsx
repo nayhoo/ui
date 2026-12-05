@@ -16,7 +16,7 @@ export const Sandbox: Story = {};
 const sizes = ["1", "2"] as const;
 
 export const Sizes = () => (
-  <Box align="center" display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {sizes.map((size) => (
       <Switch key={size} size={size} />
     ))}

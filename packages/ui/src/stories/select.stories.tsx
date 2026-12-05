@@ -67,7 +67,7 @@ const sizes = ["1", "2"] as const;
 
 export const Sizes = () => {
   return (
-    <Box align="center" display="flex" gap="2">
+    <Box align="center" display="flex" gap="2" wrap="wrap">
       {sizes.map((size) => (
         <Select key={size}>
           <SelectTrigger size={size}>
@@ -106,7 +106,7 @@ const variants = ["bordered", "ghost"] as const;
 
 export const Variants = () => {
   return (
-    <Box align="center" display="flex" gap="2">
+    <Box align="center" display="flex" gap="2" wrap="wrap">
       {variants.map((variant) => (
         <Select key={variant}>
           <SelectTrigger variant={variant}>

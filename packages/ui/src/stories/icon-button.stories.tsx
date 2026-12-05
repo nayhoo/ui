@@ -36,7 +36,7 @@ export const Sandbox: Story = {};
 const variants = ["bordered", "ghost"] as const;
 
 export const Variants = () => (
-  <Box display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {variants.map((variant) => (
       <IconButton key={variant} aria-label="Next" variant={variant}>
         <RightArrowIcon />
@@ -46,7 +46,7 @@ export const Variants = () => (
 );
 
 export const Disabled = () => (
-  <Box display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {variants.map((variant) => (
       <IconButton key={variant} aria-label="Next" disabled variant={variant}>
         <RightArrowIcon />
@@ -56,7 +56,7 @@ export const Disabled = () => (
 );
 
 export const Loading = () => (
-  <Box display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {variants.map((variant) => (
       <IconButton key={variant} aria-label="Next" loading variant={variant}>
         <RightArrowIcon />
@@ -68,7 +68,7 @@ export const Loading = () => (
 const sizes = ["1", "2", "3"] as const;
 
 export const Sizes = () => (
-  <Box align="center" display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {sizes.map((size) => (
       <IconButton key={size} aria-label="Next" size={size}>
         <RightArrowIcon />
@@ -78,7 +78,7 @@ export const Sizes = () => (
 );
 
 export const Round = () => (
-  <Box display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {variants.map((variant) => (
       <IconButton key={variant} aria-label="Next" round variant={variant}>
         <RightArrowIcon />

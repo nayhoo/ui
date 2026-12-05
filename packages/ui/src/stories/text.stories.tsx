@@ -26,7 +26,7 @@ const colors = [
 ] as const;
 
 export const Colors = () => (
-  <Box display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {colors.map((color) => (
       <Text key={color} color={color}>
         {color}
@@ -47,7 +47,7 @@ export const onSolid = () => {
 const sizes = ["1", "2", "3", "4", "5", "6", "7", "8", "9"] as const;
 
 export const Sizes = () => (
-  <Box align="baseline" display="flex" gap="2">
+  <Box align="baseline" display="flex" gap="2" wrap="wrap">
     {sizes.map((size) => (
       <Text key={size} size={size}>
         Size {size}
@@ -59,7 +59,7 @@ export const Sizes = () => (
 const weights = ["regular", "medium", "bold"] as const;
 
 export const Weights = () => (
-  <Box display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {weights.map((weight) => (
       <Text key={weight} weight={weight}>
         {weight}

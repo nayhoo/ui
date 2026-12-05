@@ -18,7 +18,7 @@ export const Sandbox: Story = {};
 const sizes = ["inherit", "1", "2", "3"] as const;
 
 export const Sizes = () => (
-  <Box align="baseline" display="flex" gap="2">
+  <Box align="baseline" display="flex" gap="2" wrap="wrap">
     {sizes.map((size) => (
       <Link key={size} size={size}>
         Size {size}
@@ -29,7 +29,7 @@ export const Sizes = () => (
 
 /** Use the `styleAs` prop to change the link style. This prop is purely cosmetic and does not change the semantics. Accepts additional props for the selected `styleAs`. */
 export const StyleAs = () => (
-  <Box display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     <Link styleAs="Button">Link Button</Link>
     <Link aria-label="External link" styleAs="IconButton">
       <svg

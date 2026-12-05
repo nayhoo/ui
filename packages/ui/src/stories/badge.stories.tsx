@@ -25,7 +25,7 @@ const sentiments = [
 ] as const;
 
 export const Sentiments = () => (
-  <Box columns="5" display="grid" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {sentiments.map((sentiment) => (
       <Badge key={sentiment} sentiment={sentiment}>
         {sentiment}
@@ -37,7 +37,7 @@ export const Sentiments = () => (
 const sizes = ["1", "2"] as const;
 
 export const Sizes = () => (
-  <Box align="center" display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {sizes.map((size) => (
       <Badge key={size} size={size}>
         Size {size}

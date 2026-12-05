@@ -19,7 +19,7 @@ export const Sandbox: Story = {};
 const sizes = ["1", "2", "3"] as const;
 
 export const Sizes = () => (
-  <Box align="center" display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {sizes.map((size) => (
       <TextField key={size} placeholder={`Size ${size}`} size={size} />
     ))}
@@ -29,7 +29,7 @@ export const Sizes = () => (
 const cursors = ["text", "default"] as const;
 
 export const Cursors = () => (
-  <Box align="center" display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {cursors.map((cursor) => (
       <TextField key={cursor} cursor={cursor} placeholder={cursor} />
     ))}
@@ -39,7 +39,7 @@ export const Cursors = () => (
 const variants = ["bordered", "ghost"] as const;
 
 export const Variants = () => (
-  <Box align="center" display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {variants.map((variant) => (
       <TextField key={variant} variant={variant} placeholder={variant} />
     ))}

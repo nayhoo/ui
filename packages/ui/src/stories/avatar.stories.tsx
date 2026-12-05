@@ -29,7 +29,7 @@ export const Fallback: Story = {
 const sizes = ["1", "2", "3"] as const;
 
 export const Sizes = (args: AvatarProps) => (
-  <Box align="center" display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {sizes.map((size) => (
       <Avatar key={size} size={size} {...args} />
     ))}

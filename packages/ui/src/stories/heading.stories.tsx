@@ -18,7 +18,7 @@ export const Sandbox: Story = {};
 const tags = ["h1", "h2", "h3", "h4", "h5", "h6"] as const;
 
 export const Sizes = () => (
-  <Box align="baseline" display="flex" gap="2">
+  <Box align="baseline" display="flex" gap="2" wrap="wrap">
     {tags.map((tag) => (
       <Heading key={tag} as={tag}>
         {tag} Heading
@@ -30,7 +30,7 @@ export const Sizes = () => (
 const weights = ["regular", "medium", "bold"] as const;
 
 export const Weights = () => (
-  <Box display="flex" gap="2">
+  <Box align="center" display="flex" gap="2" wrap="wrap">
     {weights.map((weight) => (
       <Heading key={weight} weight={weight}>
         {weight}
@@ -41,7 +41,7 @@ export const Weights = () => (
 
 /** Use the `styleAs` prop to change the heading style. This prop is purely cosmetic and does not change the semantics. */
 export const StyleAs = () => (
-  <Box align="baseline" display="flex" gap="2">
+  <Box align="baseline" display="flex" gap="2" wrap="wrap">
     {tags.map((tag) => (
       <Heading key={tag} styleAs={tag}>
         h1 Heading

@@ -84,7 +84,7 @@ const sizes = ["1", "2"] as const;
 
 export const Sizes = () => {
   return (
-    <Box align="center" display="flex" gap="2">
+    <Box align="center" display="flex" gap="2" wrap="wrap">
       {sizes.map((size) => (
         <DropdownMenu key={size}>
           <DropdownMenuTrigger asChild>
