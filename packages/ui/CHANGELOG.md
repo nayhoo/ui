@@ -1,5 +1,13 @@
 # @nayhoo/ui
 
+## 0.29.1
+
+### Patch Changes
+
+- b873409: removed 'default' cursor variant from textfield; removed hover and active styles from textfield
+- 4febe1d: removed hover styles from checkbox
+- 2636360: Updated DialogContent default width to 100% and default size variant; removed cursor pointer from accordion
+
 ## 0.29.0
 
 ### Minor Changes
