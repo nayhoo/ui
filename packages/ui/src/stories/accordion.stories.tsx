@@ -9,6 +9,9 @@ const meta = {
     "Accordion.Item": Accordion.Item,
     "Accordion.Trigger": Accordion.Trigger,
   },
+  parameters: {
+    layout: "padded",
+  },
   args: {
     children: (
       <>
@@ -53,6 +56,7 @@ const meta = {
         </Accordion.Item>
       </>
     ),
+    collapsible: true,
   },
 } satisfies Meta<typeof Accordion>;
 

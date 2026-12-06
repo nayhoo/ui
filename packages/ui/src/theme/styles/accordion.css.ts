@@ -3,7 +3,9 @@ import { keyframes, style } from "@vanilla-extract/css";
 
 export const accordion = style({
   borderRadius: theme.radii[2],
-  width: "300px",
+  display: "flex",
+  flexDirection: "column",
+  width: "100%",
 });
 
 export const accordionItem = style({
