@@ -1,9 +1,9 @@
+import { Text } from "@/components/text";
 import { AvatarVariants, avatar, avatarImage } from "@/theme/styles/avatar.css";
 import { extractVariantsFromProps } from "@/utils/extract-variants";
 import { mergeClasses } from "@/utils/merge-classes";
 import * as AvatarPrimitive from "@radix-ui/react-avatar";
 import React from "react";
-import { Text } from "./text";
 
 export type AvatarProps = AvatarPrimitive.AvatarProps &
   AvatarVariants & {
@@ -17,7 +17,7 @@ export type AvatarProps = AvatarPrimitive.AvatarProps &
   };
 
 /**
- * Profile picture, user initials or fallback icon
+ * An image element with a fallback for representing the user
  *
  * ```tsx
  * import { Avatar } from "@nayhoo/ui/avatar"

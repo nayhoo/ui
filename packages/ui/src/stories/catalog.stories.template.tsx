@@ -1,9 +1,4 @@
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/accordion";
+import { Accordion } from "@/components/accordion";
 import { AspectRatio } from "@/components/aspect-ratio";
 import { Avatar } from "@/components/avatar";
 import { Badge } from "@/components/badge";
@@ -12,47 +7,15 @@ import { Button } from "@/components/button";
 import { Card } from "@/components/card";
 import { Checkbox } from "@/components/checkbox";
 import { Container } from "@/components/container";
-import {
-  Dialog,
-  DialogBody,
-  DialogClose,
-  DialogContent,
-  DialogDescription,
-  DialogFooter,
-  DialogHeader,
-  DialogTitle,
-  DialogTrigger,
-} from "@/components/dialog";
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuLabel,
-  DropdownMenuSeparator,
-  DropdownMenuTrigger,
-} from "@/components/dropdown-menu";
-import {
-  Form,
-  FormControl,
-  FormField,
-  FormLabel,
-  FormMessage,
-} from "@/components/form";
+import { Dialog } from "@/components/dialog";
+import { DropdownMenu } from "@/components/dropdown-menu";
+import { Form } from "@/components/form";
 import { Heading } from "@/components/heading";
 import { IconButton } from "@/components/icon-button";
 import { Image } from "@/components/image";
 import { Link } from "@/components/link";
-import { Popover, PopoverContent, PopoverTrigger } from "@/components/popover";
-import {
-  Select,
-  SelectContent,
-  SelectGroup,
-  SelectItem,
-  SelectLabel,
-  SelectSeparator,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/select";
+import { Popover } from "@/components/popover";
+import { Select } from "@/components/select";
 import { Separator } from "@/components/separator";
 import { Skeleton } from "@/components/skeleton";
 import { Spinner } from "@/components/spinner";
@@ -60,22 +23,22 @@ import { Switch } from "@/components/switch";
 import { Text } from "@/components/text";
 import { TextField } from "@/components/text-field";
 import { Tooltip } from "@/components/tooltip";
+import swampJPG from "@/stories/static/DSC00030.JPG";
+import nintenPNG from "@/stories/static/ninten.png";
 import React, { useState } from "react";
-import swampJPG from "../../static/DSC00030.JPG";
-import nintenPNG from "../../static/ninten.png";
 
 // TODO: this could be cleaned up
 
 const componentMap = new Map<string, React.ReactNode>([
   [
     "accordion",
-    <Accordion key="accordion" collapsible type="single">
-      <AccordionItem value="item-1">
-        <AccordionTrigger>What is an accordion?</AccordionTrigger>
-        <AccordionContent>
+    <Accordion key="accordion" collapsible>
+      <Accordion.Item value="item-1">
+        <Accordion.Trigger>What is an accordion?</Accordion.Trigger>
+        <Accordion.Content>
           An accordion is a vertically stacked set of ...
-        </AccordionContent>
-      </AccordionItem>
+        </Accordion.Content>
+      </Accordion.Item>
     </Accordion>,
   ],
   [
@@ -118,34 +81,34 @@ const componentMap = new Map<string, React.ReactNode>([
   [
     "dialog",
     <Dialog key="dialog">
-      <DialogTrigger asChild>
+      <Dialog.Trigger asChild>
         <Button>Open dialog</Button>
-      </DialogTrigger>
-      <DialogContent size="1">
-        <DialogHeader>
-          <DialogTitle>Title</DialogTitle>
-        </DialogHeader>
+      </Dialog.Trigger>
+      <Dialog.Content size="1">
+        <Dialog.Header>
+          <Dialog.Title>Title</Dialog.Title>
+        </Dialog.Header>
 
-        <DialogBody>
-          <DialogDescription>Description</DialogDescription>
-        </DialogBody>
+        <Dialog.Body>
+          <Dialog.Description>Description</Dialog.Description>
+        </Dialog.Body>
 
-        <DialogFooter>
-          <DialogClose asChild>
+        <Dialog.Footer>
+          <Dialog.Close asChild>
             <Button>Cancel</Button>
-          </DialogClose>
+          </Dialog.Close>
 
           <Button sentiment="brand" variant="solid">
             Submit
           </Button>
-        </DialogFooter>
-      </DialogContent>
+        </Dialog.Footer>
+      </Dialog.Content>
     </Dialog>,
   ],
   [
     "dropdown-menu",
     <DropdownMenu key="dropdown-menu">
-      <DropdownMenuTrigger asChild>
+      <DropdownMenu.Trigger asChild>
         <IconButton round>
           <svg
             width="15"
@@ -162,46 +125,48 @@ const componentMap = new Map<string, React.ReactNode>([
             ></path>
           </svg>
         </IconButton>
-      </DropdownMenuTrigger>
+      </DropdownMenu.Trigger>
 
-      <DropdownMenuContent>
-        <DropdownMenuItem>
+      <DropdownMenu.Content>
+        <DropdownMenu.Item>
           New Tab <div>⌘+T</div>
-        </DropdownMenuItem>
-        <DropdownMenuItem>
+        </DropdownMenu.Item>
+        <DropdownMenu.Item>
           New Window <div>⌘+N</div>
-        </DropdownMenuItem>
-        <DropdownMenuItem disabled>
+        </DropdownMenu.Item>
+        <DropdownMenu.Item disabled>
           New Private Window <div>⇧+⌘+N</div>
-        </DropdownMenuItem>
+        </DropdownMenu.Item>
 
-        <DropdownMenuSeparator />
+        <DropdownMenu.Separator />
 
-        <DropdownMenuItem>
+        <DropdownMenu.Item>
           Show Bookmarks <div>⌘+B</div>
-        </DropdownMenuItem>
-        <DropdownMenuItem>Show Full URLs</DropdownMenuItem>
+        </DropdownMenu.Item>
+        <DropdownMenu.Item>Show Full URLs</DropdownMenu.Item>
 
-        <DropdownMenuSeparator />
+        <DropdownMenu.Separator />
 
-        <DropdownMenuLabel>People</DropdownMenuLabel>
-        <DropdownMenuItem>Pedro Duarte</DropdownMenuItem>
-        <DropdownMenuItem>Colm Tuite</DropdownMenuItem>
-      </DropdownMenuContent>
+        <DropdownMenu.Label>People</DropdownMenu.Label>
+        <DropdownMenu.Item>Pedro Duarte</DropdownMenu.Item>
+        <DropdownMenu.Item>Colm Tuite</DropdownMenu.Item>
+      </DropdownMenu.Content>
     </DropdownMenu>,
   ],
   [
     "form",
     <Form key="form">
-      <FormField name="password">
+      <Form.Field name="password">
         <Box align="baseline" display="flex" justify="between" gap="2">
-          <FormLabel>Password</FormLabel>
-          <FormMessage match="valueMissing">This field is required</FormMessage>
+          <Form.Label>Password</Form.Label>
+          <Form.Message match="valueMissing">
+            This field is required
+          </Form.Message>
         </Box>
-        <FormControl asChild>
+        <Form.Control asChild>
           <TextField required type="password" />
-        </FormControl>
-      </FormField>
+        </Form.Control>
+      </Form.Field>
     </Form>,
   ],
   ["heading", <Heading key="heading">Heading</Heading>],
@@ -237,47 +202,47 @@ const componentMap = new Map<string, React.ReactNode>([
   [
     "popover",
     <Popover key="popover">
-      <PopoverTrigger asChild>
+      <Popover.Trigger asChild>
         <Button>Open popover</Button>
-      </PopoverTrigger>
+      </Popover.Trigger>
 
-      <PopoverContent>
+      <Popover.Content>
         <Box direction="column" display="flex" gap="2">
           <Text color="subtle">Your Name, Please</Text>
           <TextField placeholder="Ninten" />
         </Box>
-      </PopoverContent>
+      </Popover.Content>
     </Popover>,
   ],
   [
     "select",
     <Select key="select">
-      <SelectTrigger>
-        <SelectValue placeholder="Select an item" />
-      </SelectTrigger>
-      <SelectContent>
-        <SelectGroup>
-          <SelectLabel>Fruits</SelectLabel>
-          <SelectItem value="apple">Apple</SelectItem>
-          <SelectItem value="banana">Banana</SelectItem>
-          <SelectItem value="blueberry">Blueberry</SelectItem>
-          <SelectItem value="grapes">Grapes</SelectItem>
-          <SelectItem value="pineapple">Pineapple</SelectItem>
-        </SelectGroup>
+      <Select.Trigger>
+        <Select.Value placeholder="Select an item" />
+      </Select.Trigger>
+      <Select.Content>
+        <Select.Group>
+          <Select.Label>Fruits</Select.Label>
+          <Select.Item value="apple">Apple</Select.Item>
+          <Select.Item value="banana">Banana</Select.Item>
+          <Select.Item value="blueberry">Blueberry</Select.Item>
+          <Select.Item value="grapes">Grapes</Select.Item>
+          <Select.Item value="pineapple">Pineapple</Select.Item>
+        </Select.Group>
 
-        <SelectSeparator />
+        <Select.Separator />
 
-        <SelectGroup>
-          <SelectLabel>Vegetables</SelectLabel>
-          <SelectItem value="aubergine">Aubergine</SelectItem>
-          <SelectItem value="broccoli">Broccoli</SelectItem>
-          <SelectItem value="carrot" disabled>
+        <Select.Group>
+          <Select.Label>Vegetables</Select.Label>
+          <Select.Item value="aubergine">Aubergine</Select.Item>
+          <Select.Item value="broccoli">Broccoli</Select.Item>
+          <Select.Item value="carrot" disabled>
             Carrot
-          </SelectItem>
-          <SelectItem value="courgette">Courgette</SelectItem>
-          <SelectItem value="leek">Leek</SelectItem>
-        </SelectGroup>
-      </SelectContent>
+          </Select.Item>
+          <Select.Item value="courgette">Courgette</Select.Item>
+          <Select.Item value="leek">Leek</Select.Item>
+        </Select.Group>
+      </Select.Content>
     </Select>,
   ],
   ["separator", <Separator key="separator" />],

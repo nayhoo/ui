@@ -5,7 +5,7 @@ import { Button } from "@/components/button";
 import { Checkbox } from "@/components/checkbox";
 import { IconButton } from "@/components/icon-button";
 import { Link } from "@/components/link";
-import { Select, SelectTrigger, SelectValue } from "@/components/select";
+import { Select } from "@/components/select";
 import { Spinner } from "@/components/spinner";
 import { Switch } from "@/components/switch";
 import { Text } from "@/components/text";
@@ -46,9 +46,9 @@ export const Size1 = () => (
       </svg>
     </IconButton>
     <Select>
-      <SelectTrigger size="1">
-        <SelectValue placeholder="Select" />
-      </SelectTrigger>
+      <Select.Trigger size="1">
+        <Select.Value placeholder="Select" />
+      </Select.Trigger>
     </Select>
     <TextField size="1" placeholder="Text field" />
     <Link size="1">Link</Link>
@@ -81,9 +81,9 @@ export const Size2 = () => (
       </svg>
     </IconButton>
     <Select>
-      <SelectTrigger size="2">
-        <SelectValue placeholder="Select" />
-      </SelectTrigger>
+      <Select.Trigger size="2">
+        <Select.Value placeholder="Select" />
+      </Select.Trigger>
     </Select>
     <TextField size="2" placeholder="Text field" />
     <Link size="2">Link</Link>

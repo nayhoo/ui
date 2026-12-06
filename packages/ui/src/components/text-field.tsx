@@ -13,7 +13,7 @@ export type TextFieldProps = Omit<
   TextFieldVariants;
 
 /**
- * A control that allows the user to input text
+ * Captures user input
  *
  * ```tsx
  * import { TextField } from "@nayhoo/ui/text-field"

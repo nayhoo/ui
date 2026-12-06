@@ -1,7 +1,7 @@
 import { AspectRatio } from "@/components/aspect-ratio";
 import { Image } from "@/components/image";
+import swampJPG from "@/stories/static/DSC00030.JPG";
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import swampJPG from "../static/DSC00030.JPG";
 
 const meta = {
   title: "Components/AspectRatio",

@@ -1,11 +1,6 @@
 import { Box } from "@/components/box";
 import { Button } from "@/components/button";
-import {
-  Popover,
-  PopoverClose,
-  PopoverContent,
-  PopoverTrigger,
-} from "@/components/popover";
+import { Popover } from "@/components/popover";
 import { Text } from "@/components/text";
 import { TextField } from "@/components/text-field";
 import type { Meta, StoryObj } from "@storybook/react-vite";
@@ -14,23 +9,23 @@ const meta = {
   title: "Components/Popover",
   component: Popover,
   subcomponents: {
-    PopoverTrigger,
-    PopoverContent,
-    PopoverClose,
+    "Popover.Trigger": Popover.Trigger,
+    "Popover.Content": Popover.Content,
+    "Popover.Close": Popover.Close,
   },
   args: {
     children: (
       <>
-        <PopoverTrigger asChild>
+        <Popover.Trigger asChild>
           <Button>Open popover</Button>
-        </PopoverTrigger>
+        </Popover.Trigger>
 
-        <PopoverContent>
+        <Popover.Content>
           <Box direction="column" display="flex" gap="2">
             <Text color="subtle">Your Name, Please</Text>
             <TextField placeholder="Ninten" />
           </Box>
-        </PopoverContent>
+        </Popover.Content>
       </>
     ),
   },

@@ -1,13 +1,6 @@
 import { Box } from "@/components/box";
 import { Button } from "@/components/button";
-import {
-  Form,
-  FormControl,
-  FormField,
-  FormLabel,
-  FormMessage,
-  FormSubmit,
-} from "@/components/form";
+import { Form } from "@/components/form";
 import { Link } from "@/components/link";
 import { TextField } from "@/components/text-field";
 import type { Meta, StoryObj } from "@storybook/react-vite";
@@ -16,46 +9,46 @@ const meta = {
   title: "Components/Form",
   component: Form,
   subcomponents: {
-    FormControl,
-    FormField,
-    FormLabel,
-    FormMessage,
-    FormSubmit,
+    "Form.Control": Form.Control,
+    "Form.Field": Form.Field,
+    "Form.Label": Form.Label,
+    "Form.Message": Form.Message,
+    "Form.Submit": Form.Submit,
   },
   args: {
     children: (
       <>
-        <FormField name="username">
+        <Form.Field name="username">
           <Box align="baseline" display="flex" justify="between" gap="2">
-            <FormLabel>Email or Username</FormLabel>
-            <FormMessage match="valueMissing">
+            <Form.Label>Email or Username</Form.Label>
+            <Form.Message match="valueMissing">
               This field is required
-            </FormMessage>
+            </Form.Message>
           </Box>
-          <FormControl asChild>
+          <Form.Control asChild>
             <TextField required type="text" />
-          </FormControl>
-        </FormField>
+          </Form.Control>
+        </Form.Field>
 
-        <FormField name="password">
+        <Form.Field name="password">
           <Box align="baseline" display="flex" justify="between" gap="2">
-            <FormLabel>Password</FormLabel>
-            <FormMessage match="valueMissing">
+            <Form.Label>Password</Form.Label>
+            <Form.Message match="valueMissing">
               This field is required
-            </FormMessage>
+            </Form.Message>
           </Box>
-          <FormControl asChild>
+          <Form.Control asChild>
             <TextField required type="password" />
-          </FormControl>
-        </FormField>
+          </Form.Control>
+        </Form.Field>
 
         <Link size="1">Forget password?</Link>
 
-        <FormSubmit asChild>
+        <Form.Submit asChild>
           <Button fullWidth sentiment="brand" variant="solid">
             Log in
           </Button>
-        </FormSubmit>
+        </Form.Submit>
       </>
     ),
     onSubmit: (e) => {

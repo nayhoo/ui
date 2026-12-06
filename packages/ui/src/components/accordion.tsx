@@ -10,29 +10,44 @@ import {
 import { mergeClasses } from "@/utils/merge-classes";
 import * as AccordionPrimitive from "@radix-ui/react-accordion";
 
-export type AccordionProps =
-  | AccordionPrimitive.AccordionSingleProps
-  | AccordionPrimitive.AccordionMultipleProps;
+export type AccordionProps = Omit<
+  AccordionPrimitive.AccordionSingleProps,
+  "type" // pinned to 'single'
+>;
 
 /**
- * A vertically stacked set of interactive headings representing a section of expandable content
+ * A vertically stacked set of interactive headings that each reveal an associated section of content
  *
  * ```tsx
  * import { Accordion } from "@nayhoo/ui/accordion"
  * ```
+ * 
+ * @example
+ * <Accordion>
+    <Accordion.Item value="item-1">
+      <Accordion.Trigger>What is an accordion?</Accordion.Trigger>
+      <Accordion.Content>
+        An accordion is a vertically stacked set of interactive headings that each
+        contain a title, content snippet, or thumbnail representing a section of
+        content. The headings function as controls that enable users to reveal or
+        hide their associated sections of content.
+      </Accordion.Content>
+    </Accordion.Item>
+  </Accordion>;
  *
  * @see https://ui.nayhoo.com/?path=/docs/components-accordion
  */
-export const Accordion = ({ className, ...props }: AccordionProps) => (
+const Accordion = ({ className, ...props }: AccordionProps) => (
   <AccordionPrimitive.Root
     {...props}
     className={mergeClasses(accordion, className)}
+    type="single"
   />
 );
 
 export type AccordionContentProps = AccordionPrimitive.AccordionContentProps;
 
-export const AccordionContent = ({
+const AccordionContent = ({
   children,
   className,
   ...props
@@ -47,7 +62,7 @@ export const AccordionContent = ({
 
 export type AccordionItemProps = AccordionPrimitive.AccordionItemProps;
 
-export const AccordionItem = ({
+const AccordionItem = ({
   className,
   ...props
 }: AccordionPrimitive.AccordionItemProps) => (
@@ -59,7 +74,7 @@ export const AccordionItem = ({
 
 export type AccordionTriggerProps = AccordionPrimitive.AccordionTriggerProps;
 
-export const AccordionTrigger = ({
+const AccordionTrigger = ({
   children,
   className,
   ...props
@@ -90,3 +105,9 @@ export const AccordionTrigger = ({
     </AccordionPrimitive.Trigger>
   </AccordionPrimitive.Header>
 );
+
+Accordion.Content = AccordionContent;
+Accordion.Trigger = AccordionTrigger;
+Accordion.Item = AccordionItem;
+
+export { Accordion };

@@ -2,8 +2,8 @@ import { Avatar } from "@/components/avatar";
 import { Badge } from "@/components/badge";
 import { Box } from "@/components/box";
 import { Text } from "@/components/text";
+import nintenPNG from "@/stories/static/ninten.png";
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import nintenPNG from "../static/ninten.png";
 
 const parentStyle = {
   outline: "1px solid #0000ff",

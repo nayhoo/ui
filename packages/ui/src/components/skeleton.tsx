@@ -7,7 +7,7 @@ export type SkeletonProps = React.ComponentProps<"div"> & {
 };
 
 /**
- * An animated loading state alternative to a `Spinner` that has shape
+ * Replaces content with same shape placeholder that indicates a loading state
  *
  * ```tsx
  * import { Skeleton } from "@nayhoo/ui/skeleton"

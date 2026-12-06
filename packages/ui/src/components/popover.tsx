@@ -15,32 +15,34 @@ export type PopoverProps = PopoverPrimitive.PopoverProps;
  *
  * @example
  * <Popover>
-    <PopoverTrigger asChild>
+    <Popover.Trigger asChild>
       <Button>Open popover</Button>
-    </PopoverTrigger>
+    </Popover.Trigger>
 
-    <PopoverContent>
+    <Popover.Content>
       <Text>Popover content</Text>
-    </PopoverContent>
+    </Popover.Content>
   </Popover>
  *
  * @see https://ui.nayhoo.com/?path=/docs/components-popover
  */
-export const Popover = PopoverPrimitive.Root;
+const Popover = (props: PopoverProps) => <PopoverPrimitive.Root {...props} />;
 
 export type PopoverTriggerProps = PopoverPrimitive.PopoverTriggerProps;
 
-export const PopoverTrigger = PopoverPrimitive.Trigger;
+const PopoverTrigger = (props: PopoverTriggerProps) => (
+  <PopoverPrimitive.Trigger {...props} />
+);
 
-export type PopoverContentPrimitiveProps =
-  PopoverPrimitive.PopoverContentProps & MenuContentVariants;
+export type PopoverContentProps = PopoverPrimitive.PopoverContentProps &
+  MenuContentVariants;
 
-export const PopoverContent = ({
+const PopoverContent = ({
   children,
   className,
   onOverlay,
   ...props
-}: PopoverContentPrimitiveProps) => (
+}: PopoverContentProps) => (
   <PopoverPrimitive.Portal>
     <PopoverPrimitive.Content
       sideOffset={4}
@@ -58,4 +60,12 @@ export const PopoverContent = ({
 
 export type PopoverCloseProps = PopoverPrimitive.PopoverCloseProps;
 
-export const PopoverClose = PopoverPrimitive.Close;
+const PopoverClose = (props: PopoverCloseProps) => (
+  <PopoverPrimitive.Close {...props} />
+);
+
+Popover.Close = PopoverClose;
+Popover.Content = PopoverContent;
+Popover.Trigger = PopoverTrigger;
+
+export { Popover };

@@ -1,14 +1,6 @@
 import { Box } from "@/components/box";
 import { Button } from "@/components/button";
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuGroup,
-  DropdownMenuItem,
-  DropdownMenuLabel,
-  DropdownMenuSeparator,
-  DropdownMenuTrigger,
-} from "@/components/dropdown-menu";
+import { DropdownMenu } from "@/components/dropdown-menu";
 import { IconButton } from "@/components/icon-button";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
@@ -16,17 +8,17 @@ const meta = {
   title: "Components/DropdownMenu",
   component: DropdownMenu,
   subcomponents: {
-    DropdownMenuTrigger,
-    DropdownMenuContent,
-    DropdownMenuItem,
-    DropdownMenuGroup,
-    DropdownMenuLabel,
-    DropdownMenuSeparator,
+    "DropdownMenu.Trigger": DropdownMenu.Trigger,
+    "DropdownMenu.Content": DropdownMenu.Content,
+    "DropdownMenu.Item": DropdownMenu.Item,
+    "DropdownMenu.Group": DropdownMenu.Group,
+    "DropdownMenu.Label": DropdownMenu.Label,
+    "DropdownMenu.Separator": DropdownMenu.Separator,
   },
   args: {
     children: (
       <>
-        <DropdownMenuTrigger asChild>
+        <DropdownMenu.Trigger asChild>
           <IconButton round>
             <svg
               width="15"
@@ -43,32 +35,32 @@ const meta = {
               ></path>
             </svg>
           </IconButton>
-        </DropdownMenuTrigger>
+        </DropdownMenu.Trigger>
 
-        <DropdownMenuContent>
-          <DropdownMenuItem>
+        <DropdownMenu.Content>
+          <DropdownMenu.Item>
             New Tab <div>⌘+T</div>
-          </DropdownMenuItem>
-          <DropdownMenuItem>
+          </DropdownMenu.Item>
+          <DropdownMenu.Item>
             New Window <div>⌘+N</div>
-          </DropdownMenuItem>
-          <DropdownMenuItem disabled>
+          </DropdownMenu.Item>
+          <DropdownMenu.Item disabled>
             New Private Window <div>⇧+⌘+N</div>
-          </DropdownMenuItem>
+          </DropdownMenu.Item>
 
-          <DropdownMenuSeparator />
+          <DropdownMenu.Separator />
 
-          <DropdownMenuItem>
+          <DropdownMenu.Item>
             Show Bookmarks <div>⌘+B</div>
-          </DropdownMenuItem>
-          <DropdownMenuItem>Show Full URLs</DropdownMenuItem>
+          </DropdownMenu.Item>
+          <DropdownMenu.Item>Show Full URLs</DropdownMenu.Item>
 
-          <DropdownMenuSeparator />
+          <DropdownMenu.Separator />
 
-          <DropdownMenuLabel>People</DropdownMenuLabel>
-          <DropdownMenuItem>Pedro Duarte</DropdownMenuItem>
-          <DropdownMenuItem>Colm Tuite</DropdownMenuItem>
-        </DropdownMenuContent>
+          <DropdownMenu.Label>People</DropdownMenu.Label>
+          <DropdownMenu.Item>Pedro Duarte</DropdownMenu.Item>
+          <DropdownMenu.Item>Colm Tuite</DropdownMenu.Item>
+        </DropdownMenu.Content>
       </>
     ),
   },
@@ -87,34 +79,34 @@ export const Sizes = () => {
     <Box align="center" display="flex" gap="2" wrap="wrap">
       {sizes.map((size) => (
         <DropdownMenu key={size}>
-          <DropdownMenuTrigger asChild>
+          <DropdownMenu.Trigger asChild>
             <Button>Size {size}</Button>
-          </DropdownMenuTrigger>
+          </DropdownMenu.Trigger>
 
-          <DropdownMenuContent size={size}>
-            <DropdownMenuItem>
+          <DropdownMenu.Content size={size}>
+            <DropdownMenu.Item>
               New Tab <div>⌘+T</div>
-            </DropdownMenuItem>
-            <DropdownMenuItem>
+            </DropdownMenu.Item>
+            <DropdownMenu.Item>
               New Window <div>⌘+N</div>
-            </DropdownMenuItem>
-            <DropdownMenuItem disabled>
+            </DropdownMenu.Item>
+            <DropdownMenu.Item disabled>
               New Private Window <div>⇧+⌘+N</div>
-            </DropdownMenuItem>
+            </DropdownMenu.Item>
 
-            <DropdownMenuSeparator />
+            <DropdownMenu.Separator />
 
-            <DropdownMenuItem>
+            <DropdownMenu.Item>
               Show Bookmarks <div>⌘+B</div>
-            </DropdownMenuItem>
-            <DropdownMenuItem>Show Full URLs</DropdownMenuItem>
+            </DropdownMenu.Item>
+            <DropdownMenu.Item>Show Full URLs</DropdownMenu.Item>
 
-            <DropdownMenuSeparator />
+            <DropdownMenu.Separator />
 
-            <DropdownMenuLabel>People</DropdownMenuLabel>
-            <DropdownMenuItem>Pedro Duarte</DropdownMenuItem>
-            <DropdownMenuItem>Colm Tuite</DropdownMenuItem>
-          </DropdownMenuContent>
+            <DropdownMenu.Label>People</DropdownMenu.Label>
+            <DropdownMenu.Item>Pedro Duarte</DropdownMenu.Item>
+            <DropdownMenu.Item>Colm Tuite</DropdownMenu.Item>
+          </DropdownMenu.Content>
         </DropdownMenu>
       ))}
     </Box>

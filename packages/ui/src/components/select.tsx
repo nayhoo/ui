@@ -18,7 +18,7 @@ import * as SelectPrimitive from "@radix-ui/react-select";
 export type SelectProps = SelectPrimitive.SelectProps;
 
 /**
- * Displays a list of options for the user to pick from triggered by a button
+ * Displays a list of options for the user to pick from, triggered by a button
  *
  * ```tsx
  * import { Select } from "@nayhoo/ui/select"
@@ -26,42 +26,42 @@ export type SelectProps = SelectPrimitive.SelectProps;
  *
  * @example
  * <Select>
-    <SelectTrigger>
-      <SelectValue placeholder={placeholder} />
-    </SelectTrigger>
-    <SelectContent>
-      <SelectGroup>
-        <SelectLabel>Fruits</SelectLabel>
-        <SelectItem value="apple">Apple</SelectItem>
-        <SelectItem value="banana">Banana</SelectItem>
-        <SelectItem value="blueberry">Blueberry</SelectItem>
-        <SelectItem value="grapes">Grapes</SelectItem>
-        <SelectItem value="pineapple">Pineapple</SelectItem>
-      </SelectGroup>
+    <Select.Trigger>
+      <Select.Value placeholder="Select an item" />
+    </Select.Trigger>
+    <Select.Content>
+      <Select.Group>
+        <Select.Label>Fruits</Select.Label>
+        <Select.Item value="apple">Apple</Select.Item>
+        <Select.Item value="banana">Banana</Select.Item>
+        <Select.Item value="blueberry">Blueberry</Select.Item>
+        <Select.Item value="grapes">Grapes</Select.Item>
+        <Select.Item value="pineapple">Pineapple</Select.Item>
+      </Select.Group>
 
-      <SelectSeparator />
+      <Select.Separator />
 
-      <SelectGroup>
-        <SelectLabel>Vegetables</SelectLabel>
-        <SelectItem value="aubergine">Aubergine</SelectItem>
-        <SelectItem value="broccoli">Broccoli</SelectItem>
-        <SelectItem value="carrot" disabled>
+      <Select.Group>
+        <Select.Label>Vegetables</Select.Label>
+        <Select.Item value="aubergine">Aubergine</Select.Item>
+        <Select.Item value="broccoli">Broccoli</Select.Item>
+        <Select.Item value="carrot" disabled>
           Carrot
-        </SelectItem>
-        <SelectItem value="courgette">Courgette</SelectItem>
-        <SelectItem value="leek">Leek</SelectItem>
-      </SelectGroup>
-    </SelectContent>
+        </Select.Item>
+        <Select.Item value="courgette">Courgette</Select.Item>
+        <Select.Item value="leek">Leek</Select.Item>
+      </Select.Group>
+    </Select.Content>
   </Select>
  *
  * @see https://ui.nayhoo.com/?path=/docs/components-select
  */
-export const Select = SelectPrimitive.Root;
+const Select = (props: SelectProps) => <SelectPrimitive.Root {...props} />;
 
 export type SelectTriggerProps = SelectPrimitive.SelectTriggerProps &
   SelectTriggerVariants;
 
-export const SelectTrigger = ({
+const SelectTrigger = ({
   children,
   className,
   size,
@@ -98,12 +98,14 @@ export const SelectTrigger = ({
 
 export type SelectValueProps = SelectPrimitive.SelectValueProps;
 
-export const SelectValue = SelectPrimitive.Value;
+const SelectValue = (props: SelectValueProps) => (
+  <SelectPrimitive.Value {...props} />
+);
 
 export type SelectContentProps = SelectPrimitive.SelectContentProps &
   MenuContentVariants & { size?: "1" | "2" };
 
-export const SelectContent = ({
+const SelectContent = ({
   children,
   className,
   onOverlay,
@@ -160,11 +162,7 @@ export const SelectContent = ({
 
 export type SelectItemProps = SelectPrimitive.SelectItemProps;
 
-export const SelectItem = ({
-  children,
-  className,
-  ...props
-}: SelectItemProps) => {
+const SelectItem = ({ children, className, ...props }: SelectItemProps) => {
   return (
     <SelectPrimitive.Item
       {...props}
@@ -194,11 +192,13 @@ export const SelectItem = ({
 
 export type SelectGroupProps = SelectPrimitive.SelectGroupProps;
 
-export const SelectGroup = SelectPrimitive.Group;
+const SelectGroup = (props: SelectGroupProps) => (
+  <SelectPrimitive.Group {...props} />
+);
 
 export type SelectLabelProps = SelectPrimitive.SelectLabelProps;
 
-export const SelectLabel = ({ className, ...props }: SelectLabelProps) => {
+const SelectLabel = ({ className, ...props }: SelectLabelProps) => {
   return (
     <SelectPrimitive.Label
       {...props}
@@ -209,10 +209,7 @@ export const SelectLabel = ({ className, ...props }: SelectLabelProps) => {
 
 export type SelectSeparatorProps = SelectPrimitive.SelectSeparatorProps;
 
-export const SelectSeparator = ({
-  className,
-  ...props
-}: SelectSeparatorProps) => {
+const SelectSeparator = ({ className, ...props }: SelectSeparatorProps) => {
   return (
     <SelectPrimitive.Separator
       {...props}
@@ -220,3 +217,13 @@ export const SelectSeparator = ({
     />
   );
 };
+
+Select.Content = SelectContent;
+Select.Group = SelectGroup;
+Select.Item = SelectItem;
+Select.Label = SelectLabel;
+Select.Separator = SelectSeparator;
+Select.Trigger = SelectTrigger;
+Select.Value = SelectValue;
+
+export { Select };

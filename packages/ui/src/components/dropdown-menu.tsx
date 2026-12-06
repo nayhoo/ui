@@ -14,7 +14,7 @@ import * as DropdownMenuPrimitive from "@radix-ui/react-dropdown-menu";
 export type DropdownMenuProps = DropdownMenuPrimitive.DropdownMenuProps;
 
 /**
- * Displays a menu to the user triggered by a button
+ * Menu representing a set of actions, triggered by a button
  *
  * ```tsx
  * import { DropdownMenu } from "@nayhoo/ui/dropdown-menu"
@@ -22,46 +22,50 @@ export type DropdownMenuProps = DropdownMenuPrimitive.DropdownMenuProps;
  * 
  * @example
   <DropdownMenu>
-    <DropdownMenuTrigger asChild>
+    <DropdownMenu.Trigger asChild>
       <IconButton round>
         <HamburgerMenu />
       </IconButton>
-    </DropdownMenuTrigger>
+    </DropdownMenu.Trigger>
 
-    <DropdownMenuContent size={size}>
-      <DropdownMenuItem>
+    <DropdownMenu.Content size={size}>
+      <DropdownMenu.Item>
         New Tab <div>⌘+T</div>
-      </DropdownMenuItem>
-      <DropdownMenuItem>
+      </DropdownMenu.Item>
+      <DropdownMenu.Item>
         New Window <div>⌘+N</div>
-      </DropdownMenuItem>
-      <DropdownMenuItem disabled>
+      </DropdownMenu.Item>
+      <DropdownMenu.Item disabled>
         New Private Window <div>⇧+⌘+N</div>
-      </DropdownMenuItem>
+      </DropdownMenu.Item>
 
-      <DropdownMenuSeparator />
+      <DropdownMenu.Separator />
 
-      <DropdownMenuItem>
+      <DropdownMenu.Item>
         Show Bookmarks <div>⌘+B</div>
-      </DropdownMenuItem>
-      <DropdownMenuItem>Show Full URLs</DropdownMenuItem>
+      </DropdownMenu.Item>
+      <DropdownMenu.Item>Show Full URLs</DropdownMenu.Item>
 
-      <DropdownMenuSeparator />
+      <DropdownMenu.Separator />
 
-      <DropdownMenuLabel>People</DropdownMenuLabel>
-      <DropdownMenuItem>Pedro Duarte</DropdownMenuItem>
-      <DropdownMenuItem>Colm Tuite</DropdownMenuItem>
-    </DropdownMenuContent>
+      <DropdownMenu.Label>People</DropdownMenu.Label>
+      <DropdownMenu.Item>Pedro Duarte</DropdownMenu.Item>
+      <DropdownMenu.Item>Colm Tuite</DropdownMenu.Item>
+    </DropdownMenu.Content>
   </DropdownMenu>
  *
  * @see https://ui.nayhoo.com/?path=/docs/components-dropdownmenu
  */
-export const DropdownMenu = DropdownMenuPrimitive.Root;
+const DropdownMenu = (props: DropdownMenuProps) => (
+  <DropdownMenuPrimitive.Root {...props} />
+);
 
 export type DropdownMenuTriggerProps =
   DropdownMenuPrimitive.DropdownMenuTriggerProps;
 
-export const DropdownMenuTrigger = DropdownMenuPrimitive.Trigger;
+const DropdownMenuTrigger = (props: DropdownMenuTriggerProps) => (
+  <DropdownMenuPrimitive.Trigger {...props} />
+);
 
 export type DropdownMenuContentProps =
   DropdownMenuPrimitive.DropdownMenuContentProps &
@@ -69,7 +73,7 @@ export type DropdownMenuContentProps =
       size?: "1" | "2";
     };
 
-export const DropdownMenuContent = ({
+const DropdownMenuContent = ({
   children,
   className,
   onOverlay,
@@ -92,10 +96,7 @@ export const DropdownMenuContent = ({
 
 export type DropdownMenuItemProps = DropdownMenuPrimitive.DropdownMenuItemProps;
 
-export const DropdownMenuItem = ({
-  className,
-  ...props
-}: DropdownMenuItemProps) => {
+const DropdownMenuItem = ({ className, ...props }: DropdownMenuItemProps) => {
   return (
     <DropdownMenuPrimitive.Item
       {...props}
@@ -107,15 +108,14 @@ export const DropdownMenuItem = ({
 export type DropdownMenuGroupProps =
   DropdownMenuPrimitive.DropdownMenuGroupProps;
 
-export const DropdownMenuGroup = DropdownMenuPrimitive.Group;
+const DropdownMenuGroup = (props: DropdownMenuGroupProps) => (
+  <DropdownMenuPrimitive.Group {...props} />
+);
 
 export type DropdownMenuLabelProps =
   DropdownMenuPrimitive.DropdownMenuLabelProps;
 
-export const DropdownMenuLabel = ({
-  className,
-  ...props
-}: DropdownMenuLabelProps) => {
+const DropdownMenuLabel = ({ className, ...props }: DropdownMenuLabelProps) => {
   return (
     <DropdownMenuPrimitive.Label
       {...props}
@@ -127,7 +127,7 @@ export const DropdownMenuLabel = ({
 export type DropdownMenuSeparatorProps =
   DropdownMenuPrimitive.DropdownMenuSeparatorProps;
 
-export const DropdownMenuSeparator = ({
+const DropdownMenuSeparator = ({
   className,
   ...props
 }: DropdownMenuSeparatorProps) => {
@@ -138,3 +138,12 @@ export const DropdownMenuSeparator = ({
     />
   );
 };
+
+DropdownMenu.Content = DropdownMenuContent;
+DropdownMenu.Group = DropdownMenuGroup;
+DropdownMenu.Item = DropdownMenuItem;
+DropdownMenu.Label = DropdownMenuLabel;
+DropdownMenu.Separator = DropdownMenuSeparator;
+DropdownMenu.Trigger = DropdownMenuTrigger;
+
+export { DropdownMenu };

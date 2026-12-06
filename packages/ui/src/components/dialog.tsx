@@ -15,10 +15,10 @@ import * as DialogPrimitive from "@radix-ui/react-dialog";
 import { Heading } from "./heading";
 import { Text } from "./text";
 
-export type DialogProps = DialogPrimitive.DialogProps;
+type DialogProps = DialogPrimitive.DialogProps;
 
 /**
- * Displays content in an popup dialog
+ * Modal dialog window displayed above the page
  *
  * ```tsx
  * import { Dialog } from "@nayhoo/ui/dialog"
@@ -26,43 +26,45 @@ export type DialogProps = DialogPrimitive.DialogProps;
  *
  * @example
  *  <Dialog>
- *    <DialogTrigger asChild>
+ *    <Dialog.Trigger asChild>
  *      <Button>Open dialog</Button>
- *    </DialogTrigger>
+ *    </Dialog.Trigger>
  *
- *    <DialogContent>
- *      <DialogHeader>
- *        <DialogTitle>Title</DialogTitle>
- *      </DialogHeader>
+ *    <Dialog.Content>
+ *      <Dialog.Header>
+ *        <Dialog.Title>Title</Dialog.Title>
+ *      </Dialog.Header>
  *
- *      <DialogBody>
- *        <DialogDescription>Description</DialogDescription>
- *      </DialogBody>
+ *      <Dialog.Body>
+ *        <Dialog.Description>Description</Dialog.Description>
+ *      </Dialog.Body>
  *
- *      <DialogFooter>
- *        <DialogClose asChild>
+ *      <Dialog.Footer>
+ *        <Dialog.Close asChild>
  *          <Button>Cancel</Button>
- *        </DialogClose>
+ *        </Dialog.Close>
  *
  *        <Button sentiment="brand" variant="solid">
  *          Submit
  *        </Button>
- *      </DialogFooter>
- *    </DialogContent>
+ *      </Dialog.Footer>
+ *    </Dialog.Content>
  *  </Dialog>
  *
  * @see https://ui.nayhoo.com/?path=/docs/components-dialog
  */
-export const Dialog = DialogPrimitive.Root;
+const Dialog = (props: DialogProps) => <DialogPrimitive.Root {...props} />;
 
 export type DialogCloseProps = DialogPrimitive.DialogCloseProps;
 
-export const DialogClose = DialogPrimitive.Close;
+const DialogClose = (props: DialogCloseProps) => (
+  <DialogPrimitive.Close {...props} />
+);
 
 export type DialogContentProps = DialogPrimitive.DialogContentProps &
   DialogContentVariants;
 
-export const DialogContent = ({
+const DialogContent = ({
   children,
   className,
   ...props
@@ -87,7 +89,7 @@ export const DialogContent = ({
 
 export type DialogDescriptionProps = DialogPrimitive.DialogDescriptionProps;
 
-export const DialogDescription = (props: DialogDescriptionProps) => {
+const DialogDescription = (props: DialogDescriptionProps) => {
   return (
     <Text asChild color="subtle">
       <DialogPrimitive.Description {...props} />
@@ -99,7 +101,7 @@ export type DialogFooterProps = {
   children: React.ReactNode;
 };
 
-export const DialogFooter = ({ children }: DialogFooterProps) => {
+const DialogFooter = ({ children }: DialogFooterProps) => {
   return (
     <Box className={dialogFooter} display="flex" gap="2" justify="end">
       {children}
@@ -111,7 +113,7 @@ export type DialogBodyProps = {
   children: React.ReactNode;
 };
 
-export const DialogBody = ({ children }: DialogBodyProps) => {
+const DialogBody = ({ children }: DialogBodyProps) => {
   return (
     <Box className={dialogBody} direction="column" display="flex" gap="4">
       {children}
@@ -123,7 +125,7 @@ export type DialogHeaderProps = {
   children: React.ReactNode;
 };
 
-export const DialogHeader = ({ children }: DialogHeaderProps) => {
+const DialogHeader = ({ children }: DialogHeaderProps) => {
   return (
     <Box align="center" className={dialogHeader} display="flex" gap="2">
       {children}
@@ -152,7 +154,7 @@ export const DialogHeader = ({ children }: DialogHeaderProps) => {
 
 export type DialogTitleProps = DialogPrimitive.DialogTitleProps;
 
-export const DialogTitle = (props: DialogTitleProps) => {
+const DialogTitle = (props: DialogTitleProps) => {
   return (
     <Box style={{ marginLeft: theme.space[2] }}>
       <Heading as="h5" asChild>
@@ -164,4 +166,17 @@ export const DialogTitle = (props: DialogTitleProps) => {
 
 export type DialogTriggerProps = DialogPrimitive.DialogTriggerProps;
 
-export const DialogTrigger = DialogPrimitive.Trigger;
+const DialogTrigger = (props: DialogTriggerProps) => (
+  <DialogPrimitive.Trigger {...props} />
+);
+
+Dialog.Body = DialogBody;
+Dialog.Close = DialogClose;
+Dialog.Content = DialogContent;
+Dialog.Description = DialogDescription;
+Dialog.Footer = DialogFooter;
+Dialog.Header = DialogHeader;
+Dialog.Title = DialogTitle;
+Dialog.Trigger = DialogTrigger;
+
+export { Dialog };

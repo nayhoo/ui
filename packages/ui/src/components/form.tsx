@@ -1,11 +1,11 @@
+import { Box } from "@/components/box";
+import { Text } from "@/components/text";
 import * as FormPrimitive from "@radix-ui/react-form";
-import { Box } from "./box";
-import { Text } from "./text";
 
 export type FormProps = FormPrimitive.FormProps;
 
 /**
- * Captures data from an user with form controls
+ * Collect information from your users using validation rules
  *
  * ```tsx
  * import { Form } from "@nayhoo/ui/form"
@@ -13,7 +13,7 @@ export type FormProps = FormPrimitive.FormProps;
  *
  * @see https://ui.nayhoo.com/?path=/docs/components-form
  */
-export const Form = (props: FormProps) => (
+const Form = (props: FormProps) => (
   <Box asChild display="grid" gap="2">
     <FormPrimitive.Root {...props} />
   </Box>
@@ -21,11 +21,13 @@ export const Form = (props: FormProps) => (
 
 export type FormControlProps = FormPrimitive.FormControlProps;
 
-export const FormControl = FormPrimitive.Control;
+const FormControl = (props: FormControlProps) => (
+  <FormPrimitive.Control {...props} />
+);
 
 export type FormFieldProps = FormPrimitive.FormFieldProps;
 
-export const FormField = (props: FormFieldProps) => {
+const FormField = (props: FormFieldProps) => {
   return (
     <Box asChild display="grid" gap="1">
       <FormPrimitive.Field {...props} />
@@ -35,7 +37,7 @@ export const FormField = (props: FormFieldProps) => {
 
 export type FormLabelProps = FormPrimitive.FormLabelProps;
 
-export const FormLabel = (props: FormLabelProps) => {
+const FormLabel = (props: FormLabelProps) => {
   return (
     <Text asChild color="subtle" weight="medium">
       <FormPrimitive.Label {...props} />
@@ -45,7 +47,7 @@ export const FormLabel = (props: FormLabelProps) => {
 
 export type FormMessageProps = FormPrimitive.FormMessageProps;
 
-export const FormMessage = (props: FormMessageProps) => {
+const FormMessage = (props: FormMessageProps) => {
   return (
     <Text asChild color="negative" size="1">
       <FormPrimitive.Message {...props} />
@@ -55,4 +57,14 @@ export const FormMessage = (props: FormMessageProps) => {
 
 export type FormSubmitProps = FormPrimitive.FormSubmitProps;
 
-export const FormSubmit = FormPrimitive.Submit;
+const FormSubmit = (props: FormSubmitProps) => (
+  <FormPrimitive.Submit {...props} />
+);
+
+Form.Control = FormControl;
+Form.Field = FormField;
+Form.Label = FormLabel;
+Form.Message = FormMessage;
+Form.Submit = FormSubmit;
+
+export { Form };
