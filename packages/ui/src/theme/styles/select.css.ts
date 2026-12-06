@@ -74,9 +74,6 @@ export const selectTrigger = homemadeRecipe({
           "&:hover:not(:disabled)": {
             backgroundColor: theme.color.background.neutral.hovered,
           },
-          "&:active:not(:disabled)": {
-            backgroundColor: theme.color.background.neutral.pressed,
-          },
         },
       },
       ghost: {
@@ -86,9 +83,6 @@ export const selectTrigger = homemadeRecipe({
         selectors: {
           "&:hover:not(:disabled)": {
             backgroundColor: theme.color.background.ghost.hovered,
-          },
-          "&:active:not(:disabled)": {
-            backgroundColor: theme.color.background.ghost.pressed,
           },
         },
       },
