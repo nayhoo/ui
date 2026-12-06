@@ -72,7 +72,6 @@ export const selectTrigger = homemadeRecipe({
 
         "&:hover:not(:disabled),&[data-state='open']": {
           backgroundColor: theme.color.background.neutral.hovered,
-          color: theme.color.text.neutral.hovered,
         },
       },
       ghost: {
@@ -81,7 +80,6 @@ export const selectTrigger = homemadeRecipe({
 
         "&:hover:not(:disabled),&[data-state='open']": {
           backgroundColor: theme.color.background.ghost.hovered,
-          color: theme.color.text.neutral.hovered,
         },
       },
     },
