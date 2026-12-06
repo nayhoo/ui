@@ -37,8 +37,6 @@ export const menuItem = style({
   fontFamily: theme.fontFamily.text,
   fontVariantNumeric: "tabular-nums",
   position: "relative",
-  transitionProperty: "background-color, color, border-color",
-  transitionDuration: "100ms",
   userSelect: "none",
   WebkitTapHighlightColor: "rgba(0,0,0,0)",
   textDecoration: "none",
@@ -55,10 +53,6 @@ export const menuItem = style({
     },
     "&[data-highlighted]": {
       backgroundColor: theme.color.background.ghost.hovered,
-    },
-    "&:active:not([data-disabled])": {
-      backgroundColor: theme.color.background.ghost.pressed,
-      color: theme.color.text.default,
     },
     "&:focus-visible": {
       backgroundColor: theme.color.background.ghost.hovered,
