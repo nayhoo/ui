@@ -1,6 +1,7 @@
 import { Avatar } from "@/components/avatar";
 import { Box } from "@/components/box";
 import { DropdownMenu } from "@/components/dropdown-menu";
+import { IconButton } from "@/components/icon-button";
 import nintenPNG from "@/stories/static/ninten.png";
 import { AvatarProps } from "@radix-ui/react-avatar";
 import type { Meta, StoryObj } from "@storybook/react-vite";
@@ -43,17 +44,14 @@ export const Round: Story = {
   },
 };
 
-export const Inactive: Story = {
-  args: {
-    inactive: true,
-  },
-};
-
-export const Interactive = (args: AvatarProps) => {
+/** You can use the Avatar component as a trigger for a dropdown menu */
+export const Dropdown = (args: AvatarProps) => {
   return (
     <DropdownMenu>
       <DropdownMenu.Trigger asChild>
-        <Avatar interactive {...args} />
+        <IconButton variant="ghost">
+          <Avatar {...args} />
+        </IconButton>
       </DropdownMenu.Trigger>
 
       <DropdownMenu.Content size="1">

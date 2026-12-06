@@ -61,43 +61,10 @@ export const avatar = homemadeRecipe({
         borderRadius: theme.radii.full,
       },
     },
-    /** @default false */
-    inactive: {
-      true: {
-        opacity: "0.4",
-      },
-    },
-    /** @default false */
-    interactive: {
-      true: {
-        selectors: {
-          "&::after": {
-            backgroundColor: "rgba(0, 0, 0, 0.08)",
-            bottom: "0",
-            content: '""',
-            left: "0",
-            opacity: "0",
-            pointerEvents: "none",
-            position: "absolute",
-            right: "0",
-            top: "0",
-            transition: "opacity 100ms linear",
-          },
-          "&:hover": {
-            // cursor: "pointer", // TODO: as a theme token
-          },
-          "&:hover::after": {
-            opacity: "1",
-          },
-        },
-      },
-    },
   },
   defaultVariants: {
     size: "2",
     round: false,
-    inactive: false,
-    interactive: false,
   },
 });
 

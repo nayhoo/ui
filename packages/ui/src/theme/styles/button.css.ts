@@ -24,9 +24,6 @@ export const button = homemadeRecipe({
     overflow: "hidden",
 
     selectors: {
-      "&:hover": {
-        // cursor: "pointer", // TODO: as a theme token
-      },
       "&:disabled, &[data-disabled]": {
         opacity: 0.4,
         cursor: "not-allowed",
@@ -132,11 +129,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.brand,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.brand.hovered,
             color: theme.color.text.default,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.brand.pressed,
           },
         },
@@ -153,11 +150,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.brand,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.brand.hovered,
             color: theme.color.text.brand.hovered,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.brand.pressed,
             color: theme.color.text.default,
           },
@@ -175,11 +172,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.ghost,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.ghost.hovered,
             color: theme.color.text.brand.hovered,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.ghost.pressed,
             color: theme.color.text.default,
           },
@@ -197,11 +194,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.neutral,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.neutral.hovered,
             color: theme.color.text.default,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.neutral.pressed,
           },
         },
@@ -218,11 +215,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.neutral,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.neutral.hovered,
             color: theme.color.text.neutral.hovered,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.neutral.pressed,
             color: theme.color.text.default,
           },
@@ -240,11 +237,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.ghost,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.ghost.hovered,
             color: theme.color.text.neutral.hovered,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.ghost.pressed,
             color: theme.color.text.default,
           },
@@ -262,11 +259,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.positive,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.positive.hovered,
             color: theme.color.text.default,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.positive.pressed,
           },
         },
@@ -283,11 +280,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.positive,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.positive.hovered,
             color: theme.color.text.positive.hovered,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.positive.pressed,
             color: theme.color.text.default,
           },
@@ -305,11 +302,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.ghost,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.ghost.hovered,
             color: theme.color.text.positive.hovered,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.ghost.pressed,
             color: theme.color.text.default,
           },
@@ -327,11 +324,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.caution,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.caution.hovered,
             color: theme.color.text.default,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.caution.pressed,
           },
         },
@@ -348,11 +345,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.caution,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.caution.hovered,
             color: theme.color.text.caution.hovered,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.caution.pressed,
             color: theme.color.text.default,
           },
@@ -370,11 +367,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.ghost,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.ghost.hovered,
             color: theme.color.text.caution.hovered,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.ghost.pressed,
             color: theme.color.text.default,
           },
@@ -392,11 +389,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.negative,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.negative.hovered,
             color: theme.color.text.default,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.negative.pressed,
           },
         },
@@ -413,11 +410,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.negative,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.negative.hovered,
             color: theme.color.text.negative.hovered,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.negative.pressed,
             color: theme.color.text.default,
           },
@@ -435,11 +432,11 @@ export const button = homemadeRecipe({
         borderColor: theme.color.border.ghost,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.ghost.hovered,
             color: theme.color.text.negative.hovered,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.ghost.pressed,
             color: theme.color.text.default,
           },

@@ -19,9 +19,6 @@ export const iconButton = homemadeRecipe({
     textDecoration: "none",
 
     selectors: {
-      "&:hover": {
-        // cursor: "pointer", // TODO: as a theme token
-      },
       "&:disabled": {
         opacity: 0.4,
         cursor: "not-allowed",
@@ -65,11 +62,11 @@ export const iconButton = homemadeRecipe({
         borderColor: theme.color.border.neutral,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.neutral.hovered,
             color: theme.color.text.neutral.hovered,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.neutral.pressed,
             color: theme.color.text.default,
           },
@@ -81,11 +78,11 @@ export const iconButton = homemadeRecipe({
         borderColor: theme.color.border.ghost,
 
         selectors: {
-          "&:hover:not(:disabled)": {
+          "&:hover:not(:disabled),&[data-state='open']": {
             backgroundColor: theme.color.background.ghost.hovered,
             color: theme.color.text.neutral.hovered,
           },
-          "&:active:not(:disabled)": {
+          "&:active:not(:disabled,[data-haspopup=*])": {
             backgroundColor: theme.color.background.ghost.pressed,
             color: theme.color.text.default,
           },
