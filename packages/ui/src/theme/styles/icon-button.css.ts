@@ -66,7 +66,7 @@ export const iconButton = homemadeRecipe({
             backgroundColor: theme.color.background.neutral.hovered,
             color: theme.color.text.neutral.hovered,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.neutral.pressed,
             color: theme.color.text.default,
           },
@@ -82,7 +82,7 @@ export const iconButton = homemadeRecipe({
             backgroundColor: theme.color.background.ghost.hovered,
             color: theme.color.text.neutral.hovered,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.ghost.pressed,
             color: theme.color.text.default,
           },

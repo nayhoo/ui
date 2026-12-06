@@ -133,7 +133,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.brand.hovered,
             color: theme.color.text.default,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.brand.pressed,
           },
         },
@@ -154,7 +154,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.brand.hovered,
             color: theme.color.text.brand.hovered,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.brand.pressed,
             color: theme.color.text.default,
           },
@@ -176,7 +176,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.ghost.hovered,
             color: theme.color.text.brand.hovered,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.ghost.pressed,
             color: theme.color.text.default,
           },
@@ -198,7 +198,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.neutral.hovered,
             color: theme.color.text.default,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.neutral.pressed,
           },
         },
@@ -219,7 +219,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.neutral.hovered,
             color: theme.color.text.neutral.hovered,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.neutral.pressed,
             color: theme.color.text.default,
           },
@@ -241,7 +241,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.ghost.hovered,
             color: theme.color.text.neutral.hovered,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.ghost.pressed,
             color: theme.color.text.default,
           },
@@ -263,7 +263,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.positive.hovered,
             color: theme.color.text.default,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.positive.pressed,
           },
         },
@@ -284,7 +284,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.positive.hovered,
             color: theme.color.text.positive.hovered,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.positive.pressed,
             color: theme.color.text.default,
           },
@@ -306,7 +306,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.ghost.hovered,
             color: theme.color.text.positive.hovered,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.ghost.pressed,
             color: theme.color.text.default,
           },
@@ -328,7 +328,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.caution.hovered,
             color: theme.color.text.default,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.caution.pressed,
           },
         },
@@ -349,7 +349,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.caution.hovered,
             color: theme.color.text.caution.hovered,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.caution.pressed,
             color: theme.color.text.default,
           },
@@ -371,7 +371,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.ghost.hovered,
             color: theme.color.text.caution.hovered,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.ghost.pressed,
             color: theme.color.text.default,
           },
@@ -393,7 +393,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.negative.hovered,
             color: theme.color.text.default,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.negative.pressed,
           },
         },
@@ -414,7 +414,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.negative.hovered,
             color: theme.color.text.negative.hovered,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.negative.pressed,
             color: theme.color.text.default,
           },
@@ -436,7 +436,7 @@ export const button = homemadeRecipe({
             backgroundColor: theme.color.background.ghost.hovered,
             color: theme.color.text.negative.hovered,
           },
-          "&:active:not(:disabled,[data-haspopup=*])": {
+          "&:active:not(:disabled,[aria-haspopup])": {
             backgroundColor: theme.color.background.ghost.pressed,
             color: theme.color.text.default,
           },
