@@ -66,18 +66,10 @@ export const selectTrigger = homemadeRecipe({
       bordered: {
         backgroundColor: theme.color.background.ghost.default,
         borderColor: theme.color.border.neutral,
-
-        "&:hover:not(:disabled),&[data-state='open']": {
-          backgroundColor: theme.color.background.neutral.hovered,
-        },
       },
       ghost: {
         backgroundColor: theme.color.background.ghost.default,
         borderColor: theme.color.border.ghost,
-
-        "&:hover:not(:disabled),&[data-state='open']": {
-          backgroundColor: theme.color.background.ghost.hovered,
-        },
       },
     },
   },
