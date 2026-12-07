@@ -49,6 +49,9 @@ export const Size1 = () => (
       <Select.Trigger size="1">
         <Select.Value placeholder="Select" />
       </Select.Trigger>
+      <Select.Content size="1">
+        <Select.Item value="ninten">Ninten</Select.Item>
+      </Select.Content>
     </Select>
     <TextField size="1" placeholder="Text field" />
     <Link size="1">Link</Link>
@@ -84,6 +87,9 @@ export const Size2 = () => (
       <Select.Trigger size="2">
         <Select.Value placeholder="Select" />
       </Select.Trigger>
+      <Select.Content size="2">
+        <Select.Item value="ninten">Ninten</Select.Item>
+      </Select.Content>
     </Select>
     <TextField size="2" placeholder="Text field" />
     <Link size="2">Link</Link>
