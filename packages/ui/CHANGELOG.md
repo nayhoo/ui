@@ -1,5 +1,25 @@
 # @nayhoo/ui
 
+## 0.30.0
+
+### Minor Changes
+
+- b1d9324: Added `NavigationMenu` component
+- 1493152: Added `fullWidth` prop to `TextField`
+
+### Patch Changes
+
+- b873409: removed 'default' cursor variant from textfield; removed hover and active styles from textfield
+- 4febe1d: removed hover styles from checkbox
+- 08f9fdc: Better styles for button triggers; removed `inactive` and `interaction` props from `Avatar` in favour of using buttons as triggers
+- ffe1bce: Prevented accordion chervon shrinking; updated accordion transition speeds
+- 0c35cfb: Updated accordion width to fill
+- 1c2e8ab: Removed `width: 100%` from `TextField`
+- 2636360: Updated DialogContent default width to 100% and default size variant; removed cursor pointer from accordion
+- 8077875: added aria label to `Dialog` close; added `Dialog` blur overlay
+- 3d9bb2a: Removed `nav` from base components
+- 3d9bb2a: Updated to dot notation for components with sub components (e.g. Dialog, Select)
+
 ## 0.29.0
 
 ### Minor Changes
