@@ -1,5 +1,11 @@
 # @nayhoo/ui
 
+## 0.30.1
+
+### Patch Changes
+
+- 3db8b54: Pin to text default color for `NavigationMenu.Link`
+
 ## 0.30.0
 
 ### Minor Changes
