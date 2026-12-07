@@ -24,6 +24,7 @@ export const navigationMenuLink = style({
   alignItems: "center",
   backgroundColor: theme.color.background.ghost.default,
   borderRadius: theme.radii[2],
+  color: theme.color.text.default,
   display: "inline-flex",
   flexShrink: 0,
   fontFamily: theme.fontFamily.text,
