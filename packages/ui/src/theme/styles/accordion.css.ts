@@ -33,7 +33,8 @@ export const accordionItem = style({
 });
 
 export const chevron = style({
-  transition: "transform 300ms cubic-bezier(0.87, 0, 0.13, 1)",
+  flexShrink: 0,
+  transition: "transform 200ms",
 
   selectors: {
     "[data-state=open] &": {
@@ -71,10 +72,10 @@ export const accordionContent = style({
 
   selectors: {
     '&[data-state="open"]': {
-      animation: `${slideDown} 300ms cubic-bezier(0.87, 0, 0.13, 1)`,
+      animation: `${slideDown} 200ms`,
     },
     '&[data-state="closed"]': {
-      animation: `${slideUp} 300ms cubic-bezier(0.87, 0, 0.13, 1)`,
+      animation: `${slideUp} 200ms`,
     },
   },
 });
