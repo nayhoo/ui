@@ -5,7 +5,7 @@ import {
   menuLabel,
   menuSeparator,
 } from "@/theme/styles/menu.css";
-import { overlay } from "@/theme/styles/overlay.css";
+import { overlay, overlayMotion } from "@/theme/styles/overlay.css";
 import { mergeClasses } from "@/utils/merge-classes";
 import * as DropdownMenuPrimitive from "@radix-ui/react-dropdown-menu";
 
@@ -79,7 +79,12 @@ const DropdownMenuContent = ({
       <DropdownMenuPrimitive.Content
         sideOffset={4}
         {...props}
-        className={mergeClasses(menuContent({ onOverlay }), overlay, className)}
+        className={mergeClasses(
+          menuContent({ onOverlay }),
+          overlay,
+          overlayMotion,
+          className,
+        )}
         data-size={size}
       >
         {children}

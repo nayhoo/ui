@@ -1,5 +1,5 @@
 import { MenuContentVariants } from "@/theme/styles/menu.css";
-import { overlay } from "@/theme/styles/overlay.css";
+import { overlay, overlayMotion } from "@/theme/styles/overlay.css";
 import { popoverContent } from "@/theme/styles/popover.css";
 import { mergeClasses } from "@/utils/merge-classes";
 import * as PopoverPrimitive from "@radix-ui/react-popover";
@@ -50,6 +50,7 @@ const PopoverContent = ({
       className={mergeClasses(
         popoverContent({ onOverlay }),
         overlay,
+        overlayMotion,
         className,
       )}
     >
