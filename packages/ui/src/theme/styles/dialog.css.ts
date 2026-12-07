@@ -1,8 +1,40 @@
 import { homemadeRecipe } from "@/lib/homemade-recipe.css";
 import { overlay } from "@/theme/styles/overlay.css";
 import { theme } from "@/theme/themes/theme-contract.css";
-import { style } from "@vanilla-extract/css";
+import { keyframes, style } from "@vanilla-extract/css";
 import { HomemadeRecipeVariants } from "homemade-recipes";
+
+const hide = keyframes({
+  "0%": { backdropFilter: "blur(4px)" },
+  "100%": { backdropFilter: "blur(0)" },
+});
+
+const show = keyframes({
+  "0%": { backdropFilter: "blur(0)" },
+  "100%": { backdropFilter: "blur(4px)" },
+});
+
+const contentShow = keyframes({
+  "0%": {
+    opacity: 0,
+    transform: "translate(-50%, -48%) scale(.96)",
+  },
+  "100%": {
+    opacity: 1,
+    transform: "translate(-50%, -50%) scale(1)",
+  },
+});
+
+const contentHide = keyframes({
+  "0%": {
+    opacity: 1,
+    transform: "translate(-50%, -50%) scale(1)",
+  },
+  "100%": {
+    opacity: 0,
+    transform: "translate(-50%, -48%) scale(.96)",
+  },
+});
 
 export const dialogContent = homemadeRecipe({
   base: [
@@ -16,9 +48,18 @@ export const dialogContent = homemadeRecipe({
       position: "fixed",
       top: "50%",
       transform: "translate(-50%, -50%)",
-      willChange: "transform",
+      willChange: "opacity,transform",
       zIndex: theme.zIndex[5],
       width: "100%",
+
+      selectors: {
+        '&[data-state="open"]': {
+          animation: `${contentShow} 100ms forwards`,
+        },
+        '&[data-state="closed"]': {
+          animation: `${contentHide} 100ms forwards`,
+        },
+      },
     },
   ],
 
@@ -75,13 +116,20 @@ export const dialogBody = style({
 });
 
 export const dialogOverlay = style({
-  backgroundColor: `color-mix(in srgb, #000, transparent 50%)`,
   bottom: 0,
   left: 0,
   position: "fixed",
   right: 0,
   top: 0,
-  transition: "backdrop-filter 100ms linear",
   willChange: "backdrop-filter",
   zIndex: theme.zIndex[5],
+
+  selectors: {
+    '&[data-state="open"]': {
+      animation: `${show} 100ms forwards`,
+    },
+    '&[data-state="closed"]': {
+      animation: `${hide} 100ms forwards`,
+    },
+  },
 });

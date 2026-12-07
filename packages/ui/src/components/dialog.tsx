@@ -131,7 +131,11 @@ const DialogHeader = ({ children }: DialogHeaderProps) => {
       {children}
 
       <DialogClose asChild>
-        <IconButton style={{ marginLeft: "auto" }} variant="ghost">
+        <IconButton
+          aria-label="Close"
+          style={{ marginLeft: "auto" }}
+          variant="ghost"
+        >
           <svg
             width="15"
             height="15"
