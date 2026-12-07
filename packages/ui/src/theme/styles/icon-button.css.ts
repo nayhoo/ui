@@ -62,7 +62,7 @@ export const iconButton = homemadeRecipe({
         borderColor: theme.color.border.neutral,
 
         selectors: {
-          "&:hover:not(:disabled),&[data-state='open']": {
+          "&:hover:not(:disabled),&[aria-expanded=true]": {
             backgroundColor: theme.color.background.neutral.hovered,
             color: theme.color.text.neutral.hovered,
           },
@@ -78,7 +78,7 @@ export const iconButton = homemadeRecipe({
         borderColor: theme.color.border.ghost,
 
         selectors: {
-          "&:hover:not(:disabled),&[data-state='open']": {
+          "&:hover:not(:disabled),&[aria-expanded=true]": {
             backgroundColor: theme.color.background.ghost.hovered,
             color: theme.color.text.neutral.hovered,
           },

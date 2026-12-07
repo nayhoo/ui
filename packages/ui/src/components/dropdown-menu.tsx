@@ -23,12 +23,10 @@ export type DropdownMenuProps = DropdownMenuPrimitive.DropdownMenuProps;
  * @example
   <DropdownMenu>
     <DropdownMenu.Trigger asChild>
-      <IconButton round>
-        <HamburgerMenu />
-      </IconButton>
+      <Button variant="ghost">File</Button>
     </DropdownMenu.Trigger>
 
-    <DropdownMenu.Content size={size}>
+    <DropdownMenu.Content>
       <DropdownMenu.Item>
         New Tab <div>⌘+T</div>
       </DropdownMenu.Item>
@@ -42,15 +40,11 @@ export type DropdownMenuProps = DropdownMenuPrimitive.DropdownMenuProps;
       <DropdownMenu.Separator />
 
       <DropdownMenu.Item>
-        Show Bookmarks <div>⌘+B</div>
+        Save <div>⌘+S</div>
       </DropdownMenu.Item>
-      <DropdownMenu.Item>Show Full URLs</DropdownMenu.Item>
-
-      <DropdownMenu.Separator />
-
-      <DropdownMenu.Label>People</DropdownMenu.Label>
-      <DropdownMenu.Item>Pedro Duarte</DropdownMenu.Item>
-      <DropdownMenu.Item>Colm Tuite</DropdownMenu.Item>
+      <DropdownMenu.Item>
+        Save as <div>⇧+⌘+S</div>
+      </DropdownMenu.Item>
     </DropdownMenu.Content>
   </DropdownMenu>
  *

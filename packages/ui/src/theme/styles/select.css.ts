@@ -23,9 +23,6 @@ export const selectTrigger = homemadeRecipe({
     textDecoration: "none",
 
     selectors: {
-      "&:hover": {
-        // cursor: "pointer",
-      },
       "&:disabled": {
         opacity: 0.4,
         cursor: "not-allowed",
