@@ -26,11 +26,11 @@ const sentiments = [
 const variants = ["solid", "bordered", "ghost"] as const;
 
 export const Flavours = () => (
-  <Box columns={{ initial: "2", xs: "3", sm: "5" }} display="grid" gap="2">
-    {variants.map((variant) =>
-      sentiments.map((sentiment) => (
+  <Box columns="3" display="grid" gap="2">
+    {sentiments.map((sentiment) =>
+      variants.map((variant) => (
         <Button
-          key={`${variant}-${sentiment}`}
+          key={`${sentiment}-${variant}`}
           sentiment={sentiment}
           variant={variant}
         >
@@ -42,16 +42,16 @@ export const Flavours = () => (
 );
 
 export const Disabled = () => (
-  <Box columns={{ initial: "3", xs: "4", sm: "5" }} display="grid" gap="2">
-    {variants.map((variant) =>
-      sentiments.map((sentiment) => (
+  <Box columns="3" display="grid" gap="2">
+    {sentiments.map((sentiment) =>
+      variants.map((variant) => (
         <Button
-          key={`${variant}-${sentiment}`}
+          key={`${sentiment}-${variant}`}
           disabled
           sentiment={sentiment}
           variant={variant}
         >
-          Button
+          {sentiment} {variant}
         </Button>
       )),
     )}
@@ -59,16 +59,16 @@ export const Disabled = () => (
 );
 
 export const Loading = () => (
-  <Box columns={{ initial: "3", xs: "4", sm: "5" }} display="grid" gap="2">
-    {variants.map((variant) =>
-      sentiments.map((sentiment) => (
+  <Box columns="3" display="grid" gap="2">
+    {sentiments.map((sentiment) =>
+      variants.map((variant) => (
         <Button
-          key={`${variant}-${sentiment}`}
+          key={`${sentiment}-${variant}`}
           loading
           sentiment={sentiment}
           variant={variant}
         >
-          Button
+          Loading
         </Button>
       )),
     )}
