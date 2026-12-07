@@ -11,7 +11,6 @@ export const textField = homemadeRecipe({
     color: theme.color.text.default,
     fontFamily: theme.fontFamily.text,
     fontVariantNumeric: "tabular-nums",
-    width: "100%",
 
     selectors: {
       "&:disabled": {
