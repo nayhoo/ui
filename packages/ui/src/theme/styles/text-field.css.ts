@@ -92,11 +92,23 @@ export const textField = homemadeRecipe({
         borderColor: theme.color.border.negative,
       },
     },
+    /**
+     * @default false
+     */
+    fullWidth: {
+      true: {
+        width: "100%",
+      },
+      false: {
+        width: "unset",
+      },
+    },
   },
   defaultVariants: {
     size: "2",
     variant: "bordered",
     error: false,
+    fullWidth: false,
   },
 });
 

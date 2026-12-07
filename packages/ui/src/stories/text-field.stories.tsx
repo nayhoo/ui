@@ -43,6 +43,16 @@ export const Error: Story = {
   },
 };
 
+export const FullWidth: Story = {
+  parameters: {
+    layout: "padded",
+  },
+  args: {
+    fullWidth: true,
+    placeholder: "Full width",
+  },
+};
+
 export const Disabled: Story = {
   args: {
     disabled: true,

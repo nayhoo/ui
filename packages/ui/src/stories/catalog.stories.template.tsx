@@ -269,6 +269,7 @@ export const CatalogTemplate = () => {
         placeholder="Search by component name..."
         value={query}
         onChange={(e) => setQuery(e.target.value)}
+        fullWidth
       />
 
       <Box
