@@ -14,6 +14,7 @@ import { Heading } from "@/components/heading";
 import { IconButton } from "@/components/icon-button";
 import { Image } from "@/components/image";
 import { Link } from "@/components/link";
+import { NavigationMenu } from "@/components/navigation-menu";
 import { Popover } from "@/components/popover";
 import { Select } from "@/components/select";
 import { Separator } from "@/components/separator";
@@ -180,6 +181,17 @@ const componentMap = new Map<string, React.ReactNode>([
     />,
   ],
   ["link", <Link key="link">Link</Link>],
+  [
+    "navigation-menu",
+    <NavigationMenu key="navigation-menu">
+      <NavigationMenu.List>
+        <NavigationMenu.Link>Home</NavigationMenu.Link>
+        <NavigationMenu.Link active>Projects</NavigationMenu.Link>
+        <NavigationMenu.Link>Blog</NavigationMenu.Link>
+        <NavigationMenu.Link>Art</NavigationMenu.Link>
+      </NavigationMenu.List>
+    </NavigationMenu>,
+  ],
   [
     "popover",
     <Popover key="popover">

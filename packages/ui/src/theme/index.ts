@@ -40,7 +40,7 @@ export * from "./styles/link.css";
 
 export * from "./styles/menu.css";
 
-export * from "./styles/nav.css";
+export * from "./styles/navigation-menu.css";
 
 export * from "./styles/overlay.css";
 

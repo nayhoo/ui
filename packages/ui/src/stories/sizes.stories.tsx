@@ -5,6 +5,7 @@ import { Button } from "@/components/button";
 import { Checkbox } from "@/components/checkbox";
 import { IconButton } from "@/components/icon-button";
 import { Link } from "@/components/link";
+import { NavigationMenu } from "@/components/navigation-menu";
 import { Select } from "@/components/select";
 import { Spinner } from "@/components/spinner";
 import { Switch } from "@/components/switch";
@@ -53,6 +54,13 @@ export const Size1 = () => (
         <Select.Item value="ninten">Ninten</Select.Item>
       </Select.Content>
     </Select>
+    <NavigationMenu key="navigation-menu" size="1">
+      <NavigationMenu.List>
+        <NavigationMenu.Link>Home</NavigationMenu.Link>
+        <NavigationMenu.Link active>Projects</NavigationMenu.Link>
+        <NavigationMenu.Link>Art</NavigationMenu.Link>
+      </NavigationMenu.List>
+    </NavigationMenu>
     <TextField size="1" placeholder="Text field" />
     <Link size="1">Link</Link>
     <Text size="1">Text</Text>
@@ -91,6 +99,13 @@ export const Size2 = () => (
         <Select.Item value="ninten">Ninten</Select.Item>
       </Select.Content>
     </Select>
+    <NavigationMenu key="navigation-menu" size="2">
+      <NavigationMenu.List>
+        <NavigationMenu.Link>Home</NavigationMenu.Link>
+        <NavigationMenu.Link active>Projects</NavigationMenu.Link>
+        <NavigationMenu.Link>Art</NavigationMenu.Link>
+      </NavigationMenu.List>
+    </NavigationMenu>
     <TextField size="2" placeholder="Text field" />
     <Link size="2">Link</Link>
     <Text size="2">Text</Text>

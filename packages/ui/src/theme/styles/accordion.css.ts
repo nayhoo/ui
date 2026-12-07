@@ -89,8 +89,6 @@ export const accordionHeader = style({
 });
 
 export const accordionTrigger = style({
-  all: "unset",
-
   alignItems: "center",
   backgroundColor: theme.color.background.ghost.default,
   borderColor: theme.color.border.ghost,
