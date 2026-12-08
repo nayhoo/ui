@@ -1,5 +1,11 @@
 # @nayhoo/ui
 
+## 0.31.0
+
+### Minor Changes
+
+- 88bdcf5: Added size "3" for NavigationMenu; updated vertical NavigationMenu to span container
+
 ## 0.30.1
 
 ### Patch Changes
