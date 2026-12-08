@@ -1,5 +1,6 @@
 import {
   navigationMenu,
+  navigationMenuItem,
   navigationMenuLink,
   navigationMenuList,
 } from "@/theme/styles/navigation-menu.css";
@@ -9,7 +10,7 @@ import * as NavigationMenuPrimitive from "@radix-ui/react-navigation-menu";
 export type NavigationMenuProps =
   NavigationMenuPrimitive.NavigationMenuProps & {
     /** @default "2" */
-    size?: "1" | "2";
+    size?: "1" | "2" | "3";
   };
 
 /**
@@ -21,9 +22,8 @@ export type NavigationMenuProps =
  * 
  * @example
   <NavigationMenu.List>
-    <NavigationMenu.Link href="/">Home</NavigationMenu.Link>
-    <NavigationMenu.Link active href="/projects">Projects</NavigationMenu.Link>
-    <NavigationMenu.Link href="/blog">Blog</NavigationMenu.Link>
+    <NavigationMenu.Link active href="/">Home</NavigationMenu.Link>
+    <NavigationMenu.Link href="/projects">Projects</NavigationMenu.Link>
     <NavigationMenu.Link href="/art">Art</NavigationMenu.Link>
   </NavigationMenu.List>
  *
@@ -60,15 +60,19 @@ export type NavigationMenuLinkProps =
   NavigationMenuPrimitive.NavigationMenuLinkProps;
 
 const NavigationMenuLink = ({
+  children,
   className,
   ...props
 }: NavigationMenuPrimitive.NavigationMenuLinkProps) => {
   return (
-    <NavigationMenuPrimitive.Item>
+    <NavigationMenuPrimitive.Item className={navigationMenuItem}>
       <NavigationMenuPrimitive.Link
         {...props}
         className={mergeClasses(navigationMenuLink, className)}
-      />
+      >
+        <span style={{ position: "absolute", inset: 0 }} />
+        {children}
+      </NavigationMenuPrimitive.Link>
     </NavigationMenuPrimitive.Item>
   );
 };

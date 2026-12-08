@@ -186,9 +186,8 @@ const componentMap = new Map<string, React.ReactNode>([
     <NavigationMenu key="navigation-menu">
       <NavigationMenu.List>
         <NavigationMenu.Link>Home</NavigationMenu.Link>
-        <NavigationMenu.Link active>Projects</NavigationMenu.Link>
-        <NavigationMenu.Link>Blog</NavigationMenu.Link>
-        <NavigationMenu.Link>Art</NavigationMenu.Link>
+        <NavigationMenu.Link>Projects</NavigationMenu.Link>
+        <NavigationMenu.Link active>Art</NavigationMenu.Link>
       </NavigationMenu.List>
     </NavigationMenu>,
   ],

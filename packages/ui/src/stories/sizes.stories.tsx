@@ -57,7 +57,7 @@ export const Size1 = () => (
     <NavigationMenu key="navigation-menu" size="1">
       <NavigationMenu.List>
         <NavigationMenu.Link>Home</NavigationMenu.Link>
-        <NavigationMenu.Link active>Projects</NavigationMenu.Link>
+        <NavigationMenu.Link>Projects</NavigationMenu.Link>
         <NavigationMenu.Link>Art</NavigationMenu.Link>
       </NavigationMenu.List>
     </NavigationMenu>
@@ -102,7 +102,7 @@ export const Size2 = () => (
     <NavigationMenu key="navigation-menu" size="2">
       <NavigationMenu.List>
         <NavigationMenu.Link>Home</NavigationMenu.Link>
-        <NavigationMenu.Link active>Projects</NavigationMenu.Link>
+        <NavigationMenu.Link>Projects</NavigationMenu.Link>
         <NavigationMenu.Link>Art</NavigationMenu.Link>
       </NavigationMenu.List>
     </NavigationMenu>
@@ -133,6 +133,13 @@ export const Size3 = () => (
         ></path>
       </svg>
     </IconButton>
+    <NavigationMenu key="navigation-menu" size="3">
+      <NavigationMenu.List>
+        <NavigationMenu.Link>Home</NavigationMenu.Link>
+        <NavigationMenu.Link>Projects</NavigationMenu.Link>
+        <NavigationMenu.Link>Art</NavigationMenu.Link>
+      </NavigationMenu.List>
+    </NavigationMenu>
     <TextField size="3" placeholder="Text field" />
     <Link size="3">Link</Link>
     <Text size="3">Text</Text>

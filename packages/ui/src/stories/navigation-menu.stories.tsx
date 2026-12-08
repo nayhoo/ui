@@ -13,10 +13,9 @@ const meta = {
     children: (
       <>
         <NavigationMenu.List>
-          <NavigationMenu.Link>Home</NavigationMenu.Link>
-          <NavigationMenu.Link active>Projects</NavigationMenu.Link>
-          <NavigationMenu.Link>Blog</NavigationMenu.Link>
-          <NavigationMenu.Link>Art</NavigationMenu.Link>
+          <NavigationMenu.Link href="/">Home</NavigationMenu.Link>
+          <NavigationMenu.Link href="/">Projects</NavigationMenu.Link>
+          <NavigationMenu.Link href="/">Art</NavigationMenu.Link>
         </NavigationMenu.List>
       </>
     ),
@@ -33,27 +32,52 @@ export const Sizes = () => {
     <Box align="center" display="flex" gap="2" wrap="wrap">
       <NavigationMenu size="1">
         <NavigationMenu.List>
-          <NavigationMenu.Link>Home</NavigationMenu.Link>
-          <NavigationMenu.Link active>Projects</NavigationMenu.Link>
-          <NavigationMenu.Link>Blog</NavigationMenu.Link>
-          <NavigationMenu.Link>Art</NavigationMenu.Link>
+          <NavigationMenu.Link href="/">Home</NavigationMenu.Link>
+          <NavigationMenu.Link href="/">Projects</NavigationMenu.Link>
+          <NavigationMenu.Link href="/">Art</NavigationMenu.Link>
         </NavigationMenu.List>
       </NavigationMenu>
 
       <NavigationMenu size="2">
         <NavigationMenu.List>
-          <NavigationMenu.Link>Home</NavigationMenu.Link>
-          <NavigationMenu.Link active>Projects</NavigationMenu.Link>
-          <NavigationMenu.Link>Blog</NavigationMenu.Link>
-          <NavigationMenu.Link>Art</NavigationMenu.Link>
+          <NavigationMenu.Link href="/">Home</NavigationMenu.Link>
+          <NavigationMenu.Link href="/">Projects</NavigationMenu.Link>
+          <NavigationMenu.Link href="/">Art</NavigationMenu.Link>
+        </NavigationMenu.List>
+      </NavigationMenu>
+
+      <NavigationMenu size="3">
+        <NavigationMenu.List>
+          <NavigationMenu.Link href="/">Home</NavigationMenu.Link>
+          <NavigationMenu.Link href="/">Projects</NavigationMenu.Link>
+          <NavigationMenu.Link href="/">Art</NavigationMenu.Link>
         </NavigationMenu.List>
       </NavigationMenu>
     </Box>
   );
 };
 
+/** Spans the full width of the container */
 export const Vertical: Story = {
+  parameters: {
+    layout: "padded",
+  },
   args: {
     orientation: "vertical",
   },
+};
+
+/** `active` on the `NavigationMenu.Link` can be used to identify the link as the currently active page */
+export const Active = () => {
+  return (
+    <NavigationMenu>
+      <NavigationMenu.List>
+        <NavigationMenu.Link href="/">Home</NavigationMenu.Link>
+        <NavigationMenu.Link href="/">Projects</NavigationMenu.Link>
+        <NavigationMenu.Link active href="/">
+          Art
+        </NavigationMenu.Link>
+      </NavigationMenu.List>
+    </NavigationMenu>
+  );
 };

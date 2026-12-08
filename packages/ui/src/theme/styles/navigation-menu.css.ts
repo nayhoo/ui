@@ -1,10 +1,14 @@
-import { style } from "@vanilla-extract/css";
+import { globalStyle, style } from "@vanilla-extract/css";
 import { theme } from "../themes/theme-contract.css";
 
 export const navigationMenu = style({
   display: "flex",
   justifyContent: "center",
   position: "relative",
+});
+
+globalStyle(`${navigationMenu} div`, {
+  width: "100%",
 });
 
 export const navigationMenuList = style({
@@ -20,6 +24,10 @@ export const navigationMenuList = style({
   },
 });
 
+export const navigationMenuItem = style({
+  position: "relative",
+});
+
 export const navigationMenuLink = style({
   alignItems: "center",
   backgroundColor: theme.color.background.ghost.default,
@@ -31,7 +39,6 @@ export const navigationMenuLink = style({
   fontVariantNumeric: "tabular-nums",
   fontWeight: theme.fontWeight.medium,
   justifyContent: "center",
-  position: "relative",
   textDecoration: "none",
   transitionDuration: "100ms",
   transitionProperty: "background-color, color",
@@ -45,6 +52,12 @@ export const navigationMenuLink = style({
       backgroundColor: theme.color.background.ghost.hovered,
       color: theme.color.text.brand.hovered,
       cursor: "pointer",
+    },
+    "&:focus-visible": {
+      outlineColor: theme.color.border.focused,
+      outlineStyle: theme.border.style.focused,
+      outlineWidth: theme.border.width.focused,
+      outlineOffset: "2px",
     },
     [`${navigationMenu}[data-size='1'] &`]: {
       fontSize: theme.fontSize[1],
@@ -61,6 +74,14 @@ export const navigationMenuLink = style({
       paddingLeft: theme.space[3],
       paddingRight: theme.space[3],
       height: theme.space[6],
+    },
+    [`${navigationMenu}[data-size='3'] &`]: {
+      fontSize: theme.fontSize[3],
+      letterSpacing: theme.letterSpacing[3],
+      lineHeight: theme.lineHeight[3],
+      paddingLeft: theme.space[4],
+      paddingRight: theme.space[4],
+      height: theme.space[7],
     },
   },
 });

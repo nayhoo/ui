@@ -30,8 +30,10 @@ export const Sizes = () => (
 /** Use the `styleAs` prop to change the link style. This prop is purely cosmetic and does not change the semantics. Accepts additional props for the selected `styleAs`. */
 export const StyleAs = () => (
   <Box align="center" display="flex" gap="2" wrap="wrap">
-    <Link styleAs="Button">Link Button</Link>
-    <Link aria-label="External link" styleAs="IconButton">
+    <Link href="/" styleAs="Button">
+      Link Button
+    </Link>
+    <Link aria-label="External link" href="/" styleAs="IconButton">
       <svg
         width="15"
         height="15"
