@@ -27,7 +27,7 @@ export type NavigationMenuProps =
     <NavigationMenu.Link href="/art">Art</NavigationMenu.Link>
   </NavigationMenu.List>
  *
- * @see https://ui.nayhoo.com/?path=/docs/components-navigation-menu
+ * @see https://ui.nayhoo.com/?path=/docs/components-navigationmenu
  */
 const NavigationMenu = ({
   className,
