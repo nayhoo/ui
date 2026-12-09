@@ -6,7 +6,7 @@ import {
   ToastProvider,
   useToast,
 } from "@/providers/toast-provider";
-import type { Meta } from "@storybook/react-vite";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Providers/Toast",
@@ -14,8 +14,9 @@ const meta = {
 } satisfies Meta<typeof ToastProvider>;
 
 export default meta;
+type Story = StoryObj<typeof meta>;
 
-export const UseToast = () => {
+const ToastButtons = () => {
   const toast = useToast();
 
   return (
@@ -64,6 +65,12 @@ export const UseToast = () => {
       </Button>
     </Box>
   );
+};
+
+export const UseToast: Story = {
+  args: {
+    children: <ToastButtons />,
+  },
 };
 
 export const Default = () => (

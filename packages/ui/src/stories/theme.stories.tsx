@@ -3,7 +3,7 @@ import { RadioGroup } from "@/components/radio-group";
 import { Text } from "@/components/text";
 import { ThemeProvider, useTheme } from "@/providers/theme-provider";
 import { Theme } from "@/types/theme";
-import type { Meta } from "@storybook/react-vite";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Providers/Theme",
@@ -11,8 +11,9 @@ const meta = {
 } satisfies Meta<typeof ThemeProvider>;
 
 export default meta;
+type Story = StoryObj<typeof meta>;
 
-export const UseTheme = () => {
+const ThemeRadioGroup = () => {
   const theme = useTheme();
 
   return (
@@ -42,4 +43,10 @@ export const UseTheme = () => {
       </Box>
     </RadioGroup>
   );
+};
+
+export const UseTheme: Story = {
+  args: {
+    children: <ThemeRadioGroup />,
+  },
 };
