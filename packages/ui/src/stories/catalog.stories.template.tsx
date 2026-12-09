@@ -61,7 +61,7 @@ const componentMap = new Map<string, React.ReactNode>([
     "box",
     <Box
       key="box"
-      style={{ border: "1px solid blue", height: 50, width: 50 }}
+      style={{ border: "1px solid #036cdb", height: 50, width: 50 }}
     />,
   ],
   ["button", <Button key="button">Button</Button>],
@@ -89,7 +89,7 @@ const componentMap = new Map<string, React.ReactNode>([
     "container",
     <Container
       key="container"
-      style={{ border: "1px solid blue", height: 50 }}
+      style={{ border: "1px solid #036cdb", height: 50 }}
     />,
   ],
   [

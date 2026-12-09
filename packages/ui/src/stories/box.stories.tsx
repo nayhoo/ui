@@ -6,7 +6,7 @@ import nintenPNG from "@/stories/static/ninten.png";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const parentStyle = {
-  outline: "1px solid #0000ff",
+  outline: "1px solid #036cdb",
 };
 
 const meta = {
@@ -27,7 +27,7 @@ type Story = StoryObj<typeof meta>;
 export const Sandbox: Story = {};
 
 const childStyle = {
-  outline: "1px solid #ff0000",
+  outline: "1px solid #cc2643",
 };
 
 const Children = () => (

@@ -11,7 +11,7 @@ const meta = {
   args: {
     style: {
       height: "200px",
-      outline: "1px solid #0000ff",
+      outline: "1px solid #036cdb",
     },
   },
 } satisfies Meta<typeof Container>;
