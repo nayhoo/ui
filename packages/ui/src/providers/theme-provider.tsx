@@ -55,6 +55,15 @@ const ThemeContext = React.createContext<UseThemeProps | undefined>(undefined);
 
 export const useTheme = () => React.useContext(ThemeContext) ?? defaultContext;
 
+/**
+ * Theme wrapper
+ *
+ * ```tsx
+ * import { ThemeProvider } from "@nayhoo/ui/providers/theme-provider"
+ * ```
+ *
+ * @see https://ui.nayhoo.com/?path=/docs/providers-theme
+ */
 export const ThemeProvider = ({
   children,
   scriptProps,
