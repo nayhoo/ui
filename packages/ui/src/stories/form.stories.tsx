@@ -54,6 +54,9 @@ const meta = {
     onSubmit: (e) => {
       e.preventDefault();
     },
+    style: {
+      minWidth: "240px",
+    },
   },
 } satisfies Meta<typeof Form>;
 

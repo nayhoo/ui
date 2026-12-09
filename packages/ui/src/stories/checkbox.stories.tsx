@@ -1,5 +1,7 @@
 import { Box } from "@/components/box";
 import { Checkbox } from "@/components/checkbox";
+import { Form } from "@/components/form";
+import { FormControl } from "@radix-ui/react-form";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
@@ -22,3 +24,26 @@ export const Sizes = () => (
     ))}
   </Box>
 );
+
+export const WithForm = () => {
+  return (
+    <Form>
+      <Form.Field name="compact">
+        <Box align="center" display="flex" gap="2">
+          <FormControl asChild>
+            <Checkbox />
+          </FormControl>
+          <Form.Label>Compact</Form.Label>
+        </Box>
+      </Form.Field>
+    </Form>
+  );
+};
+
+export const Disabled: Story = {
+  args: {
+    disabled: true,
+  },
+};
+
+export const Error = () => <Checkbox data-invalid />;

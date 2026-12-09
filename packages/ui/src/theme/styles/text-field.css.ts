@@ -86,12 +86,6 @@ export const textField = homemadeRecipe({
         borderColor: theme.color.border.ghost,
       },
     },
-    /** @default false */
-    error: {
-      true: {
-        borderColor: theme.color.border.negative,
-      },
-    },
     /**
      * @default false
      */
@@ -107,7 +101,6 @@ export const textField = homemadeRecipe({
   defaultVariants: {
     size: "2",
     variant: "bordered",
-    error: false,
     fullWidth: false,
   },
 });

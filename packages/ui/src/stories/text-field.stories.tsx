@@ -36,12 +36,7 @@ export const Variants = () => (
   </Box>
 );
 
-export const Error: Story = {
-  args: {
-    error: true,
-    placeholder: "Error",
-  },
-};
+export const Error = () => <TextField data-invalid placeholder="Error" />;
 
 export const FullWidth: Story = {
   parameters: {
