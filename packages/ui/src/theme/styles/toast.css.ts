@@ -20,29 +20,27 @@ const slideIn = keyframes({
 });
 
 export const toastViewport = style({
-  position: "fixed",
   bottom: "0",
+  listStyle: "none",
+  maxWidth: "100vw",
+  position: "fixed",
   right: "0",
   width: "390px",
-  maxWidth: "100vw",
-  listStyle: "none",
   zIndex: theme.zIndex[6],
-  outline: "none",
   vars: {
-    "--stack-gap": "10px",
+    "--stack-gap": theme.space[2],
   },
 });
 
 export const toastRoot = style({
   position: "absolute",
-  bottom: "15px",
-  right: "15px",
-  left: "15px",
+  bottom: theme.space[4],
+  right: theme.space[4],
+  left: theme.space[4],
   opacity: "var(--opacity)",
   transform: "translate3d(var(--x), 85px, 0)",
-  outline: "none",
   transitionProperty: "transform, opacity",
-  transitionDuration: "400ms",
+  transitionDuration: "350ms",
   transitionTimingFunction: "ease",
   vars: {
     "--opacity": "0",
@@ -76,7 +74,10 @@ export const toastRoot = style({
     },
 
     '&[data-state="closed"]': {
-      animation: `${fadeOut} 100ms ease`,
+      animation: `${fadeOut} 350ms ease`,
+      vars: {
+        "--x": "100%",
+      },
     },
 
     '&[data-hidden="false"]': {
@@ -117,15 +118,15 @@ export const toastCard = style({
   borderWidth: theme.border.width.default,
   borderStyle: theme.border.style.default,
   borderColor: theme.color.border.default,
-  height: "var(--height)",
+  // height: "var(--height)",
   backgroundColor: theme.color.background.surface.overlay,
   position: "relative",
   selectors: {
     '&:not([data-front="true"])': {
-      height: "var(--front-height)",
+      // height: "var(--front-height)",
     },
     '&[data-hovering="true"]': {
-      height: "var(--height)",
+      // height: "var(--height)",
     },
   },
 });

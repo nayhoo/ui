@@ -7,6 +7,7 @@ import { useEffect } from "react";
 import { useDarkMode } from "storybook-dark-mode";
 import { themes } from "storybook/theming";
 import { ThemeProvider } from "../src/providers/theme-provider";
+import { ToastProvider } from "../src/providers/toast-provider";
 import "../src/theme";
 // @ts-expect-error -- TODO
 import DocumentationTemplate from "./DocumentationTemplate.mdx";
@@ -37,7 +38,9 @@ const preview: Preview = {
   decorators: [
     (Story) => (
       <ThemeWrapper>
-        <Story />
+        <ToastProvider>
+          <Story />
+        </ToastProvider>
       </ThemeWrapper>
     ),
   ],

@@ -1,8 +1,8 @@
 // Credits: https://codesandbox.io/p/sandbox/radix-toast-stack-dpfx5f
 
 import { Box } from "@/components/box";
-import { Button } from "@/components/button";
 import { Heading } from "@/components/heading";
+import { IconButton } from "@/components/icon-button";
 import { Text } from "@/components/text";
 import { theme } from "@/theme";
 import { toastCard, toastRoot, toastViewport } from "@/theme/styles/toast.css";
@@ -10,8 +10,8 @@ import * as ToastPrimitives from "@radix-ui/react-toast";
 import * as React from "react";
 
 type Toast = {
-  title: string;
-  description?: string;
+  title?: string;
+  description: string;
   status: "default" | "error" | "success";
   action?: React.ReactNode;
 } & ToastPrimitives.ToastProps;
@@ -212,23 +212,47 @@ export const ToastProvider = ({
 export const ToastCard = ({ toast }: { toast: Toast }) => {
   return (
     <Box
+      align="center"
+      className={toastCard}
       data-status={toast.status}
       display="flex"
-      className={toastCard}
       gap="2"
     >
       <ToastStatusIcon status={toast.status} />
-      <Box direction="column" display="flex" gap="1" style={{ flex: 1 }}>
-        <ToastPrimitives.Title asChild>
-          <Heading as="h6">{toast.title}</Heading>
-        </ToastPrimitives.Title>
-        {toast.description && (
-          <ToastPrimitives.Description asChild>
-            <Text color="subtle">{toast.description}</Text>
-          </ToastPrimitives.Description>
+
+      <Box direction="column" display="flex" style={{ flex: 1 }}>
+        {toast.title && (
+          <ToastPrimitives.Title asChild>
+            <Heading as="h2" styleAs="h6">
+              {toast.title}
+            </Heading>
+          </ToastPrimitives.Title>
         )}
+        <ToastPrimitives.Description asChild>
+          <Text color="subtle">{toast.description}</Text>
+        </ToastPrimitives.Description>
       </Box>
+
       {toast.action}
+
+      <ToastPrimitives.Close asChild>
+        <IconButton aria-label="Close" size="1" variant="ghost">
+          <svg
+            width="15"
+            height="15"
+            viewBox="0 0 15 15"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M11.7816 4.03157C12.0062 3.80702 12.0062 3.44295 11.7816 3.2184C11.5571 2.99385 11.193 2.99385 10.9685 3.2184L7.50005 6.68682L4.03164 3.2184C3.80708 2.99385 3.44301 2.99385 3.21846 3.2184C2.99391 3.44295 2.99391 3.80702 3.21846 4.03157L6.68688 7.49999L3.21846 10.9684C2.99391 11.193 2.99391 11.557 3.21846 11.7816C3.44301 12.0061 3.80708 12.0061 4.03164 11.7816L7.50005 8.31316L10.9685 11.7816C11.193 12.0061 11.5571 12.0061 11.7816 11.7816C12.0062 11.557 12.0062 11.193 11.7816 10.9684L8.31322 7.49999L11.7816 4.03157Z"
+              fill="currentColor"
+              fillRule="evenodd"
+              clipRule="evenodd"
+            ></path>
+          </svg>
+        </IconButton>
+      </ToastPrimitives.Close>
     </Box>
   );
 };
@@ -263,12 +287,7 @@ const Toast = ({ ...props }: ToastPrimitives.ToastProps & { toast: Toast }) => {
 
 const ToastStatusIcon = ({ status }: { status: Toast["status"] }) => {
   return status !== "default" ? (
-    <Box
-      align="center"
-      display="flex"
-      justify="center"
-      style={{ height: "24px", width: "24px" }}
-    >
+    <Box>
       {status === "success" && (
         <svg
           width="15"
@@ -305,18 +324,8 @@ const ToastStatusIcon = ({ status }: { status: Toast["status"] }) => {
   ) : null;
 };
 
-export const ToastAction = ({
-  ...props
-}: Omit<ToastPrimitives.ToastActionProps, "asChild">) => {
-  return (
-    <ToastPrimitives.Action
-      {...props}
-      style={{ gridArea: "action", ...props.style }}
-      asChild
-    >
-      <Button>{props.children}</Button>
-    </ToastPrimitives.Action>
-  );
+export const ToastAction = (props: ToastPrimitives.ToastActionProps) => {
+  return <ToastPrimitives.Action {...props} />;
 };
 
 export const ToastClose = ToastPrimitives.Close;
