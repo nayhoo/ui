@@ -16,6 +16,7 @@ import { Image } from "@/components/image";
 import { Link } from "@/components/link";
 import { NavigationMenu } from "@/components/navigation-menu";
 import { Popover } from "@/components/popover";
+import { RadioGroup } from "@/components/radio-group";
 import { Select } from "@/components/select";
 import { Separator } from "@/components/separator";
 import { Skeleton } from "@/components/skeleton";
@@ -71,7 +72,19 @@ const componentMap = new Map<string, React.ReactNode>([
       <Text>He lives together with his mother, his sisters and his dog.</Text>
     </Card>,
   ],
-  ["checkbox", <Checkbox key="checkbox" />],
+  [
+    "checkbox",
+    <Form key="checkbox">
+      <Form.Field name="compact">
+        <Box align="center" display="flex" gap="2">
+          <Form.Control asChild>
+            <Checkbox />
+          </Form.Control>
+          <Form.Label>Compact</Form.Label>
+        </Box>
+      </Form.Field>
+    </Form>,
+  ],
   [
     "container",
     <Container
@@ -207,6 +220,23 @@ const componentMap = new Map<string, React.ReactNode>([
     </Popover>,
   ],
   [
+    "radio-group",
+    <Form key="radio-group">
+      <Form.Field name="default">
+        <Form.Control asChild>
+          <RadioGroup key="radio-group">
+            <Box align="center" display="flex" gap="2">
+              <RadioGroup.Item id="s1" value="system" />
+              <Text asChild color="subtle" weight="medium">
+                <label htmlFor="s1">System</label>
+              </Text>
+            </Box>
+          </RadioGroup>
+        </Form.Control>
+      </Form.Field>
+    </Form>,
+  ],
+  [
     "select",
     <Select key="select">
       <Select.Trigger>
@@ -281,6 +311,7 @@ export const CatalogTemplate = () => {
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         fullWidth
+        size="3"
       />
 
       <Box
@@ -312,7 +343,13 @@ const formatName = (componentName: string) => {
 const CatalogCard = ({ componentName }: { componentName: string }) => {
   return (
     <Box direction="column" display="flex" gap="2" style={{ flex: 1 }}>
-      <Card style={{ display: "flex", height: 174 }}>
+      <Card
+        style={{
+          display: "flex",
+          height: 174,
+          overflow: "auto",
+        }}
+      >
         <Box align="center" display="flex" justify="center" style={{ flex: 1 }}>
           {componentMap.get(componentName)}
         </Box>

@@ -1,5 +1,7 @@
 import { Box } from "@/components/box";
 import { Text } from "@/components/text";
+import { formLabel } from "@/theme/styles/form.css";
+import { mergeClasses } from "@/utils/merge-classes";
 import * as FormPrimitive from "@radix-ui/react-form";
 
 export type FormProps = FormPrimitive.FormProps;
@@ -29,7 +31,7 @@ export type FormFieldProps = FormPrimitive.FormFieldProps;
 
 const FormField = (props: FormFieldProps) => {
   return (
-    <Box asChild display="grid" gap="1">
+    <Box asChild display="flex" direction="column" gap="1">
       <FormPrimitive.Field {...props} />
     </Box>
   );
@@ -37,10 +39,13 @@ const FormField = (props: FormFieldProps) => {
 
 export type FormLabelProps = FormPrimitive.FormLabelProps;
 
-const FormLabel = (props: FormLabelProps) => {
+const FormLabel = ({ className, ...props }: FormLabelProps) => {
   return (
     <Text asChild color="subtle" weight="medium">
-      <FormPrimitive.Label {...props} />
+      <FormPrimitive.Label
+        {...props}
+        className={mergeClasses(className, formLabel)}
+      />
     </Text>
   );
 };

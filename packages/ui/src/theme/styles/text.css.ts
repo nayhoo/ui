@@ -8,7 +8,7 @@ export const text = homemadeRecipe({
     fontFamily: theme.fontFamily.text,
 
     selectors: {
-      "&:disabled": {
+      "&:disabled, &[data-disabled]": {
         color: theme.color.text.disabled,
       },
     },

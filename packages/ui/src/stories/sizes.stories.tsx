@@ -6,6 +6,7 @@ import { Checkbox } from "@/components/checkbox";
 import { IconButton } from "@/components/icon-button";
 import { Link } from "@/components/link";
 import { NavigationMenu } from "@/components/navigation-menu";
+import { RadioGroup } from "@/components/radio-group";
 import { Select } from "@/components/select";
 import { Spinner } from "@/components/spinner";
 import { Switch } from "@/components/switch";
@@ -27,6 +28,9 @@ export const Size1 = () => (
   <Box align="center" display="flex" gap="2">
     <Badge size="1">Badge</Badge>
     <Checkbox size="1" />
+    <RadioGroup size="1">
+      <RadioGroup.Item value="default" />
+    </RadioGroup>
     <Switch size="1" />
     <Avatar size="1" fallback="TK" />
     <Button size="1">Button</Button>
@@ -72,6 +76,9 @@ export const Size2 = () => (
   <Box align="center" display="flex" gap="2">
     <Badge size="2">Badge</Badge>
     <Checkbox size="2" />
+    <RadioGroup size="2">
+      <RadioGroup.Item value="default" />
+    </RadioGroup>
     <Switch size="2" />
     <Avatar size="2" fallback="TK" />
     <Button size="2">Button</Button>
