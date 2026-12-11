@@ -50,7 +50,7 @@ export type SwitchVariants = NonNullable<
 export const switchThumb = homemadeRecipe({
   base: {
     backgroundColor: "white",
-    borderRadius: theme.radii.full,
+    borderRadius: theme.radii.round,
     display: "block",
     left: 0,
     position: "absolute",

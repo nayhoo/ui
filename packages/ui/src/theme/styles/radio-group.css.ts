@@ -17,7 +17,7 @@ export const radioGroup = style({
 export const radioGroupItem = style({
   backgroundColor: theme.color.background.surface.default,
   borderColor: theme.color.border.neutral,
-  borderRadius: theme.radii.full,
+  borderRadius: theme.radii.round,
   borderStyle: theme.border.style.default,
   borderWidth: theme.border.width.default,
   height: theme.space[4],
@@ -61,7 +61,7 @@ export const radioGroupIndicator = style({
   selectors: {
     "&::after": {
       backgroundColor: theme.color.background.brand.default,
-      borderRadius: theme.radii.full,
+      borderRadius: theme.radii.round,
       content: '""',
     },
     [`${radioGroup}[data-size='1'] &::after`]: {

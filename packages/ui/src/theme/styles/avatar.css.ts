@@ -58,7 +58,7 @@ export const avatar = homemadeRecipe({
     /** @default false */
     round: {
       true: {
-        borderRadius: theme.radii.full,
+        borderRadius: theme.radii.round,
       },
     },
   },

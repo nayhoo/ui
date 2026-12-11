@@ -35,5 +35,4 @@ export const spinner = homemadeRecipe({
   },
 });
 
-// Get the type
 export type SpinnerVariants = HomemadeRecipeVariants<typeof spinner>;
