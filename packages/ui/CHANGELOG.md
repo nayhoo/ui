@@ -1,5 +1,12 @@
 # @nayhoo/ui
 
+## 0.32.1
+
+### Patch Changes
+
+- 3b89ec5: Fixed skeleton wrapping
+- f9d3890: better toast style and animation; toast title is now optional instead of description; added more flexibility with ToastAction
+
 ## 0.32.0
 
 ### Minor Changes
