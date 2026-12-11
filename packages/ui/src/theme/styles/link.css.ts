@@ -7,13 +7,11 @@ export const link = homemadeRecipe({
     color: theme.color.text.brand.default,
     fontFamily: theme.fontFamily.text,
     textDecorationColor: "currentColor",
-    textDecorationLine: "none",
-    textUnderlineOffset: "2px",
+    textDecorationLine: "underline",
 
     selectors: {
       "&:hover": {
         cursor: "pointer",
-        textDecorationLine: "underline",
       },
       "&:visited": {
         color: theme.color.text.visited,
