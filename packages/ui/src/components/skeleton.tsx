@@ -40,7 +40,7 @@ export const Skeleton = ({
       {...rest}
       className={mergeClasses(skeleton(variants), className)}
     >
-      {!React.isValidElement(children) ? <span>{children}</span> : children}
+      {!React.isValidElement(children) ? <div>{children}</div> : children}
     </Box>
   );
 };
