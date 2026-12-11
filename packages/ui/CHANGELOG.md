@@ -1,5 +1,11 @@
 # @nayhoo/ui
 
+## 0.33.0
+
+### Minor Changes
+
+- 23ddee8: Added underline to links always
+
 ## 0.32.1
 
 ### Patch Changes
