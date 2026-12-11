@@ -268,7 +268,12 @@ const componentMap = new Map<string, React.ReactNode>([
     </Select>,
   ],
   ["separator", <Separator key="separator" />],
-  ["skeleton", <Skeleton key="skeleton" style={{ height: 50, width: 50 }} />],
+  [
+    "skeleton",
+    <Skeleton key="skeleton">
+      <Button>Skeleton</Button>
+    </Skeleton>,
+  ],
   ["spinner", <Spinner key="spinner" />],
   ["switch", <Switch key="switch" />],
   ["text-field", <TextField key="text-field" placeholder="Text field" />],

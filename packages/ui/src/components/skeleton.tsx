@@ -1,10 +1,12 @@
-import { skeleton, skeletonStandalone } from "@/theme/styles/skeleton.css";
+import { skeleton, SkeletonVariants } from "@/theme/styles/skeleton.css";
+import { extractVariantsFromProps } from "@/utils/extract-variants";
 import { mergeClasses } from "@/utils/merge-classes";
 import React from "react";
+import { Box } from "./box";
 
 export type SkeletonProps = React.ComponentProps<"div"> & {
   loaded?: boolean;
-};
+} & SkeletonVariants;
 
 /**
  * Replaces content with same shape placeholder that indicates a loading state
@@ -25,25 +27,20 @@ export const Skeleton = ({
     return <>{children}</>;
   }
 
-  if (React.isValidElement(children)) {
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const child = children as React.ReactElement<any>;
-
-    return React.cloneElement(child, {
-      "aria-busy": true,
-      tabIndex: -1,
-      ...props,
-      className: mergeClasses(child.props.className, skeleton, className),
-    });
-  }
+  const [variants, rest] = extractVariantsFromProps(
+    props,
+    ...skeleton.variants(),
+  );
 
   return (
-    <div
-      aria-busy="true"
-      className={mergeClasses(skeleton, skeletonStandalone, className)}
-      {...props}
+    <Box
+      asChild
+      aria-busy
+      tabIndex={-1}
+      {...rest}
+      className={mergeClasses(skeleton(variants), className)}
     >
-      {children && <span>{children}</span>}
-    </div>
+      {!React.isValidElement(children) ? <span>{children}</span> : children}
+    </Box>
   );
 };

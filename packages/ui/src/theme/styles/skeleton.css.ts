@@ -1,42 +1,65 @@
+import { homemadeRecipe } from "@/lib/homemade-recipe.css";
 import { pulse } from "@/theme/animations/pulse.css";
 import { theme } from "@/theme/themes/theme-contract.css";
-import { globalStyle, style } from "@vanilla-extract/css";
+import { globalStyle } from "@vanilla-extract/css";
+import { HomemadeRecipeVariants } from "homemade-recipes";
 
-export const skeleton = style({
-  backgroundColor: theme.color.background.ghost.hovered,
-  borderColor: "transparent",
-  boxShadow: "none",
-  color: "transparent",
-  overflow: "hidden",
-  pointerEvents: "none",
-  position: "relative",
-  userSelect: "none",
-  width: "fit-content",
+export const skeleton = homemadeRecipe({
+  base: {
+    backgroundColor: `${theme.color.background.ghost.hovered} !important`,
+    borderColor: "transparent !important",
+    boxShadow: "none",
+    color: "transparent !important",
+    overflow: "hidden",
+    pointerEvents: "none",
+    position: "relative",
+    userSelect: "none",
 
-  selectors: {
-    "&::after": {
-      animationName: `${pulse}`,
-      animationDuration: "500ms",
-      animationDirection: "alternate",
-      animationIterationCount: "infinite",
-      animationTimingFunction: "ease-in-out",
-      backgroundColor: theme.color.background.ghost.pressed,
-      bottom: 0,
-      content: '""',
-      left: 0,
-      position: "absolute",
-      right: 0,
-      top: 0,
-      zIndex: 1,
+    selectors: {
+      "&::before": {
+        borderColor: "transparent !important",
+        color: "transparent !important",
+      },
+      "&::after": {
+        animationDirection: "alternate",
+        animationDuration: "500ms",
+        animationIterationCount: "infinite",
+        animationName: `${pulse}`,
+        animationTimingFunction: "ease-in-out",
+        backgroundColor: `${theme.color.background.ghost.pressed} !important`,
+        borderColor: "transparent !important",
+        bottom: 0,
+        color: "transparent !important",
+        content: '""',
+        left: 0,
+        position: "absolute",
+        right: 0,
+        top: 0,
+        zIndex: 1,
+      },
     },
+  },
+
+  variants: {
+    /** @default false */
+    text: {
+      true: {
+        borderRadius: theme.radii[2],
+        transform: "scale(1, 0.6)",
+        width: "fit-content",
+      },
+    },
+  },
+
+  defaultVariants: {
+    text: false,
   },
 });
 
-globalStyle(`${skeleton} > *`, {
-  visibility: "hidden",
-});
+export type SkeletonVariants = NonNullable<
+  HomemadeRecipeVariants<typeof skeleton>
+>;
 
-export const skeletonStandalone = style({
-  display: "block",
-  borderRadius: theme.radii[2],
+globalStyle(`${skeleton.classNames.base} > *`, {
+  visibility: "hidden",
 });
