@@ -16,10 +16,6 @@ export const skeleton = homemadeRecipe({
     userSelect: "none",
 
     selectors: {
-      "&::before": {
-        borderColor: "transparent !important",
-        color: "transparent !important",
-      },
       "&::after": {
         animationDirection: "alternate",
         animationDuration: "500ms",
@@ -27,9 +23,7 @@ export const skeleton = homemadeRecipe({
         animationName: `${pulse}`,
         animationTimingFunction: "ease-in-out",
         backgroundColor: `${theme.color.background.ghost.pressed} !important`,
-        borderColor: "transparent !important",
         bottom: 0,
-        color: "transparent !important",
         content: '""',
         left: 0,
         position: "absolute",
