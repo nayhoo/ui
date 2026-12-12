@@ -4,6 +4,9 @@ import { theme } from "@/theme/themes/theme-contract.css";
 import { globalStyle } from "@vanilla-extract/css";
 import { HomemadeRecipeVariants } from "homemade-recipes";
 
+// TODO: border on some elements not pulsing
+// TODO: see if can auto border radius text elements
+
 export const skeleton = homemadeRecipe({
   base: {
     backgroundColor: `${theme.color.background.ghost.hovered} !important`,
@@ -35,18 +38,19 @@ export const skeleton = homemadeRecipe({
   },
 
   variants: {
-    /** @default false */
-    text: {
+    /**
+     * Overrides the inherited `border-radius` of the wrapped component. Ideal for text elements
+     * @default false
+     */
+    rounded: {
       true: {
         borderRadius: theme.radii[2],
-        transform: "scale(1, 0.6)",
-        width: "fit-content",
       },
     },
   },
 
   defaultVariants: {
-    text: false,
+    rounded: false,
   },
 });
 
