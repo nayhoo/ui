@@ -1,44 +1,16 @@
-import {
-  DocsContainer,
-  DocsContainerProps,
-} from "@storybook/addon-docs/blocks";
+import { DarkModeDocsContainer } from "@storybook-community/storybook-dark-mode/docs";
 import type { Preview } from "@storybook/react-vite";
-import { useEffect } from "react";
-import { useDarkMode } from "storybook-dark-mode";
-import { themes } from "storybook/theming";
 import { ThemeProvider } from "../src/providers/theme-provider";
 import "../src/theme";
 // @ts-expect-error -- TODO
 import DocumentationTemplate from "./DocumentationTemplate.mdx";
 
-function ThemeWrapper({ children }: { children: React.ReactNode }) {
-  const darkMode = useDarkMode();
-
-  useEffect(() => {
-    try {
-      localStorage.setItem("nayhoo-theme", darkMode ? "dark" : "light");
-    } catch (e) {
-      // Unsupported
-    }
-  }, [darkMode]);
-
-  return <ThemeProvider>{children}</ThemeProvider>;
-}
-
-const DocsWrapper = (props: DocsContainerProps) => {
-  const darkMode = useDarkMode();
-
-  return (
-    <DocsContainer {...props} theme={darkMode ? themes.dark : themes.light} />
-  );
-};
-
 const preview: Preview = {
   decorators: [
     (Story) => (
-      <ThemeWrapper>
+      <ThemeProvider>
         <Story />
-      </ThemeWrapper>
+      </ThemeProvider>
     ),
   ],
   parameters: {
@@ -63,7 +35,7 @@ const preview: Preview = {
     },
     docs: {
       page: DocumentationTemplate,
-      container: DocsWrapper,
+      container: DarkModeDocsContainer,
     },
     layout: "centered",
   },
