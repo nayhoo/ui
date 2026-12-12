@@ -1,4 +1,3 @@
-import { Box } from "@/components/box";
 import {
   radioGroup,
   radioGroupIndicator,
@@ -35,14 +34,12 @@ export type RadioGroupItemProps = RadioGroupPrimitive.RadioGroupItemProps;
 
 const RadioGroupItem = ({ className, ...props }: RadioGroupItemProps) => {
   return (
-    <Box align="center" display="flex" gap="2">
-      <RadioGroupPrimitive.Item
-        {...props}
-        className={mergeClasses(radioGroupItem, className)}
-      >
-        <RadioGroupPrimitive.Indicator className={radioGroupIndicator} />
-      </RadioGroupPrimitive.Item>
-    </Box>
+    <RadioGroupPrimitive.Item
+      {...props}
+      className={mergeClasses(radioGroupItem, className)}
+    >
+      <RadioGroupPrimitive.Indicator className={radioGroupIndicator} />
+    </RadioGroupPrimitive.Item>
   );
 };
 
