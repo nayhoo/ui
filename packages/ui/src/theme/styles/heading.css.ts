@@ -4,7 +4,6 @@ import { HomemadeRecipeVariants } from "homemade-recipes";
 
 export const heading = homemadeRecipe({
   base: {
-    fontVariantNumeric: "tabular-nums",
     fontFamily: theme.fontFamily.text,
     color: theme.color.text.default,
     selectors: {

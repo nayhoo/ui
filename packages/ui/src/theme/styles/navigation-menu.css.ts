@@ -36,7 +36,6 @@ export const navigationMenuLink = style({
   display: "inline-flex",
   flexShrink: 0,
   fontFamily: theme.fontFamily.text,
-  fontVariantNumeric: "tabular-nums",
   fontWeight: theme.fontWeight.medium,
   justifyContent: "center",
   textDecoration: "none",

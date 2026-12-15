@@ -35,7 +35,6 @@ export const menuItem = style({
   display: "flex",
   flexShrink: 0,
   fontFamily: theme.fontFamily.text,
-  fontVariantNumeric: "tabular-nums",
   position: "relative",
   userSelect: "none",
   WebkitTapHighlightColor: "rgba(0,0,0,0)",
@@ -83,7 +82,6 @@ export const menuLabel = style({
   color: theme.color.text.subtle,
   display: "flex",
   fontFamily: theme.fontFamily.text,
-  fontVariantNumeric: "tabular-nums",
   paddingLeft: "25px",
 
   selectors: {

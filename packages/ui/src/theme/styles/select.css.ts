@@ -13,7 +13,6 @@ export const selectTrigger = homemadeRecipe({
     display: "inline-flex",
     flexShrink: 0,
     fontFamily: theme.fontFamily.text,
-    fontVariantNumeric: "tabular-nums",
     justifyContent: "center",
     position: "relative",
     transitionProperty: "background-color, color, border-color",

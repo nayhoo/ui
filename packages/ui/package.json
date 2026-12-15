@@ -16,7 +16,7 @@
     "compile": "tsup",
     "compile:watch": "tsup --watch",
     "prepublishOnly": "pnpm run build",
-    "storybook": "storybook dev -p 6006",
+    "storybook": "storybook dev -p 6006 --open",
     "build-storybook": "storybook build"
   },
   "peerDependencies": {

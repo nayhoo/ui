@@ -11,7 +11,6 @@ export const button = homemadeRecipe({
     display: "inline-flex",
     flexShrink: 0,
     fontFamily: theme.fontFamily.text,
-    fontVariantNumeric: "tabular-nums",
     fontWeight: theme.fontWeight.medium,
     justifyContent: "center",
     position: "relative",
