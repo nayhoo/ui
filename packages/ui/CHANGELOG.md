@@ -1,5 +1,11 @@
 # @nayhoo/ui
 
+## 0.34.0
+
+### Minor Changes
+
+- 7cbf15b: Added left and right slots to the TextField component
+
 ## 0.33.0
 
 ### Minor Changes
