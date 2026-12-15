@@ -16,12 +16,6 @@ export const textField = homemadeRecipe({
         opacity: 0.4,
         cursor: "not-allowed",
       },
-      "&[data-invalid]": {
-        borderColor: theme.color.border.negative,
-      },
-      "&[data-placeholder]": {
-        color: theme.color.text.subtle,
-      },
     },
   },
 
@@ -50,6 +44,10 @@ globalStyle(`${textField.classNames.base}:has(input:focus-visible)`, {
   outlineOffset: "2px",
 });
 
+globalStyle(`${textField.classNames.base}:has(input[data-invalid])`, {
+  borderColor: theme.color.border.negative,
+});
+
 export type TextFieldVariants = NonNullable<
   HomemadeRecipeVariants<typeof textField>
 >;
@@ -61,6 +59,12 @@ export const input = homemadeRecipe({
     border: "none",
     color: theme.color.text.default,
     fontFamily: theme.fontFamily.text,
+
+    selectors: {
+      [`${textField.classNames.base}[data-disabled] &`]: {
+        pointerEvents: "none",
+      },
+    },
   },
 
   variants: {
