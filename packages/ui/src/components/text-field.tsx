@@ -1,16 +1,22 @@
-import { textField, TextFieldVariants } from "@/theme/styles/text-field.css";
+import {
+  input,
+  InputVariants,
+  slotLeft,
+  slotRight,
+  textField,
+  TextFieldVariants,
+} from "@/theme/styles/text-field.css";
 import { ComponentProps } from "@/types/component-props";
 import { extractVariantsFromProps } from "@/utils/extract-variants";
 import { mergeClasses } from "@/utils/merge-classes";
-import { Slot } from "@radix-ui/react-slot";
+import { Box } from "./box";
 
-const defaultElement = "input";
-
-export type TextFieldProps = Omit<
-  ComponentProps<typeof defaultElement>,
-  "size"
-> &
-  TextFieldVariants;
+export type TextFieldProps = Omit<ComponentProps<"input">, "size"> &
+  TextFieldVariants &
+  InputVariants & {
+    leftSlot?: React.ReactNode;
+    rightSlot?: React.ReactNode;
+  };
 
 /**
  * Captures user input
@@ -23,19 +29,33 @@ export type TextFieldProps = Omit<
  */
 export const TextField = ({
   asChild,
-  children,
   className,
+  disabled,
+  leftSlot,
+  rightSlot,
+  size,
+  fullWidth,
   ...props
 }: TextFieldProps) => {
   const [variants, rest] = extractVariantsFromProps(
     props,
     ...textField.variants(),
   );
-  const Comp = asChild ? Slot : defaultElement;
 
   return (
-    <Comp {...rest} className={mergeClasses(textField(variants), className)}>
-      {children}
-    </Comp>
+    <Box
+      className={mergeClasses(textField(variants), className)}
+      data-disabled={disabled}
+    >
+      {leftSlot && <Box className={slotLeft({ size })}>{leftSlot}</Box>}
+
+      <input
+        className={input({ size, fullWidth })}
+        disabled={disabled}
+        {...rest}
+      />
+
+      {rightSlot && <Box className={slotRight({ size })}>{rightSlot}</Box>}
+    </Box>
   );
 };
