@@ -65,8 +65,8 @@ export const radioGroupIndicator = style({
       content: '""',
     },
     [`${radioGroup}[data-size='1'] &::after`]: {
-      width: theme.space[3],
-      height: theme.space[3],
+      width: theme.space[2],
+      height: theme.space[2],
     },
     [`${radioGroup}[data-size='2'] &::after`]: {
       width: theme.space[4],
