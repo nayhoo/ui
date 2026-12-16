@@ -13,9 +13,6 @@ export const link = homemadeRecipe({
       "&:hover": {
         cursor: "pointer",
       },
-      "&:visited": {
-        color: theme.color.text.visited,
-      },
       "&:focus-visible": {
         outlineColor: theme.color.border.focused,
         outlineStyle: theme.border.style.focused,

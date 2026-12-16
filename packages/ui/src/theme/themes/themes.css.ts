@@ -148,7 +148,6 @@ createGlobalTheme(":root", theme, {
       default: palette.black,
       subtle: palette.neutral700,
       disabled: palette.black40a,
-      visited: "#6b21a8", // purple800
       onSolid: palette.white,
       inverse: palette.white,
       brand: {
@@ -321,7 +320,6 @@ createGlobalTheme(
         default: palette.white,
         subtle: palette.neutral300,
         disabled: palette.white40a,
-        visited: "#e9d5ff", // purple200
         onSolid: palette.white,
         inverse: palette.black,
         brand: {

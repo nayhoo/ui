@@ -71,7 +71,6 @@ export const theme = createThemeContract({
       default: null,
       subtle: null,
       disabled: null,
-      visited: null,
       /** used on top of "solid" variant elements */
       onSolid: null,
       inverse: null,
