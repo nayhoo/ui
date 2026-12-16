@@ -1,5 +1,12 @@
 # react-vite
 
+## 0.0.9
+
+### Patch Changes
+
+- Updated dependencies [cd419ee]
+  - @nayhoo/ui@0.34.1
+
 ## 0.0.8
 
 ### Patch Changes

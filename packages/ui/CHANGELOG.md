@@ -1,5 +1,11 @@
 # @nayhoo/ui
 
+## 0.34.1
+
+### Patch Changes
+
+- cd419ee: Removed visited colour style on links
+
 ## 0.34.0
 
 ### Minor Changes
