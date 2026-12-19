@@ -34,7 +34,7 @@ const preview: Preview = {
     docs: { container: DarkModeDocsContainer },
     layout: "centered",
   },
-  tags: ["autodocs"],
+  // tags: ["autodocs"],
 };
 
 export default preview;

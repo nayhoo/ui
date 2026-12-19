@@ -7,5 +7,18 @@ export const card = style({
   borderStyle: theme.border.style.default,
   borderColor: theme.color.border.default,
   borderRadius: theme.radii[2],
+  display: "block",
   padding: theme.space[4],
+
+  selectors: {
+    "&[href]": {
+      textDecoration: "none",
+      transition: "border-color 100ms",
+      willChange: "border-color",
+    },
+    "&[href]:hover": {
+      borderColor: theme.color.border.brand,
+      cursor: "pointer",
+    },
+  },
 });

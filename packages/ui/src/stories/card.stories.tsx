@@ -21,3 +21,15 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Sandbox: Story = {};
+
+/** Use `asChild` with a nested `<a>` element */
+export const LinkCard = () => {
+  return (
+    <Card asChild>
+      <a href="/">
+        <Heading as="h6">Ninten</Heading>
+        <Text>He lives together with his mother, his sisters and his dog.</Text>
+      </a>
+    </Card>
+  );
+};

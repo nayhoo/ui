@@ -37,9 +37,6 @@ const componentMap = new Map<string, React.ReactNode>([
     <Accordion key="accordion" collapsible>
       <Accordion.Item value="item-1">
         <Accordion.Trigger>What is an accordion?</Accordion.Trigger>
-        <Accordion.Content>
-          An accordion is a vertically stacked set of ...
-        </Accordion.Content>
       </Accordion.Item>
     </Accordion>,
   ],
@@ -98,25 +95,6 @@ const componentMap = new Map<string, React.ReactNode>([
       <Dialog.Trigger asChild>
         <Button>Open dialog</Button>
       </Dialog.Trigger>
-      <Dialog.Content size="1">
-        <Dialog.Header>
-          <Dialog.Title>Title</Dialog.Title>
-        </Dialog.Header>
-
-        <Dialog.Body>
-          <Dialog.Description>Description</Dialog.Description>
-        </Dialog.Body>
-
-        <Dialog.Footer>
-          <Dialog.Close asChild>
-            <Button>Cancel</Button>
-          </Dialog.Close>
-
-          <Button sentiment="brand" variant="solid">
-            Submit
-          </Button>
-        </Dialog.Footer>
-      </Dialog.Content>
     </Dialog>,
   ],
   [
@@ -125,41 +103,17 @@ const componentMap = new Map<string, React.ReactNode>([
       <DropdownMenu.Trigger asChild>
         <Button variant="ghost">File</Button>
       </DropdownMenu.Trigger>
-
-      <DropdownMenu.Content>
-        <DropdownMenu.Item>
-          New Tab <div>⌘+T</div>
-        </DropdownMenu.Item>
-        <DropdownMenu.Item>
-          New Window <div>⌘+N</div>
-        </DropdownMenu.Item>
-        <DropdownMenu.Item disabled>
-          New Private Window <div>⇧+⌘+N</div>
-        </DropdownMenu.Item>
-
-        <DropdownMenu.Separator />
-
-        <DropdownMenu.Item>
-          Save <div>⌘+S</div>
-        </DropdownMenu.Item>
-        <DropdownMenu.Item>
-          Save as <div>⇧+⌘+S</div>
-        </DropdownMenu.Item>
-      </DropdownMenu.Content>
     </DropdownMenu>,
   ],
   [
     "form",
     <Form key="form">
-      <Form.Field name="password">
+      <Form.Field name="username">
         <Box align="baseline" display="flex" justify="between" gap="2">
-          <Form.Label>Password</Form.Label>
-          <Form.Message match="valueMissing">
-            This field is required
-          </Form.Message>
+          <Form.Label>Username</Form.Label>
         </Box>
         <Form.Control asChild>
-          <TextField required type="password" />
+          <TextField />
         </Form.Control>
       </Form.Field>
     </Form>,
@@ -210,13 +164,6 @@ const componentMap = new Map<string, React.ReactNode>([
       <Popover.Trigger asChild>
         <Button>Open popover</Button>
       </Popover.Trigger>
-
-      <Popover.Content>
-        <Box direction="column" display="flex" gap="2">
-          <Text color="subtle">Your Name, Please</Text>
-          <TextField placeholder="Ninten" />
-        </Box>
-      </Popover.Content>
     </Popover>,
   ],
   [
@@ -242,29 +189,6 @@ const componentMap = new Map<string, React.ReactNode>([
       <Select.Trigger>
         <Select.Value placeholder="Select an item" />
       </Select.Trigger>
-      <Select.Content>
-        <Select.Group>
-          <Select.Label>Fruits</Select.Label>
-          <Select.Item value="apple">Apple</Select.Item>
-          <Select.Item value="banana">Banana</Select.Item>
-          <Select.Item value="blueberry">Blueberry</Select.Item>
-          <Select.Item value="grapes">Grapes</Select.Item>
-          <Select.Item value="pineapple">Pineapple</Select.Item>
-        </Select.Group>
-
-        <Select.Separator />
-
-        <Select.Group>
-          <Select.Label>Vegetables</Select.Label>
-          <Select.Item value="aubergine">Aubergine</Select.Item>
-          <Select.Item value="broccoli">Broccoli</Select.Item>
-          <Select.Item value="carrot" disabled>
-            Carrot
-          </Select.Item>
-          <Select.Item value="courgette">Courgette</Select.Item>
-          <Select.Item value="leek">Leek</Select.Item>
-        </Select.Group>
-      </Select.Content>
     </Select>,
   ],
   ["separator", <Separator key="separator" />],
@@ -310,9 +234,9 @@ export const CatalogTemplate = () => {
   );
 
   return (
-    <Container>
+    <Box>
       <TextField
-        placeholder="Search by component name..."
+        placeholder="Search"
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         fullWidth
@@ -333,6 +257,31 @@ export const CatalogTemplate = () => {
             ></path>
           </svg>
         }
+        rightSlot={
+          !!query.length && (
+            <IconButton
+              onClick={() => setQuery("")}
+              size="1"
+              variant="ghost"
+              aria-label="Clear search text"
+            >
+              <svg
+                width="15"
+                height="15"
+                viewBox="0 0 15 15"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.7816 4.03157C12.0062 3.80702 12.0062 3.44295 11.7816 3.2184C11.5571 2.99385 11.193 2.99385 10.9685 3.2184L7.50005 6.68682L4.03164 3.2184C3.80708 2.99385 3.44301 2.99385 3.21846 3.2184C2.99391 3.44295 2.99391 3.80702 3.21846 4.03157L6.68688 7.49999L3.21846 10.9684C2.99391 11.193 2.99391 11.557 3.21846 11.7816C3.44301 12.0061 3.80708 12.0061 4.03164 11.7816L7.50005 8.31316L10.9685 11.7816C11.193 12.0061 11.5571 12.0061 11.7816 11.7816C12.0062 11.557 12.0062 11.193 11.7816 10.9684L8.31322 7.49999L11.7816 4.03157Z"
+                  fill="currentColor"
+                  fillRule="evenodd"
+                  clipRule="evenodd"
+                ></path>
+              </svg>
+            </IconButton>
+          )
+        }
       />
 
       <Box
@@ -350,7 +299,7 @@ export const CatalogTemplate = () => {
       {componentsToDisplay.length === 0 && (
         <Text>No components found for {query}</Text>
       )}
-    </Container>
+    </Box>
   );
 };
 
@@ -365,24 +314,28 @@ const CatalogCard = ({ componentName }: { componentName: string }) => {
   return (
     <Box direction="column" display="flex" gap="2" style={{ flex: 1 }}>
       <Card
+        asChild
         style={{
           display: "flex",
           height: 174,
           overflow: "auto",
         }}
       >
-        <Box align="center" display="flex" justify="center" style={{ flex: 1 }}>
-          {componentMap.get(componentName)}
-        </Box>
-      </Card>
-
-      <Box>
         <Link
           href={`${window.location.origin}?path=/docs/components-${componentName.replaceAll("-", "")}`}
         >
-          {formatName(componentName)}
+          <Box
+            align="center"
+            display="flex"
+            justify="center"
+            style={{ flex: 1, pointerEvents: "none" }}
+          >
+            {componentMap.get(componentName)}
+          </Box>
         </Link>
-      </Box>
+      </Card>
+
+      <Text weight="medium">{formatName(componentName)}</Text>
     </Box>
   );
 };
