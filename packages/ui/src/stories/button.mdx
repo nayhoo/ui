@@ -1,0 +1,34 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as ButtonStories from "./button.stories";
+
+<Meta of={ButtonStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Button } from "@nayhoo/ui/button";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use a button to trigger an action in the current interface.
+- Use a clear label that describes the action.
+- Show disabled or loading states when the action cannot currently be repeated.
+
+### Don't
+- Use a button for navigation when a link is the appropriate control.
+- Use an icon or ambiguous label without an accessible name.
+- Indicate state using color alone.

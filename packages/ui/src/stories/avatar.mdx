@@ -1,0 +1,33 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as AvatarStories from "./avatar.stories";
+
+<Meta of={AvatarStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Avatar } from "@nayhoo/ui/avatar";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use an avatar to represent a person or account.
+- Provide an appropriate fallback when the image is unavailable.
+- Give meaningful alternative text when the image conveys identity.
+
+### Don't
+- Rely on an image alone when a fallback or name is needed to identify the person.
+- Use an avatar as a substitute for a generic decorative icon.

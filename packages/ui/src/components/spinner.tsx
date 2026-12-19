@@ -6,11 +6,6 @@ export type SpinnerProps = React.ComponentProps<"div"> & SpinnerVariants;
 
 /**
  * Animated loading indicator
- *
- * ```tsx
- * import { Spinner } from "@nayhoo/ui/spinner"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-spinner
  */
 export const Spinner = ({ children, className, ...props }: SpinnerProps) => {

@@ -1,0 +1,43 @@
+import {
+  ArgTypes,
+  Description,
+  Meta,
+  Primary,
+  Stories,
+  Title,
+} from "@storybook/addon-docs/blocks";
+import * as AccordionStories from "./accordion.stories";
+
+<Meta of={AccordionStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Accordion } from "@nayhoo/ui/accordion";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+
+- Use an accordion to organize related sections when users do not need to see every section at once.
+- Keep each trigger concise and make its expanded state clear.
+- Preserve keyboard navigation and the trigger-to-content relationship.
+
+### Don't
+
+- Hide information users need to compare or act on immediately.
+- Use vague or repetitive trigger labels.
+- Place unrelated content in the same accordion group.

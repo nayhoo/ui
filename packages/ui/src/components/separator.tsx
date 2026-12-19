@@ -6,11 +6,6 @@ export type SeparatorProps = SeparatorPrimitive.SeparatorProps;
 
 /**
  * Visually or semantically separates content
- *
- * ```tsx
- * import { Separator } from "@nayhoo/ui/separator"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-separator
  */
 export const Separator = ({

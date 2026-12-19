@@ -8,11 +8,6 @@ export type IconButtonProps = React.ComponentProps<"button"> &
 
 /**
  * UI component for user interaction that communicate an action primarily through a visual symbol rather than words
- *
- * ```tsx
- * import { IconButton } from "@nayhoo/ui/icon-button"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-iconbutton
  */
 export const IconButton = ({

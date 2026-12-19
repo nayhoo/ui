@@ -19,11 +19,6 @@ type DialogProps = DialogPrimitive.DialogProps;
 
 /**
  * Modal dialog window displayed above the page
- *
- * ```tsx
- * import { Dialog } from "@nayhoo/ui/dialog"
- * ```
- *
  * @example
  *  <Dialog>
  *    <Dialog.Trigger asChild>

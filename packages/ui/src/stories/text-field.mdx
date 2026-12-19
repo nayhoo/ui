@@ -1,0 +1,33 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as TextFieldStories from "./text-field.stories";
+
+<Meta of={TextFieldStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { TextField } from "@nayhoo/ui/text-field";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use a text field for concise, single-line user input.
+- Provide a persistent label and explain validation errors clearly.
+- Use the appropriate input type for the expected value.
+
+### Don't
+- Rely on placeholder text as the only label.
+- Use a single-line field for content that needs a multiline response.

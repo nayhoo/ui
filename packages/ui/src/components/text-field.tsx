@@ -20,11 +20,6 @@ export type TextFieldProps = Omit<ComponentProps<"input">, "size"> &
 
 /**
  * Captures user input
- *
- * ```tsx
- * import { TextField } from "@nayhoo/ui/text-field"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-textfield
  */
 export const TextField = ({

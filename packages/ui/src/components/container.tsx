@@ -13,11 +13,6 @@ export type ContainerProps = ComponentProps<
 
 /**
  * Page margin layout component
- *
- * ```tsx
- * import { Container } from "@nayhoo/ui/container"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-container
  */
 export const Container = ({

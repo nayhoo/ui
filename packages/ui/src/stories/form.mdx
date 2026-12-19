@@ -1,0 +1,33 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as FormStories from "./form.stories";
+
+<Meta of={FormStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Form } from "@nayhoo/ui/form";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Group related inputs and provide a clear label for every field.
+- Make validation feedback specific and associate it with the relevant field.
+- Preserve a clear submission and error-recovery flow.
+
+### Don't
+- Rely on placeholder text as the only field label.
+- Show an error without explaining what needs to be corrected.

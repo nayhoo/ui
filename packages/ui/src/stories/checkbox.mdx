@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as CheckboxStories from "./checkbox.stories";
+
+<Meta of={CheckboxStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Checkbox } from "@nayhoo/ui/checkbox";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use a checkbox for an independently selectable option or acknowledgement.
+- Associate the checkbox with a clear label and communicate validation errors.
+
+### Don't
+- Use checkboxes when the user must choose exactly one option; use a radio group instead.
+- Make the label or error state unclear or inaccessible.

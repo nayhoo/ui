@@ -9,11 +9,6 @@ export type CardProps = ComponentProps<typeof defaultElement>;
 
 /**
  * Container that groups related content and actions
- *
- * ```tsx
- * import { Card } from "@nayhoo/ui/card"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-card
  */
 export const Card = ({ asChild, children, className, ...props }: CardProps) => {

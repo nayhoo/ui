@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as PopoverStories from "./popover.stories";
+
+<Meta of={PopoverStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Popover } from "@nayhoo/ui/popover";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use a popover for contextual content connected to a specific trigger.
+- Keep the content focused and ensure it can be reached and dismissed by keyboard.
+
+### Don't
+- Put essential information only in a popover that users may not discover.
+- Use a popover for a long or interruptive task that needs a dialog.

@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as ContainerStories from "./container.stories";
+
+<Meta of={ContainerStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Container } from "@nayhoo/ui/container";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use Container to keep page content aligned and readable across viewport sizes.
+- Apply a consistent container width for sections that belong to the same page layout.
+
+### Don't
+- Nest containers without a layout reason.
+- Use a width constraint that causes content to overflow on small screens.

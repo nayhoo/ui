@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as HeadingStories from "./heading.stories";
+
+<Meta of={HeadingStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Heading } from "@nayhoo/ui/heading";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use heading levels to reflect the structure and hierarchy of the page.
+- Choose visual size and weight to support the content hierarchy.
+
+### Don't
+- Skip heading levels just to obtain a particular visual size.
+- Use a heading for text that is not actually a section heading.

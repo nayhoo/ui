@@ -17,10 +17,6 @@ export type AccordionProps = Omit<
 
 /**
  * A vertically stacked set of interactive headings that each reveal an associated section of content
- *
- * ```tsx
- * import { Accordion } from "@nayhoo/ui/accordion"
- * ```
  * 
  * @example
  * <Accordion>

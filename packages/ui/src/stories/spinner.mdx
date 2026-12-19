@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as SpinnerStories from "./spinner.stories";
+
+<Meta of={SpinnerStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Spinner } from "@nayhoo/ui/spinner";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use a spinner to indicate an ongoing operation when progress cannot be measured.
+- Provide enough surrounding context for users to understand what is loading.
+
+### Don't
+- Use a spinner for work that finishes instantly or for progress that can be shown accurately.
+- Make users guess which content or action is waiting.

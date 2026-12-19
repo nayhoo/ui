@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as SwitchStories from "./switch.stories";
+
+<Meta of={SwitchStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Switch } from "@nayhoo/ui/switch";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use a switch for a setting that can be turned on or off.
+- Label the setting so the effect of changing it is clear.
+
+### Don't
+- Use a switch for a choice that requires confirmation or a separate submission step.
+- Use it to select among more than two options.

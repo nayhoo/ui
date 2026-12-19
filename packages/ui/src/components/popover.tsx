@@ -8,11 +8,6 @@ export type PopoverProps = PopoverPrimitive.PopoverProps;
 
 /**
  * Displays rich content in a portal triggered by a button
- *
- * ```tsx
- * import { Popover } from "@nayhoo/ui/popover"
- * ```
- *
  * @example
  * <Popover>
     <Popover.Trigger asChild>

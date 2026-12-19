@@ -10,11 +10,6 @@ export type BoxProps = ComponentProps<typeof defaultElement, BoxVariants>;
 
 /**
  * Foundation layout component
- *
- * ```tsx
- * import { Box } from "@nayhoo/ui/box"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-box
  */
 export const Box = ({ asChild, children, className, ...props }: BoxProps) => {

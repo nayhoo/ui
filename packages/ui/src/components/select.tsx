@@ -19,11 +19,6 @@ export type SelectProps = SelectPrimitive.SelectProps;
 
 /**
  * Displays a list of options for the user to pick from, triggered by a button
- *
- * ```tsx
- * import { Select } from "@nayhoo/ui/select"
- * ```
- *
  * @example
  * <Select>
     <Select.Trigger>

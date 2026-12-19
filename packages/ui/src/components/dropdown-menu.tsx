@@ -15,11 +15,6 @@ export type DropdownMenuProps = DropdownMenuPrimitive.DropdownMenuProps;
 
 /**
  * Menu representing a set of actions, triggered by a button
- *
- * ```tsx
- * import { DropdownMenu } from "@nayhoo/ui/dropdown-menu"
- * ```
- * 
  * @example
   <DropdownMenu>
     <DropdownMenu.Trigger asChild>

@@ -15,11 +15,6 @@ export type NavigationMenuProps =
 
 /**
  * A collection of links for navigating websites
- *
- * ```tsx
- * import { NavigationMenu } from "@nayhoo/ui/navigation-menu"
- * ```
- * 
  * @example
   <NavigationMenu.List>
     <NavigationMenu.Link active href="/">Home</NavigationMenu.Link>

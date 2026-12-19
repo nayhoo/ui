@@ -1,0 +1,33 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as IconButtonStories from "./icon-button.stories";
+
+<Meta of={IconButtonStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { IconButton } from "@nayhoo/ui/icon-button";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Give every icon button an accessible name that describes its action.
+- Use a familiar icon when it makes the action easier to recognize.
+- Show disabled or loading states when appropriate.
+
+### Don't
+- Rely on the icon's appearance alone to provide an accessible label.
+- Use icon-only controls for actions that are unfamiliar or ambiguous.

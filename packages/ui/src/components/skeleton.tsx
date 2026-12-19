@@ -10,11 +10,6 @@ export type SkeletonProps = React.ComponentProps<"div"> & {
 
 /**
  * Replaces content with same shape placeholder that indicates a loading state
- *
- * ```tsx
- * import { Skeleton } from "@nayhoo/ui/skeleton"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-skeleton
  */
 export const Skeleton = ({

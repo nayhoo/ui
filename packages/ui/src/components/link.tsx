@@ -50,11 +50,6 @@ const getStyleAs = (props: LinkProps) => {
 
 /**
  * Semantic anchor element for navigation
- *
- * ```tsx
- * import { Link } from "@nayhoo/ui/link"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-link
  */
 export const Link = ({ children, className, ...props }: LinkProps) => {

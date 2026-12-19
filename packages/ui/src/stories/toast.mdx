@@ -1,0 +1,26 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as ToastStories from "./toast.stories";
+
+<Meta of={ToastStories} />
+
+<Title />
+
+<Description />
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use a toast for a brief, non-blocking update about the result of an action.
+- Keep the message concise and specific.
+
+### Don't
+- Put essential instructions or a required decision only in a transient toast.
+- Use repeated notifications for information that belongs in the page itself.

@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as AspectRatioStories from "./aspect-ratio.stories";
+
+<Meta of={AspectRatioStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { AspectRatio } from "@nayhoo/ui/aspect-ratio";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Choose a ratio that suits the image or video content and the surrounding layout.
+- Use a consistent ratio for items that need to align in a collection.
+
+### Don't
+- Stretch media to fill a frame with a mismatched ratio.
+- Use a fixed ratio when the content must retain its natural dimensions.

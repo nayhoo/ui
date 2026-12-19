@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as RadioGroupStories from "./radio-group.stories";
+
+<Meta of={RadioGroupStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { RadioGroup } from "@nayhoo/ui/radio-group";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use a radio group when a user must select one option from a visible set.
+- Give the group and each option clear, associated labels.
+
+### Don't
+- Use radio buttons for independent choices; use checkboxes instead.
+- Hide the available choices when seeing them together helps the user decide.

@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as NavigationMenuStories from "./navigation-menu.stories";
+
+<Meta of={NavigationMenuStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { NavigationMenu } from "@nayhoo/ui/navigation-menu";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use the navigation menu to present related destinations in a clear hierarchy.
+- Keep labels concise and make the current or active destination apparent.
+
+### Don't
+- Use navigation items for actions that should be buttons.
+- Overload the menu with destinations that do not belong together.

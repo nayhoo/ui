@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as SkeletonStories from "./skeleton.stories";
+
+<Meta of={SkeletonStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Skeleton } from "@nayhoo/ui/skeleton";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use skeletons while content is loading when its final layout is known.
+- Keep the placeholder close to the size and shape of the content it represents.
+
+### Don't
+- Leave a skeleton in place after loading has completed.
+- Use a skeleton to suggest content that will not appear.
