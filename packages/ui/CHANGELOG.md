@@ -1,5 +1,11 @@
 # @nayhoo/ui
 
+## 0.35.0
+
+### Minor Changes
+
+- 6e38ac3: Added styles for linkable Card elements
+
 ## 0.34.1
 
 ### Patch Changes
