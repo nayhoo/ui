@@ -10,14 +10,14 @@ export type PopoverProps = PopoverPrimitive.PopoverProps;
  * Displays rich content in a portal triggered by a button
  * @example
  * <Popover>
-    <Popover.Trigger asChild>
-      <Button>Open popover</Button>
-    </Popover.Trigger>
-
-    <Popover.Content>
-      <Text>Popover content</Text>
-    </Popover.Content>
-  </Popover>
+ *   <Popover.Trigger asChild>
+ *     <Button>Open popover</Button>
+ *   </Popover.Trigger>
+ *
+ *   <Popover.Content>
+ *     <Text>Popover content</Text>
+ *   </Popover.Content>
+ * </Popover>
  *
  * @see https://ui.nayhoo.com/?path=/docs/components-popover
  */

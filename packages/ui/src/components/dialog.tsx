@@ -20,31 +20,31 @@ type DialogProps = DialogPrimitive.DialogProps;
 /**
  * Modal dialog window displayed above the page
  * @example
- *  <Dialog>
- *    <Dialog.Trigger asChild>
- *      <Button>Open dialog</Button>
- *    </Dialog.Trigger>
+ * <Dialog>
+ *   <Dialog.Trigger asChild>
+ *     <Button>Open dialog</Button>
+ *   </Dialog.Trigger>
  *
- *    <Dialog.Content>
- *      <Dialog.Header>
- *        <Dialog.Title>Title</Dialog.Title>
- *      </Dialog.Header>
+ *   <Dialog.Content>
+ *     <Dialog.Header>
+ *       <Dialog.Title>Title</Dialog.Title>
+ *     </Dialog.Header>
  *
- *      <Dialog.Body>
- *        <Dialog.Description>Description</Dialog.Description>
- *      </Dialog.Body>
+ *     <Dialog.Body>
+ *       <Dialog.Description>Description</Dialog.Description>
+ *     </Dialog.Body>
  *
- *      <Dialog.Footer>
- *        <Dialog.Close asChild>
- *          <Button>Cancel</Button>
- *        </Dialog.Close>
+ *     <Dialog.Footer>
+ *       <Dialog.Close asChild>
+ *         <Button>Cancel</Button>
+ *       </Dialog.Close>
  *
- *        <Button sentiment="brand" variant="solid">
- *          Submit
- *        </Button>
- *      </Dialog.Footer>
- *    </Dialog.Content>
- *  </Dialog>
+ *       <Button sentiment="brand" variant="solid">
+ *         Submit
+ *       </Button>
+ *     </Dialog.Footer>
+ *   </Dialog.Content>
+ * </Dialog>
  *
  * @see https://ui.nayhoo.com/?path=/docs/components-dialog
  */

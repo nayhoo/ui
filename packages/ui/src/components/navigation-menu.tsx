@@ -16,11 +16,11 @@ export type NavigationMenuProps =
 /**
  * A collection of links for navigating websites
  * @example
-  <NavigationMenu.List>
-    <NavigationMenu.Link active href="/">Home</NavigationMenu.Link>
-    <NavigationMenu.Link href="/projects">Projects</NavigationMenu.Link>
-    <NavigationMenu.Link href="/art">Art</NavigationMenu.Link>
-  </NavigationMenu.List>
+ * <NavigationMenu.List>
+ *   <NavigationMenu.Link active href="/">Home</NavigationMenu.Link>
+ *   <NavigationMenu.Link href="/projects">Projects</NavigationMenu.Link>
+ *   <NavigationMenu.Link href="/art">Art</NavigationMenu.Link>
+ * </NavigationMenu.List>
  *
  * @see https://ui.nayhoo.com/?path=/docs/components-navigationmenu
  */

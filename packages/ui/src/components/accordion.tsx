@@ -17,19 +17,18 @@ export type AccordionProps = Omit<
 
 /**
  * A vertically stacked set of interactive headings that each reveal an associated section of content
- * 
  * @example
  * <Accordion>
-    <Accordion.Item value="item-1">
-      <Accordion.Trigger>What is an accordion?</Accordion.Trigger>
-      <Accordion.Content>
-        An accordion is a vertically stacked set of interactive headings that each
-        contain a title, content snippet, or thumbnail representing a section of
-        content. The headings function as controls that enable users to reveal or
-        hide their associated sections of content.
-      </Accordion.Content>
-    </Accordion.Item>
-  </Accordion>;
+ *   <Accordion.Item value="item-1">
+ *     <Accordion.Trigger>What is an accordion?</Accordion.Trigger>
+ *     <Accordion.Content>
+ *       An accordion is a vertically stacked set of interactive headings that each
+ *       contain a title, content snippet, or thumbnail representing a section of
+ *       content. The headings function as controls that enable users to reveal or
+ *       hide their associated sections of content.
+ *     </Accordion.Content>
+ *   </Accordion.Item>
+ * </Accordion>
  *
  * @see https://ui.nayhoo.com/?path=/docs/components-accordion
  */
