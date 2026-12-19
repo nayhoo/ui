@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as DropdownMenuStories from "./dropdown-menu.stories";
+
+<Meta of={DropdownMenuStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { DropdownMenu } from "@nayhoo/ui/dropdown-menu";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use a dropdown menu to reveal a concise set of related commands.
+- Make the trigger understandable and ensure menu items are keyboard accessible.
+
+### Don't
+- Use a menu as a replacement for a form or a list of persistent navigation links.
+- Put unrelated or excessively long sets of actions in one menu.

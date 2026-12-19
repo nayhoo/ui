@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as SelectStories from "./select.stories";
+
+<Meta of={SelectStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Select } from "@nayhoo/ui/select";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use a select when users choose one value from a predefined set.
+- Provide a clear label and meaningful option text.
+
+### Don't
+- Use a select for free-form input or when the choice set is short and should remain visible.
+- Use ambiguous options that make the selected value hard to understand.

@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as CardStories from "./card.stories";
+
+<Meta of={CardStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Card } from "@nayhoo/ui/card";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Group content that belongs together and give the group a clear heading where appropriate.
+- Keep the card's content and any action focused on the same subject.
+
+### Don't
+- Nest interactive controls inside another interactive control.
+- Use a card solely for decoration when it does not help group or distinguish content.

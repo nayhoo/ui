@@ -15,38 +15,33 @@ export type DropdownMenuProps = DropdownMenuPrimitive.DropdownMenuProps;
 
 /**
  * Menu representing a set of actions, triggered by a button
- *
- * ```tsx
- * import { DropdownMenu } from "@nayhoo/ui/dropdown-menu"
- * ```
- * 
  * @example
-  <DropdownMenu>
-    <DropdownMenu.Trigger asChild>
-      <Button variant="ghost">File</Button>
-    </DropdownMenu.Trigger>
-
-    <DropdownMenu.Content>
-      <DropdownMenu.Item>
-        New Tab <div>⌘+T</div>
-      </DropdownMenu.Item>
-      <DropdownMenu.Item>
-        New Window <div>⌘+N</div>
-      </DropdownMenu.Item>
-      <DropdownMenu.Item disabled>
-        New Private Window <div>⇧+⌘+N</div>
-      </DropdownMenu.Item>
-
-      <DropdownMenu.Separator />
-
-      <DropdownMenu.Item>
-        Save <div>⌘+S</div>
-      </DropdownMenu.Item>
-      <DropdownMenu.Item>
-        Save as <div>⇧+⌘+S</div>
-      </DropdownMenu.Item>
-    </DropdownMenu.Content>
-  </DropdownMenu>
+ * <DropdownMenu>
+ *   <DropdownMenu.Trigger asChild>
+ *     <Button variant="ghost">File</Button>
+ *   </DropdownMenu.Trigger>
+ *
+ *   <DropdownMenu.Content>
+ *     <DropdownMenu.Item>
+ *       New Tab <div>⌘+T</div>
+ *     </DropdownMenu.Item>
+ *     <DropdownMenu.Item>
+ *       New Window <div>⌘+N</div>
+ *     </DropdownMenu.Item>
+ *     <DropdownMenu.Item disabled>
+ *       New Private Window <div>⇧+⌘+N</div>
+ *     </DropdownMenu.Item>
+ *
+ *     <DropdownMenu.Separator />
+ *
+ *     <DropdownMenu.Item>
+ *       Save <div>⌘+S</div>
+ *     </DropdownMenu.Item>
+ *     <DropdownMenu.Item>
+ *       Save as <div>⇧+⌘+S</div>
+ *     </DropdownMenu.Item>
+ *   </DropdownMenu.Content>
+ * </DropdownMenu>
  *
  * @see https://ui.nayhoo.com/?path=/docs/components-dropdownmenu
  */

@@ -1,0 +1,41 @@
+import {
+  ArgTypes,
+  Description,
+  Meta,
+  Primary,
+  Stories,
+  Title,
+} from "@storybook/addon-docs/blocks";
+import * as ThemeStories from "./theme.stories";
+
+<Meta of={ThemeStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { ThemeProvider } from "@nayhoo/ui/providers/theme-provider";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+
+- Use the theme provider context to toggle between themes.
+- Give the user the option to toggle theme to their preference.
+
+### Don't
+
+- Nest theme providers.
+- Use Nayhoo components without a theme provider.

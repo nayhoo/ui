@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as TextStories from "./text.stories";
+
+<Meta of={TextStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Text } from "@nayhoo/ui/text";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use text styles to establish a clear reading hierarchy.
+- Choose a size, weight, and color with sufficient readability for its context.
+
+### Don't
+- Use visual styling alone to communicate meaning or importance.
+- Choose a text style that makes ordinary content look like an interactive control.

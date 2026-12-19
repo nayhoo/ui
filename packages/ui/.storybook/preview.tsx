@@ -2,8 +2,6 @@ import { DarkModeDocsContainer } from "@storybook-community/storybook-dark-mode/
 import type { Preview } from "@storybook/react-vite";
 import { ThemeProvider } from "../src/providers/theme-provider";
 import "../src/theme";
-// @ts-expect-error -- TODO
-import DocumentationTemplate from "./DocumentationTemplate.mdx";
 
 const preview: Preview = {
   decorators: [
@@ -33,10 +31,7 @@ const preview: Preview = {
       classTarget: "html",
       stylePreview: true,
     },
-    docs: {
-      page: DocumentationTemplate,
-      container: DarkModeDocsContainer,
-    },
+    docs: { container: DarkModeDocsContainer },
     layout: "centered",
   },
   tags: ["autodocs"],

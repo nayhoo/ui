@@ -8,11 +8,6 @@ export type FormProps = FormPrimitive.FormProps;
 
 /**
  * Collect information from your users using validation rules
- *
- * ```tsx
- * import { Form } from "@nayhoo/ui/form"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-form
  */
 const Form = (props: FormProps) => (

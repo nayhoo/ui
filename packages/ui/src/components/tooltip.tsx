@@ -15,11 +15,6 @@ export type TooltipProps = TooltipPrimitive.TooltipProps &
 
 /**
  * A popup that displays supplementary information related to an element when the element receives keyboard focus or the mouse hovers over it
- *
- * ```tsx
- * import { Tooltip } from "@nayhoo/ui/tooltip"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-tooltip
  */
 export function Tooltip({

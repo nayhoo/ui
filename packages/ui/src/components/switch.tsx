@@ -28,11 +28,6 @@ export type SwitchProps = SwitchPrimitive.SwitchProps & SwitchVariants;
 
 /**
  * Toggle switch alternative to the checkbox
- *
- * ```tsx
- * import { Switch } from "@nayhoo/ui/switch"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-switch
  */
 export const Switch = ({ className, ...props }: SwitchProps) => {

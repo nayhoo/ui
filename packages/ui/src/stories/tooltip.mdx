@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as TooltipStories from "./tooltip.stories";
+
+<Meta of={TooltipStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Tooltip } from "@nayhoo/ui/tooltip";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use a tooltip for brief supplementary information about a nearby control or label.
+- Ensure its content is available when the trigger receives keyboard focus as well as hover.
+
+### Don't
+- Put essential instructions or a control inside a tooltip.
+- Use a tooltip to repeat information already visible next to the trigger.

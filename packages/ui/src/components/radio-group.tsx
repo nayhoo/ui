@@ -13,11 +13,6 @@ export type RadioGroupProps = RadioGroupPrimitive.RadioGroupProps & {
 
 /**
  * A set of checkable buttons where no more than one of the buttons can be checked at a time
- *
- * ```tsx
- * import { RadioGroup } from "@nayhoo/ui/radio-group"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-radiogroup
  */
 const RadioGroup = ({ className, size = "1", ...props }: RadioGroupProps) => {

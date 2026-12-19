@@ -16,11 +16,6 @@ export type BadgeProps = ComponentProps<
 
 /**
  * Compact elements that represent an input, attribute, or action
- *
- * ```tsx
- * import { Badge } from "@nayhoo/ui/badge"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-badge
  */
 export const Badge = ({

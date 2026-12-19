@@ -1,0 +1,33 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as ImageStories from "./Image.stories";
+
+<Meta of={ImageStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Image } from "@nayhoo/ui/image";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Provide alternative text that conveys the image's purpose when it carries information.
+- Use empty alternative text for images that are purely decorative.
+- Choose image dimensions and presentation that suit the surrounding content.
+
+### Don't
+- Repeat nearby text in alternative text when it adds no information.
+- Use an image without considering how it behaves at different sizes.

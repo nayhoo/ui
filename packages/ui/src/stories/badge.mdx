@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as BadgeStories from "./badge.stories";
+
+<Meta of={BadgeStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Badge } from "@nayhoo/ui/badge";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use a badge for a short status, category, or count related to nearby content.
+- Pair color with clear text so the meaning is not color-dependent.
+
+### Don't
+- Put long descriptions or interactive controls in a badge.
+- Use a badge as the only way to communicate an important state.

@@ -1,0 +1,32 @@
+import { ArgTypes, Description, Meta, Primary, Stories, Title } from "@storybook/addon-docs/blocks";
+import * as BoxStories from "./box.stories";
+
+<Meta of={BoxStories} />
+
+<Title />
+
+<Description />
+
+## Import
+
+```tsx
+import { Box } from "@nayhoo/ui/box";
+```
+
+<Primary />
+
+<Stories includePrimary={false} />
+
+## Props
+
+<ArgTypes />
+
+## Do's and Don'ts
+
+### Do
+- Use Box for straightforward layout composition such as grid or flex arrangements.
+- Keep layout structure close to the content it organizes.
+
+### Don't
+- Add unnecessary wrapper layers that make the layout harder to understand.
+- Use a layout primitive to imply semantics that its content does not have.

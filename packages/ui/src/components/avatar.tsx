@@ -18,11 +18,6 @@ export type AvatarProps = AvatarPrimitive.AvatarProps &
 
 /**
  * An image element with a fallback for representing the user
- *
- * ```tsx
- * import { Avatar } from "@nayhoo/ui/avatar"
- * ```
- *
  * @see https://ui.nayhoo.com/?path=/docs/components-avatar
  */
 export const Avatar = ({
