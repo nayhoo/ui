@@ -1,5 +1,12 @@
 # nextjs-app
 
+## 0.1.10
+
+### Patch Changes
+
+- Updated dependencies [6e38ac3]
+  - @nayhoo/ui@0.35.0
+
 ## 0.1.9
 
 ### Patch Changes
