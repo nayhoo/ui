@@ -12,10 +12,16 @@ import { Switch } from "@/components/switch";
 import { Text } from "@/components/text";
 import { TextField } from "@/components/text-field";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect } from "storybook/test";
 
 const meta = {
   title: "Components/Skeleton",
   component: Skeleton,
+  play: async ({ canvasElement }) => {
+    await expect(
+      canvasElement.querySelector('[aria-busy="true"]'),
+    ).toBeInTheDocument();
+  },
 } satisfies Meta<typeof Skeleton>;
 
 export default meta;

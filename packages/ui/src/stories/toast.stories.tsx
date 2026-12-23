@@ -7,6 +7,7 @@ import {
   useToast,
 } from "@/providers/toast-provider";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, userEvent, within } from "storybook/test";
 
 const meta = {
   title: "Providers/Toast",
@@ -70,6 +71,28 @@ const ToastButtons = () => {
 export const UseToast: Story = {
   args: {
     children: <ToastButtons />,
+  },
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+
+    await userEvent.click(canvas.getByRole("button", { name: "Default" }));
+    await expect(
+      within(document.body).findByText("Event Created"),
+    ).resolves.toBeInTheDocument();
+
+    await userEvent.click(canvas.getByRole("button", { name: "Success" }));
+    await expect(
+      within(document.body).findByText("Event has been created"),
+    ).resolves.toBeInTheDocument();
+
+    await userEvent.click(canvas.getByRole("button", { name: "Error" }));
+    await expect(
+      within(document.body).findByText("The event could not be created"),
+    ).resolves.toBeInTheDocument();
+
+    await userEvent.click(
+      within(document.body).getAllByRole("button", { name: "Close" }).at(-1)!,
+    );
   },
 };
 

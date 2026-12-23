@@ -2,6 +2,7 @@ import { AspectRatio } from "@/components/aspect-ratio";
 import { Image } from "@/components/image";
 import swampJPG from "@/stories/static/DSC00030.JPG";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, within } from "storybook/test";
 
 const meta = {
   title: "Components/AspectRatio",
@@ -23,6 +24,10 @@ const meta = {
       control: "number",
       type: "number",
     },
+  },
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    await expect(canvas.getByRole("img", { name: "The swamp" })).toBeVisible();
   },
 } satisfies Meta<typeof AspectRatio>;
 

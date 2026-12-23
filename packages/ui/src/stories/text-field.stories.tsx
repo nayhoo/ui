@@ -2,6 +2,7 @@ import { Box } from "@/components/box";
 import { IconButton } from "@/components/icon-button";
 import { TextField } from "@/components/text-field";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, userEvent, within } from "storybook/test";
 
 const meta = {
   title: "Components/TextField",
@@ -15,7 +16,15 @@ export default meta;
 
 type Story = StoryObj<typeof meta>;
 
-export const Sandbox: Story = {};
+export const Sandbox: Story = {
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const input = canvas.getByRole("textbox");
+
+    await userEvent.type(input, "Storybook coverage");
+    await expect(input).toHaveValue("Storybook coverage");
+  },
+};
 
 const sizes = ["1", "2", "3"] as const;
 

@@ -1,6 +1,7 @@
 import { Box } from "@/components/box";
 import { Container, ContainerProps } from "@/components/container";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect } from "storybook/test";
 
 const meta = {
   title: "Components/Container",
@@ -13,6 +14,10 @@ const meta = {
       height: "200px",
       outline: "1px solid #036cdb",
     },
+  },
+  play: async ({ canvasElement }) => {
+    const container = canvasElement.querySelector("div");
+    await expect(container).toBeInTheDocument();
   },
 } satisfies Meta<typeof Container>;
 

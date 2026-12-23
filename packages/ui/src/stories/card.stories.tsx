@@ -2,6 +2,7 @@ import { Card } from "@/components/card";
 import { Heading } from "@/components/heading";
 import { Text } from "@/components/text";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, within } from "storybook/test";
 
 const meta = {
   title: "Components/Card",
@@ -13,6 +14,11 @@ const meta = {
         <Text>He lives together with his mother, his sisters and his dog.</Text>
       </>
     ),
+  },
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    await expect(canvas.getByRole("heading", { name: "Ninten" })).toBeVisible();
+    await expect(canvas.getByText(/lives together with/i)).toBeVisible();
   },
 } satisfies Meta<typeof Card>;
 

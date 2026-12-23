@@ -1,6 +1,7 @@
 import { Button } from "@/components/button";
 import { Dialog } from "@/components/dialog";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, userEvent, within } from "storybook/test";
 
 const meta = {
   title: "Components/Dialog",
@@ -50,4 +51,17 @@ export default meta;
 
 type Story = StoryObj<typeof meta>;
 
-export const Sandbox: Story = {};
+export const Sandbox: Story = {
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const openButton = canvas.getByRole("button", { name: "Open dialog" });
+
+    await userEvent.click(openButton);
+    const dialog = await within(document.body).findByRole("dialog");
+    await expect(dialog).toHaveAttribute("data-state", "open");
+
+    await userEvent.click(
+      within(document.body).getByRole("button", { name: "Cancel" }),
+    );
+  },
+};

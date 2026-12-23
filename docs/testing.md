@@ -6,25 +6,25 @@
 4. Accessibility → Screen readers, keyboard nav
 5. Performance → Large datasets, animations
 
-unit testing -> .test.ts
-
-component testing -> .test.tsx
+Storybook play tests -> `src/stories/*.stories.tsx`
 
 ```ts
-import { Component } from "@/components/component";
-import { describe, expect, test } from "vitest";
-import { render } from "vitest-browser-react";
+import { expect, userEvent, within } from "storybook/test";
 
-describe("component", () => {
-  describe("a11y", () => {
-    ...
-  });
+export const Sandbox: Story = {
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const button = canvas.getByRole("button");
 
-  describe("props", () => {
-    ...
-  })
-})
-
+    await userEvent.click(button);
+    await expect(button).toBeEnabled();
+  },
+};
 ```
 
-visual regression testings -> .vrt.test.tsx
+Run Storybook stories as Vitest browser tests with:
+
+```bash
+pnpm --filter @nayhoo/ui test
+pnpm --filter @nayhoo/ui test:coverage
+```

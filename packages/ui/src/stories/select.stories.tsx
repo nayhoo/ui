@@ -1,6 +1,7 @@
 import { Box } from "@/components/box";
 import { Select } from "@/components/select";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, userEvent } from "storybook/test";
 
 const meta = {
   title: "Components/Select",
@@ -52,7 +53,16 @@ export default meta;
 
 type Story = StoryObj<typeof meta>;
 
-export const Sandbox: Story = {};
+export const Sandbox: Story = {
+  play: async ({ canvasElement }) => {
+    const trigger =
+      canvasElement.querySelector<HTMLElement>('[role="combobox"]');
+
+    await expect(trigger).not.toBeNull();
+    await userEvent.click(trigger!);
+    await expect(trigger).toHaveAttribute("aria-expanded", "true");
+  },
+};
 
 const sizes = ["1", "2"] as const;
 

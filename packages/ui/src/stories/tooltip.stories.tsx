@@ -2,6 +2,7 @@ import { Box } from "@/components/box";
 import { IconButton } from "@/components/icon-button";
 import { Tooltip } from "@/components/tooltip";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, userEvent, within } from "storybook/test";
 
 const RightArrowIcon = () => (
   <svg
@@ -37,7 +38,17 @@ export default meta;
 
 type Story = StoryObj<typeof meta>;
 
-export const Sandbox: Story = {};
+export const Sandbox: Story = {
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const trigger = canvas.getByRole("button", { name: "Next" });
+
+    await userEvent.hover(trigger);
+    await expect(
+      within(document.body).findByRole("tooltip"),
+    ).resolves.toBeVisible();
+  },
+};
 
 export const Multiline: Story = {
   args: {

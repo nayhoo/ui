@@ -1,6 +1,7 @@
 import { Box } from "@/components/box";
 import { IconButton } from "@/components/icon-button";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect } from "storybook/test";
 
 const RightArrowIcon = () => (
   <svg
@@ -25,6 +26,10 @@ const meta = {
   args: {
     children: <RightArrowIcon />,
     "aria-label": "Next",
+  },
+  play: async ({ canvasElement }) => {
+    const buttons = canvasElement.querySelectorAll("button");
+    await expect(buttons.length).toBeGreaterThan(0);
   },
 } satisfies Meta<typeof IconButton>;
 

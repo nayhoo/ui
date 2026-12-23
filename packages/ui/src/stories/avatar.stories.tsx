@@ -5,6 +5,7 @@ import { IconButton } from "@/components/icon-button";
 import nintenPNG from "@/stories/static/ninten.png";
 import { AvatarProps } from "@radix-ui/react-avatar";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect } from "storybook/test";
 
 const meta = {
   title: "Components/Avatar",
@@ -13,6 +14,9 @@ const meta = {
     alt: "ninten",
     fallback: "N",
     src: nintenPNG,
+  },
+  play: async ({ canvasElement }) => {
+    await expect(canvasElement.querySelector("img, span")).toBeInTheDocument();
   },
 } satisfies Meta<typeof Avatar>;
 

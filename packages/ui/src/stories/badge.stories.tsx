@@ -1,12 +1,16 @@
 import { Badge } from "@/components/badge";
 import { Box } from "@/components/box";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect } from "storybook/test";
 
 const meta = {
   title: "Components/Badge",
   component: Badge,
   args: {
     children: "Badge",
+  },
+  play: async ({ canvasElement }) => {
+    await expect(canvasElement.querySelector("span")).toBeInTheDocument();
   },
 } satisfies Meta<typeof Badge>;
 

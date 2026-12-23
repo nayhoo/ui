@@ -1,6 +1,7 @@
 import { Box } from "@/components/box";
 import { Switch } from "@/components/switch";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, userEvent, within } from "storybook/test";
 
 const meta = {
   title: "Components/Switch",
@@ -11,7 +12,15 @@ export default meta;
 
 type Story = StoryObj<typeof meta>;
 
-export const Sandbox: Story = {};
+export const Sandbox: Story = {
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const switchControl = canvas.getByRole("switch");
+
+    await userEvent.click(switchControl);
+    await expect(switchControl).toBeChecked();
+  },
+};
 
 const sizes = ["1", "2"] as const;
 

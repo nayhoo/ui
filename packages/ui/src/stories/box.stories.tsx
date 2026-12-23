@@ -4,6 +4,7 @@ import { Box } from "@/components/box";
 import { Text } from "@/components/text";
 import nintenPNG from "@/stories/static/ninten.png";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect } from "storybook/test";
 
 const parentStyle = {
   outline: "1px solid #036cdb",
@@ -18,6 +19,10 @@ const meta = {
       minHeight: "200px",
       minWidth: "200px",
     },
+  },
+  play: async ({ canvasElement }) => {
+    const box = canvasElement.querySelector("div");
+    await expect(box).toBeInTheDocument();
   },
 } satisfies Meta<typeof Box>;
 

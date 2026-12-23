@@ -1,6 +1,7 @@
 import { Box } from "@/components/box";
 import { Button } from "@/components/button";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, userEvent, within } from "storybook/test";
 
 const meta = {
   title: "Components/Button",
@@ -13,7 +14,15 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Sandbox: Story = {};
+export const Sandbox: Story = {
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const button = canvas.getByRole("button", { name: "Button" });
+
+    await userEvent.click(button);
+    await expect(button).toBeEnabled();
+  },
+};
 
 const sentiments = [
   "neutral",

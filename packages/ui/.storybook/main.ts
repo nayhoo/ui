@@ -9,6 +9,7 @@ const config: StorybookConfig = {
   addons: [
     "@storybook/addon-a11y",
     "@storybook/addon-docs",
+    "@storybook/addon-vitest",
     // "storybook-dark-mode", // TODO: replace @storybook-community/storybook-dark-mode once v11 is supported
     "@storybook-community/storybook-dark-mode",
   ],

@@ -1,12 +1,17 @@
 import { Box } from "@/components/box";
 import { Link } from "@/components/link";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect } from "storybook/test";
 
 const meta = {
   title: "Components/Link",
   component: Link,
   args: {
     children: "Link",
+  },
+  play: async ({ canvasElement }) => {
+    const links = canvasElement.querySelectorAll("a");
+    await expect(links.length).toBeGreaterThan(0);
   },
 } satisfies Meta<typeof Link>;
 

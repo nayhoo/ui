@@ -2,12 +2,18 @@ import { Box } from "@/components/box";
 import { Text } from "@/components/text";
 import { theme } from "@/theme";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect } from "storybook/test";
 
 const meta = {
   title: "Components/Text",
   component: Text,
   args: {
     children: "Text",
+  },
+  play: async ({ canvasElement }) => {
+    await expect(
+      canvasElement.querySelector("p, span, div"),
+    ).toBeInTheDocument();
   },
 } satisfies Meta<typeof Text>;
 

@@ -1,12 +1,17 @@
 import { Box } from "@/components/box";
 import { Heading } from "@/components/heading";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect } from "storybook/test";
 
 const meta = {
   title: "Components/Heading",
   component: Heading,
   args: {
     children: "Heading",
+  },
+  play: async ({ canvasElement }) => {
+    const headings = canvasElement.querySelectorAll("h1,h2,h3,h4,h5,h6");
+    await expect(headings.length).toBeGreaterThan(0);
   },
 } satisfies Meta<typeof Heading>;
 

@@ -1,6 +1,7 @@
 import { Box } from "@/components/box";
 import { NavigationMenu } from "@/components/navigation-menu";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect } from "storybook/test";
 
 const meta = {
   title: "Components/NavigationMenu",
@@ -19,6 +20,10 @@ const meta = {
         </NavigationMenu.List>
       </>
     ),
+  },
+  play: async ({ canvasElement }) => {
+    const navigations = canvasElement.querySelectorAll("nav");
+    await expect(navigations.length).toBeGreaterThan(0);
   },
 } satisfies Meta<typeof NavigationMenu>;
 

@@ -2,12 +2,18 @@ import { Box } from "@/components/box";
 import { Separator } from "@/components/separator";
 import { Text } from "@/components/text";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect } from "storybook/test";
 
 const meta = {
   title: "Components/Separator",
   component: Separator,
   parameters: {
     layout: "padded",
+  },
+  play: async ({ canvasElement }) => {
+    await expect(
+      canvasElement.querySelector('[data-orientation], [role="separator"]'),
+    ).toBeInTheDocument();
   },
 } satisfies Meta<typeof Separator>;
 

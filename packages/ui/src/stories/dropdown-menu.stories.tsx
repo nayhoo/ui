@@ -2,6 +2,7 @@ import { Box } from "@/components/box";
 import { Button } from "@/components/button";
 import { DropdownMenu } from "@/components/dropdown-menu";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, userEvent, within } from "storybook/test";
 
 const meta = {
   title: "Components/DropdownMenu",
@@ -52,7 +53,15 @@ export default meta;
 
 type Story = StoryObj<typeof meta>;
 
-export const Sandbox: Story = {};
+export const Sandbox: Story = {
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    await userEvent.click(canvas.getByRole("button", { name: "File" }));
+    await expect(
+      within(document.body).findByText("New Tab"),
+    ).resolves.toBeInTheDocument();
+  },
+};
 
 const sizes = ["1", "2"] as const;
 

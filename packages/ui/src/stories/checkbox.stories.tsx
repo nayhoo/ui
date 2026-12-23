@@ -3,6 +3,7 @@ import { Checkbox } from "@/components/checkbox";
 import { Form } from "@/components/form";
 import { FormControl } from "@radix-ui/react-form";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, userEvent, within } from "storybook/test";
 
 const meta = {
   title: "Components/Checkbox",
@@ -13,7 +14,15 @@ export default meta;
 
 type Story = StoryObj<typeof meta>;
 
-export const Sandbox: Story = {};
+export const Sandbox: Story = {
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const checkbox = canvas.getByRole("checkbox");
+
+    await userEvent.click(checkbox);
+    await expect(checkbox).toBeChecked();
+  },
+};
 
 const sizes = ["1", "2"] as const;
 

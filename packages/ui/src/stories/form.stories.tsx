@@ -4,6 +4,7 @@ import { Form } from "@/components/form";
 import { Link } from "@/components/link";
 import { TextField } from "@/components/text-field";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, userEvent, within } from "storybook/test";
 
 const meta = {
   title: "Components/Form",
@@ -64,4 +65,12 @@ export default meta;
 
 type Story = StoryObj<typeof meta>;
 
-export const Sandbox: Story = {};
+export const Sandbox: Story = {
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const submit = canvas.getByRole("button", { name: "Log in" });
+
+    await userEvent.click(submit);
+    await expect(canvas.getAllByText("This field is required")).toHaveLength(2);
+  },
+};
